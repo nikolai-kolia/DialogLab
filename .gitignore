@@ -1,0 +1,57 @@
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Environments and build outputs
+.venv/
+venv/
+node_modules/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+dist/
+build/
+
+# Large or private research inputs: keep manifests in Git
+datasets/raw/
+datasets/interim/
+datasets/processed/
+data/raw/
+data/interim/
+data/processed/
+research/annotation/private/
+models/**/*.pt
+models/**/*.pth
+models/**/*.safetensors
+models/**/*.gguf
+models/**/*.bin
+models/**/*.onnx
+models/**/*.pkl
+models/**/*.joblib
+models/**/*.cbm
+
+# Personal recordings and runtime data
+recordings/
+uploads/
+private/
+*.wav
+*.mp3
+*.webm
+*.ogg
+*.flac
+*.sqlite
+*.sqlite3
+*.db
+logs/
+
+# Source PDFs stay local unless their transfer is explicitly arranged
+references/*.pdf
+
+# Generated archives and temporary exports
+*.zip
+tmp/
+.DS_Store
+Thumbs.db
