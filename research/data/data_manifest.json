@@ -1,0 +1,165 @@
+{
+  "version": "S1-audit-v1",
+  "project_date": "2026-12-06",
+  "research_corpus": null,
+  "pilot": {
+    "source_id": "IB",
+    "repository": "https://github.com/InfoBay-AI/call_center_audio_dual_channel_ru",
+    "revision": "93a6384c22ee8cb92b8d552a0230b260ee9a2b9f",
+    "license_url": "https://github.com/InfoBay-AI/call_center_audio_dual_channel_ru/blob/93a6384c22ee8cb92b8d552a0230b260ee9a2b9f/LICENSE",
+    "usage": "Некоммерческий исследовательский пилот. Запрещено перераспространять файлы. Эксперт получает исходные файлы самостоятельно у издателя.",
+    "source_transcripts": false,
+    "outcome_labels": false,
+    "expert_labels": false,
+    "asr_model": "sherpa-onnx-streaming-zipformer-small-ru-vosk-int8-2025-08-16",
+    "asr_model_sha256": "6ba68a01ff3c5445aaf2d61e9b97b026f1149dcc9049d11af3f44f55176341d8",
+    "conversations": [
+      {
+        "id": "IB01",
+        "source_id": "SAMPLE-1",
+        "duration_s": 511.480625,
+        "audio": [
+          {
+            "channel": "SPEAKER_00",
+            "path": "data/raw/S1/infobay/SAMPLE-1_SPEAKER_00.wav",
+            "source_path": "SAMPLE/SAMPLE-1/Russian_Sample%20-%2001__SPEAKER_00.wav",
+            "url": "https://raw.githubusercontent.com/InfoBay-AI/call_center_audio_dual_channel_ru/93a6384c22ee8cb92b8d552a0230b260ee9a2b9f/SAMPLE/SAMPLE-1/Russian_Sample%2520-%252001__SPEAKER_00.wav",
+            "bytes": 16367424,
+            "sha256": "0bb398a944acab6e342f2aafed553dfa38b22fc19e21f2892408423d7e815ba1"
+          },
+          {
+            "channel": "SPEAKER_01",
+            "path": "data/raw/S1/infobay/SAMPLE-1_SPEAKER_01.wav",
+            "source_path": "SAMPLE/SAMPLE-1/Russian_Sample%20-%2001__SPEAKER_01.wav",
+            "url": "https://raw.githubusercontent.com/InfoBay-AI/call_center_audio_dual_channel_ru/93a6384c22ee8cb92b8d552a0230b260ee9a2b9f/SAMPLE/SAMPLE-1/Russian_Sample%2520-%252001__SPEAKER_01.wav",
+            "bytes": 16367424,
+            "sha256": "aeed69aa1c43c0675acda996d4bb22db5a7872024f9daf37377d8f68180e0d39"
+          }
+        ],
+        "asr_path": "data/interim/S1/infobay/IB01.json",
+        "asr_sha256": "0852dcfc4acce73d146f84c85ac98d9eec7546fd46cd83ee0ebbb358da706747",
+        "nonempty_asr_windows": 28
+      },
+      {
+        "id": "IB02",
+        "source_id": "SAMPLE-2",
+        "duration_s": 408.7415625,
+        "audio": [
+          {
+            "channel": "SPEAKER_00",
+            "path": "data/raw/S1/infobay/SAMPLE-2_SPEAKER_00.wav",
+            "source_path": "SAMPLE/SAMPLE-2/Russian_Sample%20-%2002__SPEAKER_00.wav",
+            "url": "https://raw.githubusercontent.com/InfoBay-AI/call_center_audio_dual_channel_ru/93a6384c22ee8cb92b8d552a0230b260ee9a2b9f/SAMPLE/SAMPLE-2/Russian_Sample%2520-%252002__SPEAKER_00.wav",
+            "bytes": 13079774,
+            "sha256": "c34c01ce7e190d4f0bedc8a9f99a7d50a3ec5652aaa4cf62bac80c115d994a49"
+          },
+          {
+            "channel": "SPEAKER_01",
+            "path": "data/raw/S1/infobay/SAMPLE-2_SPEAKER_01.wav",
+            "source_path": "SAMPLE/SAMPLE-2/Russian_Sample%20-%2002__SPEAKER_01.wav",
+            "url": "https://raw.githubusercontent.com/InfoBay-AI/call_center_audio_dual_channel_ru/93a6384c22ee8cb92b8d552a0230b260ee9a2b9f/SAMPLE/SAMPLE-2/Russian_Sample%2520-%252002__SPEAKER_01.wav",
+            "bytes": 13079774,
+            "sha256": "22dd34ddf1a03b546d670f96606b8f11a49ff4721042b3036e42a95c6be34136"
+          }
+        ],
+        "asr_path": "data/interim/S1/infobay/IB02.json",
+        "asr_sha256": "d38c8f932dc014e4a5f3b7d9415a36c5e480d73638bdc021f8698b5c087ac400",
+        "nonempty_asr_windows": 25
+      },
+      {
+        "id": "IB03",
+        "source_id": "SAMPLE-3",
+        "duration_s": 643.1710625,
+        "audio": [
+          {
+            "channel": "SPEAKER_00",
+            "path": "data/raw/S1/infobay/SAMPLE-3_SPEAKER_00.wav",
+            "source_path": "SAMPLE/SAMPLE-3/Russian_Sample%20-%2003__SPEAKER_00.wav",
+            "url": "https://raw.githubusercontent.com/InfoBay-AI/call_center_audio_dual_channel_ru/93a6384c22ee8cb92b8d552a0230b260ee9a2b9f/SAMPLE/SAMPLE-3/Russian_Sample%2520-%252003__SPEAKER_00.wav",
+            "bytes": 20581518,
+            "sha256": "fc2d70e325f4a4a3fd01e51e24eecadda052fbab3e78a95e5f428953a67a41e0"
+          },
+          {
+            "channel": "SPEAKER_01",
+            "path": "data/raw/S1/infobay/SAMPLE-3_SPEAKER_01.wav",
+            "source_path": "SAMPLE/SAMPLE-3/Russian_Sample%20-%2003__SPEAKER_01.wav",
+            "url": "https://raw.githubusercontent.com/InfoBay-AI/call_center_audio_dual_channel_ru/93a6384c22ee8cb92b8d552a0230b260ee9a2b9f/SAMPLE/SAMPLE-3/Russian_Sample%2520-%252003__SPEAKER_01.wav",
+            "bytes": 20581518,
+            "sha256": "a015c9ede6ed10aa2ab5785e2a732931b966fadcfe37edbe1f0abb698c3b8d07"
+          }
+        ],
+        "asr_path": "data/interim/S1/infobay/IB03.json",
+        "asr_sha256": "2f976ebe22f4266acf39a954b9707c0c7b8b700e77de81c1da0c92fa0aa78a75",
+        "nonempty_asr_windows": 43
+      },
+      {
+        "id": "IB04",
+        "source_id": "SAMPLE-4",
+        "duration_s": 583.98825,
+        "audio": [
+          {
+            "channel": "SPEAKER_00",
+            "path": "data/raw/S1/infobay/SAMPLE-4_SPEAKER_00.wav",
+            "source_path": "SAMPLE/SAMPLE-4/Russian_Sample%20-%2004__SPEAKER_00.wav",
+            "url": "https://raw.githubusercontent.com/InfoBay-AI/call_center_audio_dual_channel_ru/93a6384c22ee8cb92b8d552a0230b260ee9a2b9f/SAMPLE/SAMPLE-4/Russian_Sample%2520-%252004__SPEAKER_00.wav",
+            "bytes": 18687668,
+            "sha256": "5380e33ad2917bc2f91077cb213e3176ef446b45f2c09a88a5cd6189e985ba3e"
+          },
+          {
+            "channel": "SPEAKER_01",
+            "path": "data/raw/S1/infobay/SAMPLE-4_SPEAKER_01.wav",
+            "source_path": "SAMPLE/SAMPLE-4/Russian_Sample%20-%2004__SPEAKER_01.wav",
+            "url": "https://raw.githubusercontent.com/InfoBay-AI/call_center_audio_dual_channel_ru/93a6384c22ee8cb92b8d552a0230b260ee9a2b9f/SAMPLE/SAMPLE-4/Russian_Sample%2520-%252004__SPEAKER_01.wav",
+            "bytes": 18687668,
+            "sha256": "859d7c8e20d62fc5b33b4a8604523e6de2c560fb9a9cb0513994185c097efd95"
+          }
+        ],
+        "asr_path": "data/interim/S1/infobay/IB04.json",
+        "asr_sha256": "88e72dd3e1d159164b2299dbfdf5e9783f1378fe5c87d3dca810cc8fdfc900a8",
+        "nonempty_asr_windows": 39
+      },
+      {
+        "id": "IB05",
+        "source_id": "SAMPLE-5",
+        "duration_s": 688.891875,
+        "audio": [
+          {
+            "channel": "SPEAKER_00",
+            "path": "data/raw/S1/infobay/SAMPLE-5_SPEAKER_00.wav",
+            "source_path": "SAMPLE/SAMPLE-5/Russian_Sample%20-%2005__SPEAKER_00.wav",
+            "url": "https://raw.githubusercontent.com/InfoBay-AI/call_center_audio_dual_channel_ru/93a6384c22ee8cb92b8d552a0230b260ee9a2b9f/SAMPLE/SAMPLE-5/Russian_Sample%2520-%252005__SPEAKER_00.wav",
+            "bytes": 22044584,
+            "sha256": "cb6e1813a09457570653dd732ccaaab1e98b57196096a7864853956bbfe38b07"
+          },
+          {
+            "channel": "SPEAKER_01",
+            "path": "data/raw/S1/infobay/SAMPLE-5_SPEAKER_01.wav",
+            "source_path": "SAMPLE/SAMPLE-5/Russian_Sample%20-%2005__SPEAKER_01.wav",
+            "url": "https://raw.githubusercontent.com/InfoBay-AI/call_center_audio_dual_channel_ru/93a6384c22ee8cb92b8d552a0230b260ee9a2b9f/SAMPLE/SAMPLE-5/Russian_Sample%2520-%252005__SPEAKER_01.wav",
+            "bytes": 22044584,
+            "sha256": "6eb2f587e747b0b5345b63183430c5e45fb8e310bfd819e13ec962375c43d1ad"
+          }
+        ],
+        "asr_path": "data/interim/S1/infobay/IB05.json",
+        "asr_sha256": "e21155b1242541399c9108c52582f1e5ff100fa7dc8d955c23d4de55c33d00e6",
+        "nonempty_asr_windows": 40
+      }
+    ],
+    "asr_engine": "sherpa-onnx==2.0.3, CPU, greedy_search, два потока, окна по 30 с отдельно по дорожкам",
+    "asr_model_url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-streaming-zipformer-small-ru-vosk-int8-2025-08-16.tar.bz2",
+    "asr_status": "Черновая машинная транскрипция, язык русский. Времена обозначают границы окон. Тексты хранятся локально. Ручной проверки полной транскрипции и экспертной разметки нет.",
+    "grouping": "5 ID разговоров; одна тематика привлечения поставщиков. Постоянные ID продавцов, клиентов и организаций между звонками неизвестны."
+  },
+  "audit_only": [
+    {
+      "source_id": "MD",
+      "id": "sample_ru.ogg",
+      "url": "https://raw.githubusercontent.com/MaratDV/russian-call-center-speech-ru/8ea7b31a777ac15d41a1c47f00ce9eb9674a794d/sample_ru.ogg",
+      "path": "data/raw/S1/maratdv/sample_ru.ogg",
+      "sha256": "ad2e3de592212c7a506b9826edcf412132a30e51abd7f4cdacaea8bf89de875f",
+      "duration_s": 14.585375,
+      "bytes": 47801,
+      "decision": "Только демо, начало предложения, итог не наблюдается. Исключено из пилота и корпуса."
+    }
+  ]
+}
