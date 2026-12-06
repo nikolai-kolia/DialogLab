@@ -59,3 +59,89 @@
 - **Контроль повторов.** У MaratDV GitHub, HF и Kaggle описывают один источник. У AxonData одинаковые ID в языковом и многоязычном репозиториях. У InfoBay образец взят из GitHub по зафиксированной ревизии, HF требует принять условия доступа. Повторные запросы по именам образцов и отрасли не дали второго доступного полноценного корпуса с наблюдаемыми исходами.
 
 Проверки, права и ссылки для 17 отобранных источников приведены в [реестре](source_registry.csv). В него включены кандидаты, определяющие решение о данных. Обзорные материалы, витрины программ и зеркала не увеличивают число источников. [Исследование МГПУ](https://mgpu-media.ru/issues/issue-43/proektirovanie-i-upravlenie-proektami-v-sfere-obrazovaniya/model-telefonnykh-prodazh-na-vkhodyashchikh-zvonkakh.html) · [Публикация Т-Банка о T-one](https://habr.com/ru/companies/tbank/articles/929850/)
+
+## Расширенный поиск от 7 декабря 2026 года
+
+Запросы выполнялись на русском и английском. Ниже записаны фактические формулировки, включая неудачные попытки. Переходы к проверенным файлам, публикациям и условиям отражены в [реестре](source_registry.csv), [ведомости доступа](S1_extended_access.md) и [отчёте](../../reports/stages/S1_extended.md).
+
+### Площадки и смежные коммерческие задачи
+
+- x01 · `корпус реальные диалоги интернет магазин онлайн чат консультант покупатель датасет LiveTex Jivo русский переписки датасет чаты клиентов`
+- x01 · `Russian customer support ecommerce real multi-turn chats buyer seller data Russian online shopping conversations classifieds corpus Avito dialogue dataset MultiWOZ alternatives real`
+- x02 · `датасет диалоги банковских клиентов операторов реальные разговоры русский соревнование хакатон страховка телеком звонки обращения дататон датасет русские диалоги оператор клиент`
+- x02 · `Russian dataset bank client agent multi-turn conversations contact centre real transcripts shared task Russian customer support dialogue corpus banking telecom MTS Tinkoff competition`
+- x03 · `телефонные разговоры запись реальные звонки такси диспетчер заказ пиццы доставка ресторан заказ диалоги датасет русский аудио корпус заказы звонки диалоги клиенты открытые`
+- x03 · `Russian dialogue corpus travel agency hotel reservation restaurant booking real commercial telephone calls Russian language audio transcripts SPEECON Verbmobil Russian datasets CLARIN ELRA LDC`
+- x04 · `научный корпус реальные консультации менеджер клиент телефонные разговоры автосалон страховая компания языкиознание речевые жанры приложение записи диалоги продаж репозиторий университет диссертация`
+- x04 · `real Russian service encounters Russian sales conversations corpus retail interaction market negotiation recorded fieldwork Russian shopkeeper data supplementary files conversation analysis audio Zenodo OSF`
+- x05 · `MTS RESON датасет аудио диалогов русский реальные переговоры RESON github huggingface оператор абонент реальные звонки T-ECD TBank source data authors GitHub`
+- x05 · `олимпиада DANO банк переписки диалоги потенциальный клиент контакты телеком продажи "данные" диалог txt рубрика Тинькофф наборы данных переговоры`
+- x06 · `NLP shared task Russian dialogue customer support ecommerce real conversations competition Multi-domain dialogue track RUSSE RuATD RuDialogEval Schema Guided Dialogue RusDialWoZ DSTC customer service Russian dataset GitHub`
+- x06 · `Russian e-commerce chats customer live support dataset English Russian WMT chat translation English Russian authentic bilingual conversation IT domains Eng-Rus customer service WMT22 e-commerce`
+
+Поиск по названию сегмента снова вывел на MaratDV. Страницы соревнования WMT привели к публичному GitHub, но в пяти языковых парах отсутствует русский. Банковские логи T-ECD хранят события, RESON изолирует речевые отрезки. Следующий проход перенесён с ASR на наблюдение реальных продавцов.
+
+### Полевые записи, владельцы и звуковые архивы
+
+- x07 · `Russian service encounters bookstore Julija Baranova recordings corpus marketplace "Russian" video dataset MPI archive seller counter sales bookstore Гренобль Финляндия "Вставляйте карточку" фрагменты аудио корпус продавец покупатель финляндия`
+- x07 · `Russian service encounters shop counter recordings Russian requests offers corpus Finland St Petersburg conversation analysis Julija Baranova data archive shop requests MPI Language Archive consent`
+- x08 · `реальные записи звонков продаж автосалон входящие звонки запись переговоров учебная коллекция звонков прослушать салоны автомобилей клиника недвижимость учебный архив записи разрешение`
+- x08 · `входящие звонки кейс слушать примеры разговоров с клиентами недвижимость клиника стоматология запись звонков образование поступление консультации Calltouch CoMagic UIS аудио`
+- x09 · `open source Russian buyer seller negotiation chat corpus Russian classifieds threads auction Russian banking support texts Kolesa Avito Юла открытый датасет чаты дататон датасет сообщения покупки недвижимость покупатель продавец`
+- x09 · `переговоры заказчик поставщик вопросы ответы разъяснения тендер документация открытые данные ProZorro русские вопросы и ответы поставщиков лицензия открытые данные API продажи условия поставки русский язык`
+- x10 · `"русском" датасет диалоги продажи маркетплейс интернет-магазин консультации покупателей диалоги консультант академические чаты Github Kaggle Zenodo OSF Figshare Dataset retail service Russian sale agreement sample files Russian customer chat tickets Avito RuRetail`
+- x10 · `"Russian" sales call centre phone calls license academic sample real inbound agent recordings call centre transcribed free multilingual LDC ELRA OpenSLR banking booking Russian Russian telephony dialogue dataset archive Mendeley Zenodo`
+- x11 · `site:github.com telephony Russian transcriptions calls заказ пицца russian calls audio training продаж звонков corpus data real csv dialog manager sales звонки обеды датасет входящие`
+- x11 · `site:github.com customer support telegram russian yandex praktikum диалоги техподдержки клиентов реальные данные тексты входящие чаты клиент покупка чат менеджер датасет`
+- x12 · `Russian e-commerce real online sales chat customer support on Twitter thoughtvector Russian language excluded English only chats Ozon Avito AliExpress real dialogues Russian customer seller negotiations multi-turn public corpus twitter ecommerce language subset`
+- x12 · `русский книжный магазин касса видеозаписи «Вставляйте карточку» Пиирайнен Марш корпус сколько покупателей русские разговоры магазин продавщица записей доступ Helsinki Language Bank`
+- x13 · `"образцы" "звонки" "датасет" речевая аналитика продажи "открыт" дата соревнование Альфа банк Альфа Банк AlfaHack Диалоги VK Авито Dialog Evaluation CAILA banking Russian dialogue direct dataset telecom`
+- x13 · `Russian telephony transcript datasets academic licensed samples SpeechOcean Nexdata Russian spontaneous dialogue banking inbound telephone reservation insurance retail actual calls representative Axonlabs license noncommercial free sample Russian`
+- x14 · `site:ncspeech.org "banking" Russian samples card recording license Russian banking calls sample download ASR fintech real`
+- x14 · `"NCSpeech" Russian banking audio "Russian" call center github hugging face open sample research license CIS commercial calls`
+- x15 · `site:zenodo.org Russian sales customer buyer seller dialogue Russian negotiation call center RU archived real conversations calls corpus for Russian speech sales OpenSLR openspeech conversations Zenodo Russian Marketplace dataset`
+- x15 · `site:kaggle.com Russian customer support dialogue text Russian Wildberries Ozon question answer sales bank real conversations outcome dialogue Avito buyer seller Russian data chats dataset`
+
+Найдено полевое исследование в магазине Ruslania. Отраслевые кейсы UIS и справка Авто.ру подтверждают практику записи, но публичный корпус там не установлен. GitHub позволил проверить типы файлов у Nexdata и WMT. Запрос x14 дал 409. Дальше проверялись первичные публикации, процедуры доступа и реальные переписки.
+
+### Контроль происхождения и независимости
+
+- x16 · `"customer support on twitter" Russian tweets thoughtvector preprocessing English selected dataset Russian tweets company response ru telecom questions покупка твиты техподдержка русский датасет Twitter Kaggle Russian customer service train`
+- x16 · `open multimodal Russian dialogues online classifieds seller buyer forum Avito Yula переписки объявления корпус диалог объявление Диалог  данные лингвистическое исследование Авито  покупки полный текст переговоров`
+- x17 · `site:zenodo.org OR site:osf.io OR site:dataverse.harvard.edu OR site:clarin.eu corpus Russian shop service encounter language buyer vendor Russian conversation market audio service Helsinki bookstore CLA data Russian`
+- x17 · `заказ покупатель поставщик "уточните" "ответ" site:prozorro.gov.ua/ru/tender/ русский цена поставка вопросы и ответы тендер цена "Добрый день" условия поставки на русском`
+- x18 · `"Ruslania" video conversations bookstore corpus Kaikkonen data repository download recordings transcripts "Ruslania" Kielipankki language bank Finland`
+- x18 · `"Вставляйте карточку" Кайкконен полный текст приложение диалог продавец покупатель Руслания видео разговоры Kaikkonen Helda kirjasto 58`
+- x19 · `"ncspeech.org" Russian Banking sample license corpus audio access bank calls transcripts NC Speech banking and insurance dataset supplier samples academic`
+- x19 · `"real" call center "Russian" "samples" dataset multilingual open commercial support Russian sample research audio academic free large "Russian" insurance call sample ASR`
+- x20 · `"Добрый день" site:prozorro.gov.ua/tender "доставки" "Відповідь" поставка оплата русский`
+- x20 · `site:standard.open-contracting.org Ukraine ProZorro questions answers documentation public tender data licensing CC BY open contracting Ukraine question author answer API OCDS`
+- x21 · `датасет диалоги продажи менеджера распознавание продаж исследование лингвистика работа диалоги покупатель продавец Авито интернет-коммуникация диалог объявление корпус примеры приложения "Авито" речевые стратегии торг`
+- x21 · `аудиозаписи переговоры продажи автомобили недвижимость холодный звонок "реальные звонки" "слушать" запись отдела продаж академическая коллекция звонков скачать данные для исследований холодный звонок архив звонки Бизнес Молодость`
+
+Уточнены автор и название исследования Ruslania. Найдено коммерческое описание аудита переписок Авито. Обзор зарубежных сервисных чатов и датасетов банка не дал подтверждения новой независимой русской аудиовыборки. Поиск уточнён по номерам дел, идентификаторам и источникам согласия.
+
+### Закупочные вопросы и повторный поиск отдельных файлов
+
+- x22 · `"Добрый день" "доставки" "Відповідь" тендер UA-2017 закупка вопросы доставка поставщик задать вопрос срок "Добрый день" поставки zakupki.prom.ua`
+- x23 · `"Добрый день" "уточните" site:prozorro.gov.ua/tender/UA-2019- закупка аналог`
+- x24 · `open contracting data registry Ukraine Prozorro bulk JSON OCID questions enquiries answer text OCDS Ukraine bulk data criminal? procurement open data license published under terms Open Contracting enquries Ukraine data registry`
+- x25 · `AxonData русские звонки альтернативные файлы автор sample Russian call center sales аудио academic sample download file official Axonlabs data GitHub Hugging Face call center russian sample academic free  InfoBay MaratDV contact academic sample data use free`
+- x26 · `"open_stt" "asr_calls_2_val" file path speaker call transcript Hugging Face dataset viewer Russian phone grouping utterance id Russian ASR "asr_public_phone_calls_2" sample text rows HuggingFace`
+- x27 · `site:prozorro.gov.ua/tender/ 2017 "Добрый день" "Ответ" вопрос товар условия поставки`
+- x27 · `сайт закупки Prozorro вопрос ответ русский «Добрый день» «Уважаемый» тендер 2018 условия аналог товара вопрос ответ разъяснение участника`
+
+В выдаче закупок преобладают справочные и процедурные ответы. Для релиза Prozorro агрегатор OCP прямо сообщает об отсутствии заявленной издателем лицензии. Удалось найти отдельные документы о разъяснениях тендеров, но не выборку русских торговых переговоров с разрешённым повторным использованием. x23 пуст, x25 и x26 дали 409. По AxonData использованы каталог и переходы по ссылкам автора, затем точные идентификаторы.
+
+### Проверка первичных доказательств и цепочек публикаций
+
+- x28 · `корпус Один речевой день ОРД русский диалоги продавец в магазине покупатель информант продавец звук фрагменты доступ к корпусу кафедра СПбГУ`
+- x28 · `спонтанная русская речь корпус «в магазине» продавец покупатель аудио разговоры ОРД Звуковой корпус русского языка четыре продавца записи архив повседневной речи`
+- x29 · `Kaikkonen Вставляйте карточку Helda repository Suvi Kaikkonen card imperatives bookstore Helsinki thesis link URN Kirjakauppa Ruslania data pdf`
+- x29 · `книжный магазин «Вставляйте карточку» «пример» работа русский Кайкконен pdf диалог карточку`
+- x30 · `"1735547939.459048" ".docx" Kaggle AxonData "Call center data samples RU"`
+- x30 · `"1756465406.16342" "docx" huggingface AxonData RU pharma file`
+
+Проверены ОРД, §4 и приложение 2 работы Kaikkonen, исходные файлы в GitHub и повторяющиеся ID AxonData. В каталогах появились новые материалы по произношению и частные каналы получения чатов, но не новая открытая партия полных целевых разговоров. Дальше больший прирост возможен через разрешённую выдачу владельцем.
+
+Контроль по первичным страницам после поисковых запросов включал русскую и многоязычную папки AxonData, DOCX-витрину, два открытых Git LFS pointer и карточки MP3, GitHub-ревизии InfoBay, MaratDV, Nexdata и WMT24, карточки нескольких товаров WB, отдельный кейс агентства, полный текст о «Руслании» и форму согласия. Два хеша MP3 совпали между изданиями. Вариант источника HELDA показал проверку доступа. Для чтения использована полная копия той же работы, библиографические сведения сверены с записью университета. У Jivo проверены тарифы и лимиты экспорта. У Excella проверена воронка до подключения бота. [Файловые доказательства](extended_sample_checks.json) · [Прямые ссылки](S1_extended_access.md)

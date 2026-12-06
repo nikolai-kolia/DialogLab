@@ -1,0 +1,178 @@
+{
+  "audit_date": "2026-12-07",
+  "baseline_manifest": "data_manifest.json",
+  "wb": {
+    "source": "https://huggingface.co/datasets/nyuuzyou/wb-questions",
+    "method": "Строки предварительного просмотра с 9 полями и двумя непустыми текстами. Повторно показанные строки сведены по номеру строки страницы. Выборка доступности, без случайного отбора.",
+    "html_line_numbers": [
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180
+    ],
+    "qa_rows": 80,
+    "unique_exact_question_answer_pairs": 80,
+    "unique_nmId": 44,
+    "unique_supplierId": 5,
+    "conversation_ids_present": false
+  },
+  "nexdata": {
+    "revision": "670f768df314de015bf484f6cadbc261f1fe5f2b",
+    "url": "https://github.com/Nexdata-AI/93-Hours-Russian-Conversational-Speech-Data-by-Telephone",
+    "sample_pairs_in_tree": 7,
+    "read": [
+      [
+        "0004_001_telephone-1.txt",
+        113,
+        "c162e85e8847fef7f6a172dbf16be62b5a6b97db21464e964310f1facf627685"
+      ],
+      [
+        "0004_001_telephone-2.txt",
+        21,
+        "fc8ef3baec74ff970e0f52c59aa546cd0ce338f36139d21cfcf0a051eabf8e4e"
+      ],
+      [
+        "0004_001_telephone-7.txt",
+        22,
+        "b286ca8af6c88ed3d187c5c9f2afe1325d9b6bd2e04cc2cbf5caf76d4295777f"
+      ],
+      [
+        "0004_001_telephone-1.wav",
+        23132,
+        "e36db59896360a71c82ed76fd0bfb7097868fbac7166c2c617ebc3d1b880740a"
+      ]
+    ],
+    "fields": [
+      "path",
+      "bytes",
+      "sha256"
+    ],
+    "wav_1": {
+      "frames": 23088,
+      "sample_rate": 8000,
+      "channels": 1,
+      "seconds": 2.886
+    }
+  },
+  "wmt24": {
+    "url": "https://github.com/WMT-Chat-task/chat-task-2024-data",
+    "revision": "12a34149267dd9ae98e60e0ec2e415707fad5618",
+    "sample": "test/en-de.csv",
+    "sha256": "dbf61b4a47a1a7c9616d7dbbc28a91efd1dfac514637cf7ff24c9e1f75dc87d4",
+    "rows": 2041,
+    "unique_doc_id": 67,
+    "unique_client_id": 3,
+    "columns": [
+      "source_language",
+      "target_language",
+      "source",
+      "doc_id",
+      "client_id",
+      "sender"
+    ],
+    "train_pairs": [
+      "en-de",
+      "en-fr",
+      "en-ko",
+      "en-nl",
+      "en-pt"
+    ]
+  },
+  "axon_public_pointers": {
+    "method": "Прочитаны Git LFS pointer издателя в русской версии и SHA256 в карточках MP3 многоязычной версии. В каждом случае опубликованный SHA256 совпал между изданиями. Байты самих MP3 и DOCX локально не проверены.",
+    "files": [
+      {
+        "id": "1735547939.459048",
+        "remote_bytes": 1783368,
+        "publisher_sha256": "e62da1d5e5e8a4ff4787a8ca739df3352e5060a7006acc74d173941e4882ba3a",
+        "local_verified": false,
+        "ru_pointer": "https://huggingface.co/datasets/AxonData/russian-speech-recognition-dataset/raw/main/Call%20center%20data%20samples%20RU/1735547939.459048%20%28RU%20Account%20manager%20Finance%29/1735547939.459048.mp3",
+        "multilingual_file": "https://huggingface.co/datasets/AxonData/multilingual-call-center-speech-dataset/blob/main/Call%20center%20data%20samples/1735547939.459048%20%28RU%20Account%20manager%20Finance%29/1735547939.459048.mp3"
+      },
+      {
+        "id": "1756465406.16342",
+        "remote_bytes": 938736,
+        "publisher_sha256": "ad273f7ec70332a52582a0c5ac65e8d486c8951f22d3440429a9f23cf9cad152",
+        "local_verified": false,
+        "ru_pointer": "https://huggingface.co/datasets/AxonData/russian-speech-recognition-dataset/raw/main/Call%20center%20data%20samples%20RU/1756465406.16342%20%28RU%20Pharma%20Sale%29/1756465406.16342.mp3",
+        "multilingual_file": "https://huggingface.co/datasets/AxonData/multilingual-call-center-speech-dataset/blob/main/Call%20center%20data%20samples/1756465406.16342%20%28RU%20Pharma%20Sale%29/1756465406.16342.mp3"
+      }
+    ]
+  }
+}
