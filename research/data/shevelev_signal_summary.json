@@ -1,0 +1,32 @@
+[
+  {
+    "call_id": "w59VrNk4Ib0-07",
+    "analysis_sha256": "1ffbddd6bba5d40228df02c630eabec47f1fb6e00d8338c5eacd77309e67b159",
+    "adapter_sha256": "de93e452821c93304c800b2c370d9f2518678e561ff0f02ee96b55c144e866ab",
+    "mixed_asr_tokens": 287,
+    "per_segment": [
+      {
+        "part": 1,
+        "correlation_lr": 0.6484,
+        "anonymous_clusters": 1,
+        "diar_intervals": 10,
+        "energy_active_s": 136.54
+      }
+    ]
+  },
+  {
+    "call_id": "w59VrNk4Ib0-10",
+    "analysis_sha256": "b6453d4c2dd6561e99ed2887a71f041b6cfd15cba739f89e07c2147df1b80d41",
+    "adapter_sha256": "de93e452821c93304c800b2c370d9f2518678e561ff0f02ee96b55c144e866ab",
+    "mixed_asr_tokens": 78,
+    "per_segment": [
+      {
+        "part": 1,
+        "correlation_lr": 0.7631,
+        "anonymous_clusters": 1,
+        "diar_intervals": 2,
+        "energy_active_s": 38.8
+      }
+    ]
+  }
+]

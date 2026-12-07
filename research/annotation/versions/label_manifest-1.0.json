@@ -1,0 +1,46 @@
+{
+  "version": "S2-prep-1.0",
+  "source": "S1-audit-v1",
+  "status": "waiting_for_human",
+  "unit": "conversation_id",
+  "pilot_ids": [
+    "IB01",
+    "IB02",
+    "IB03",
+    "IB04",
+    "IB05"
+  ],
+  "planned_independent_raters": 2,
+  "received_primary_forms": 0,
+  "received_independent_ratings": 0,
+  "adjudication_records": 0,
+  "rubric_sha256": "27d184033e7cdb86a2deba442621686c4380da1581f1a59fcf4709261558d4a1",
+  "manifest_sha256": "683ea184bd8bb60d8de815edbcbbcd6dc625fe0a94928506b2e06a88346527d2",
+  "primary_fields": [
+    "role",
+    "skills.K1..K8.{value,start,end,note}",
+    "outcome.{value,start,end,note}",
+    "deal_evidence"
+  ],
+  "skill_values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "NA",
+    "ND"
+  ],
+  "outcome_values": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5",
+    "O6",
+    "ND"
+  ],
+  "deal_evidence": "unavailable",
+  "raw_storage": "research/annotation/private/S2-prep/submissions/",
+  "agreement": null,
+  "adjudication": null
+}

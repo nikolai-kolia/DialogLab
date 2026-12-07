@@ -1,0 +1,539 @@
+{
+  "version": "S2-review-1",
+  "sources": {
+    "IB": "data_manifest.json",
+    "SH": "shevelev_manifest.json"
+  },
+  "records": [
+    {
+      "source_id": "IB",
+      "call_id": "IB01",
+      "case_group": "IB01",
+      "seller_id": null,
+      "client_id": null,
+      "campaign_id": "IB-platform",
+      "video_id": null,
+      "calibration": true
+    },
+    {
+      "source_id": "IB",
+      "call_id": "IB02",
+      "case_group": "IB02",
+      "seller_id": null,
+      "client_id": null,
+      "campaign_id": "IB-platform",
+      "video_id": null,
+      "calibration": true
+    },
+    {
+      "source_id": "IB",
+      "call_id": "IB03",
+      "case_group": "IB03",
+      "seller_id": null,
+      "client_id": null,
+      "campaign_id": "IB-platform",
+      "video_id": null,
+      "calibration": true
+    },
+    {
+      "source_id": "IB",
+      "call_id": "IB04",
+      "case_group": "IB04",
+      "seller_id": null,
+      "client_id": null,
+      "campaign_id": "IB-platform",
+      "video_id": null,
+      "calibration": true
+    },
+    {
+      "source_id": "IB",
+      "call_id": "IB05",
+      "case_group": "IB05",
+      "seller_id": null,
+      "client_id": null,
+      "campaign_id": "IB-platform",
+      "video_id": null,
+      "calibration": true
+    },
+    {
+      "source_id": "SH",
+      "call_id": "Ck33jwnHpI4-01",
+      "case_group": "Ck33jwnHpI4-01",
+      "seller_id": null,
+      "client_id": null,
+      "campaign_id": null,
+      "video_id": "Ck33jwnHpI4",
+      "calibration": false
+    },
+    {
+      "source_id": "SH",
+      "call_id": "Ck33jwnHpI4-02",
+      "case_group": "Ck33jwnHpI4-02",
+      "seller_id": null,
+      "client_id": null,
+      "campaign_id": null,
+      "video_id": "Ck33jwnHpI4",
+      "calibration": false
+    },
+    {
+      "source_id": "SH",
+      "call_id": "FMO_1GZ8w3Q-01",
+      "case_group": "FMO_1GZ8w3Q-01",
+      "seller_id": null,
+      "client_id": null,
+      "campaign_id": null,
+      "video_id": "FMO_1GZ8w3Q",
+      "calibration": false
+    },
+    {
+      "source_id": "SH",
+      "call_id": "FMO_1GZ8w3Q-03",
+      "case_group": "FMO_1GZ8w3Q-03",
+      "seller_id": null,
+      "client_id": null,
+      "campaign_id": null,
+      "video_id": "FMO_1GZ8w3Q",
+      "calibration": false
+    },
+    {
+      "source_id": "SH",
+      "call_id": "FMO_1GZ8w3Q-04",
+      "case_group": "FMO_1GZ8w3Q-04",
+      "seller_id": null,
+      "client_id": null,
+      "campaign_id": null,
+      "video_id": "FMO_1GZ8w3Q",
+      "calibration": false
+    },
+    {
+      "source_id": "SH",
+      "call_id": "FMO_1GZ8w3Q-2b",
+      "case_group": "FMO_1GZ8w3Q-2b",
+      "seller_id": null,
+      "client_id": null,
+      "campaign_id": null,
+      "video_id": "FMO_1GZ8w3Q",
+      "calibration": false
+    },
+    {
+      "source_id": "SH",
+      "call_id": "KK3fofUcmxM-01",
+      "case_group": "KK3fofUcmxM-01",
+      "seller_id": null,
+      "client_id": null,
+      "campaign_id": null,
+      "video_id": "KK3fofUcmxM",
+      "calibration": false
+    },
+    {
+      "source_id": "SH",
+      "call_id": "KK3fofUcmxM-02",
+      "case_group": "KK3fofUcmxM-02",
+      "seller_id": null,
+      "client_id": null,
+      "campaign_id": null,
+      "video_id": "KK3fofUcmxM",
+      "calibration": false
+    },
+    {
+      "source_id": "SH",
+      "call_id": "VtMMQI8xAp8-office43",
+      "case_group": "VtMMQI8xAp8-office43",
+      "seller_id": null,
+      "client_id": null,
+      "campaign_id": null,
+      "video_id": "VtMMQI8xAp8",
+      "calibration": false
+    },
+    {
+      "source_id": "SH",
+      "call_id": "YtlJucxMyns-01",
+      "case_group": "YtlJucxMyns-01",
+      "seller_id": null,
+      "client_id": null,
+      "campaign_id": null,
+      "video_id": "YtlJucxMyns",
+      "calibration": false
+    },
+    {
+      "source_id": "SH",
+      "call_id": "YtlJucxMyns-02",
+      "case_group": "YtlJucxMyns-02",
+      "seller_id": null,
+      "client_id": null,
+      "campaign_id": null,
+      "video_id": "YtlJucxMyns",
+      "calibration": false
+    },
+    {
+      "source_id": "SH",
+      "call_id": "YtlJucxMyns-03",
+      "case_group": "YtlJucxMyns-03",
+      "seller_id": null,
+      "client_id": null,
+      "campaign_id": null,
+      "video_id": "YtlJucxMyns",
+      "calibration": false
+    },
+    {
+      "source_id": "SH",
+      "call_id": "YtlJucxMyns-05",
+      "case_group": "YtlJucxMyns-05",
+      "seller_id": null,
+      "client_id": null,
+      "campaign_id": null,
+      "video_id": "YtlJucxMyns",
+      "calibration": false
+    },
+    {
+      "source_id": "SH",
+      "call_id": "hv4Gn30VvWE-01",
+      "case_group": "hv4Gn30VvWE-01",
+      "seller_id": null,
+      "client_id": null,
+      "campaign_id": null,
+      "video_id": "hv4Gn30VvWE",
+      "calibration": false
+    },
+    {
+      "source_id": "SH",
+      "call_id": "k2DxtJaeC8o-01",
+      "case_group": "k2DxtJaeC8o-01",
+      "seller_id": null,
+      "client_id": null,
+      "campaign_id": null,
+      "video_id": "k2DxtJaeC8o",
+      "calibration": false
+    },
+    {
+      "source_id": "SH",
+      "call_id": "k2DxtJaeC8o-02",
+      "case_group": "k2DxtJaeC8o-02",
+      "seller_id": null,
+      "client_id": null,
+      "campaign_id": null,
+      "video_id": "k2DxtJaeC8o",
+      "calibration": false
+    },
+    {
+      "source_id": "SH",
+      "call_id": "k2DxtJaeC8o-03",
+      "case_group": "k2DxtJaeC8o-03",
+      "seller_id": null,
+      "client_id": null,
+      "campaign_id": null,
+      "video_id": "k2DxtJaeC8o",
+      "calibration": false
+    },
+    {
+      "source_id": "SH",
+      "call_id": "k2DxtJaeC8o-04",
+      "case_group": "k2DxtJaeC8o-04",
+      "seller_id": null,
+      "client_id": null,
+      "campaign_id": null,
+      "video_id": "k2DxtJaeC8o",
+      "calibration": false
+    },
+    {
+      "source_id": "SH",
+      "call_id": "k2DxtJaeC8o-05",
+      "case_group": "k2DxtJaeC8o-05",
+      "seller_id": null,
+      "client_id": null,
+      "campaign_id": null,
+      "video_id": "k2DxtJaeC8o",
+      "calibration": false
+    },
+    {
+      "source_id": "SH",
+      "call_id": "k2DxtJaeC8o-05-followup",
+      "case_group": "k2DxtJaeC8o-05",
+      "seller_id": null,
+      "client_id": null,
+      "campaign_id": null,
+      "video_id": "k2DxtJaeC8o",
+      "calibration": false
+    },
+    {
+      "source_id": "SH",
+      "call_id": "q707tQ-9olk-01",
+      "case_group": "q707tQ-9olk-01",
+      "seller_id": "SH-presenter",
+      "client_id": null,
+      "campaign_id": null,
+      "video_id": "q707tQ-9olk",
+      "calibration": false
+    },
+    {
+      "source_id": "SH",
+      "call_id": "q707tQ-9olk-02",
+      "case_group": "q707tQ-9olk-02",
+      "seller_id": "SH-presenter",
+      "client_id": null,
+      "campaign_id": null,
+      "video_id": "q707tQ-9olk",
+      "calibration": false
+    },
+    {
+      "source_id": "SH",
+      "call_id": "q707tQ-9olk-03",
+      "case_group": "q707tQ-9olk-03",
+      "seller_id": "SH-presenter",
+      "client_id": null,
+      "campaign_id": null,
+      "video_id": "q707tQ-9olk",
+      "calibration": false
+    },
+    {
+      "source_id": "SH",
+      "call_id": "q707tQ-9olk-04",
+      "case_group": "q707tQ-9olk-04",
+      "seller_id": "SH-presenter",
+      "client_id": null,
+      "campaign_id": null,
+      "video_id": "q707tQ-9olk",
+      "calibration": false
+    },
+    {
+      "source_id": "SH",
+      "call_id": "q707tQ-9olk-04-first",
+      "case_group": "q707tQ-9olk-04",
+      "seller_id": "SH-presenter",
+      "client_id": null,
+      "campaign_id": null,
+      "video_id": "q707tQ-9olk",
+      "calibration": false
+    },
+    {
+      "source_id": "SH",
+      "call_id": "q707tQ-9olk-05",
+      "case_group": "q707tQ-9olk-05",
+      "seller_id": "SH-presenter",
+      "client_id": null,
+      "campaign_id": null,
+      "video_id": "q707tQ-9olk",
+      "calibration": false
+    },
+    {
+      "source_id": "SH",
+      "call_id": "q707tQ-9olk-06",
+      "case_group": "q707tQ-9olk-06",
+      "seller_id": "SH-presenter",
+      "client_id": null,
+      "campaign_id": null,
+      "video_id": "q707tQ-9olk",
+      "calibration": false
+    },
+    {
+      "source_id": "SH",
+      "call_id": "q707tQ-9olk-06-first",
+      "case_group": "q707tQ-9olk-06",
+      "seller_id": "SH-presenter",
+      "client_id": null,
+      "campaign_id": null,
+      "video_id": "q707tQ-9olk",
+      "calibration": false
+    },
+    {
+      "source_id": "SH",
+      "call_id": "q707tQ-9olk-07",
+      "case_group": "q707tQ-9olk-07",
+      "seller_id": "SH-presenter",
+      "client_id": null,
+      "campaign_id": null,
+      "video_id": "q707tQ-9olk",
+      "calibration": false
+    },
+    {
+      "source_id": "SH",
+      "call_id": "q707tQ-9olk-07-busy",
+      "case_group": "q707tQ-9olk-07",
+      "seller_id": "SH-presenter",
+      "client_id": null,
+      "campaign_id": null,
+      "video_id": "q707tQ-9olk",
+      "calibration": false
+    },
+    {
+      "source_id": "SH",
+      "call_id": "q707tQ-9olk-07-reception",
+      "case_group": "q707tQ-9olk-07",
+      "seller_id": "SH-presenter",
+      "client_id": null,
+      "campaign_id": null,
+      "video_id": "q707tQ-9olk",
+      "calibration": false
+    },
+    {
+      "source_id": "SH",
+      "call_id": "uxiyfN70T24-01",
+      "case_group": "uxiyfN70T24-01",
+      "seller_id": null,
+      "client_id": null,
+      "campaign_id": null,
+      "video_id": "uxiyfN70T24",
+      "calibration": false
+    },
+    {
+      "source_id": "SH",
+      "call_id": "uxiyfN70T24-03",
+      "case_group": "uxiyfN70T24-03",
+      "seller_id": null,
+      "client_id": null,
+      "campaign_id": null,
+      "video_id": "uxiyfN70T24",
+      "calibration": false
+    },
+    {
+      "source_id": "SH",
+      "call_id": "uxiyfN70T24-04",
+      "case_group": "uxiyfN70T24-04",
+      "seller_id": null,
+      "client_id": null,
+      "campaign_id": null,
+      "video_id": "uxiyfN70T24",
+      "calibration": false
+    },
+    {
+      "source_id": "SH",
+      "call_id": "uxiyfN70T24-bank",
+      "case_group": "uxiyfN70T24-bank",
+      "seller_id": null,
+      "client_id": null,
+      "campaign_id": null,
+      "video_id": "uxiyfN70T24",
+      "calibration": false
+    },
+    {
+      "source_id": "SH",
+      "call_id": "w59VrNk4Ib0-01",
+      "case_group": "w59VrNk4Ib0-01",
+      "seller_id": "SH-presenter",
+      "client_id": null,
+      "campaign_id": "SH-bakery",
+      "video_id": "w59VrNk4Ib0",
+      "calibration": false
+    },
+    {
+      "source_id": "SH",
+      "call_id": "w59VrNk4Ib0-02",
+      "case_group": "w59VrNk4Ib0-02",
+      "seller_id": "SH-presenter",
+      "client_id": null,
+      "campaign_id": "SH-bakery",
+      "video_id": "w59VrNk4Ib0",
+      "calibration": false
+    },
+    {
+      "source_id": "SH",
+      "call_id": "w59VrNk4Ib0-03",
+      "case_group": "w59VrNk4Ib0-03",
+      "seller_id": "SH-presenter",
+      "client_id": null,
+      "campaign_id": "SH-bakery",
+      "video_id": "w59VrNk4Ib0",
+      "calibration": false
+    },
+    {
+      "source_id": "SH",
+      "call_id": "w59VrNk4Ib0-03-first",
+      "case_group": "w59VrNk4Ib0-03",
+      "seller_id": "SH-presenter",
+      "client_id": null,
+      "campaign_id": "SH-bakery",
+      "video_id": "w59VrNk4Ib0",
+      "calibration": false
+    },
+    {
+      "source_id": "SH",
+      "call_id": "w59VrNk4Ib0-04",
+      "case_group": "w59VrNk4Ib0-04",
+      "seller_id": "SH-presenter",
+      "client_id": null,
+      "campaign_id": "SH-bakery",
+      "video_id": "w59VrNk4Ib0",
+      "calibration": false
+    },
+    {
+      "source_id": "SH",
+      "call_id": "w59VrNk4Ib0-05",
+      "case_group": "w59VrNk4Ib0-05",
+      "seller_id": "SH-presenter",
+      "client_id": null,
+      "campaign_id": "SH-bakery",
+      "video_id": "w59VrNk4Ib0",
+      "calibration": false
+    },
+    {
+      "source_id": "SH",
+      "call_id": "w59VrNk4Ib0-06",
+      "case_group": "w59VrNk4Ib0-06",
+      "seller_id": "SH-presenter",
+      "client_id": null,
+      "campaign_id": "SH-bakery",
+      "video_id": "w59VrNk4Ib0",
+      "calibration": false
+    },
+    {
+      "source_id": "SH",
+      "call_id": "w59VrNk4Ib0-07",
+      "case_group": "w59VrNk4Ib0-07",
+      "seller_id": "SH-presenter",
+      "client_id": null,
+      "campaign_id": "SH-bakery",
+      "video_id": "w59VrNk4Ib0",
+      "calibration": true
+    },
+    {
+      "source_id": "SH",
+      "call_id": "w59VrNk4Ib0-09",
+      "case_group": "w59VrNk4Ib0-09",
+      "seller_id": "SH-presenter",
+      "client_id": null,
+      "campaign_id": "SH-bakery",
+      "video_id": "w59VrNk4Ib0",
+      "calibration": false
+    },
+    {
+      "source_id": "SH",
+      "call_id": "w59VrNk4Ib0-10",
+      "case_group": "w59VrNk4Ib0-10",
+      "seller_id": "SH-presenter",
+      "client_id": null,
+      "campaign_id": "SH-bakery",
+      "video_id": "w59VrNk4Ib0",
+      "calibration": true
+    },
+    {
+      "source_id": "SH",
+      "call_id": "w59VrNk4Ib0-11",
+      "case_group": "w59VrNk4Ib0-11",
+      "seller_id": "SH-presenter",
+      "client_id": null,
+      "campaign_id": "SH-bakery",
+      "video_id": "w59VrNk4Ib0",
+      "calibration": false
+    },
+    {
+      "source_id": "SH",
+      "call_id": "y30ND7TAs8w-02",
+      "case_group": "y30ND7TAs8w-02",
+      "seller_id": null,
+      "client_id": null,
+      "campaign_id": null,
+      "video_id": "y30ND7TAs8w",
+      "calibration": false
+    },
+    {
+      "source_id": "SH",
+      "call_id": "y30ND7TAs8w-03",
+      "case_group": "y30ND7TAs8w-03",
+      "seller_id": null,
+      "client_id": null,
+      "campaign_id": null,
+      "video_id": "y30ND7TAs8w",
+      "calibration": false
+    }
+  ]
+}

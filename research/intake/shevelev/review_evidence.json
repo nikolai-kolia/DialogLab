@@ -1,0 +1,128 @@
+{
+  "by_id": {
+    "Ck33jwnHpI4-02": [
+      "four_fragments_one_episode",
+      "playback_speed",
+      "commentary_removed"
+    ],
+    "FMO_1GZ8w3Q-2b": [
+      "earlier_unanswered_attempt_not_in_clip"
+    ],
+    "KK3fofUcmxM-01": [
+      "transfer",
+      "first_voice_human_or_ivr_unknown",
+      "commentary_removed"
+    ],
+    "VtMMQI8xAp8-office43": [
+      "possible_spoken_contact_details"
+    ],
+    "YtlJucxMyns-03": [
+      "transfer"
+    ],
+    "hv4Gn30VvWE-01": [
+      "termination_agent_unclear"
+    ],
+    "k2DxtJaeC8o-01": [
+      "five_excerpts_one_episode",
+      "no_external_transaction_evidence"
+    ],
+    "k2DxtJaeC8o-02": [
+      "beginning_missing",
+      "followup_unknown",
+      "commentary_removed"
+    ],
+    "k2DxtJaeC8o-03": [
+      "ending_only",
+      "playback_speed"
+    ],
+    "k2DxtJaeC8o-04": [
+      "objection_excerpt_only",
+      "refusal_unconfirmed"
+    ],
+    "k2DxtJaeC8o-05": [
+      "seller_predominates",
+      "two_parties_unconfirmed"
+    ],
+    "k2DxtJaeC8o-05-followup": [
+      "related_followup",
+      "elapsed_time_from_narration"
+    ],
+    "q707tQ-9olk-03": [
+      "transfer_multiple_interlocutors"
+    ],
+    "q707tQ-9olk-04": [
+      "redial_after_interruption"
+    ],
+    "q707tQ-9olk-04-first": [
+      "earlier_connection"
+    ],
+    "q707tQ-9olk-05": [
+      "later_contact_unconfirmed"
+    ],
+    "q707tQ-9olk-06": [
+      "published_description_timestamp_discrepancy"
+    ],
+    "q707tQ-9olk-06-first": [
+      "other_voice_partly_inaudible"
+    ],
+    "q707tQ-9olk-07": [
+      "third_related_connection"
+    ],
+    "q707tQ-9olk-07-busy": [
+      "intermediate_connection"
+    ],
+    "q707tQ-9olk-07-reception": [
+      "reception_only"
+    ],
+    "uxiyfN70T24-01": [
+      "ivr_and_commentary_removed"
+    ],
+    "uxiyfN70T24-03": [
+      "unanswered_attempt_excluded"
+    ],
+    "uxiyfN70T24-bank": [
+      "different_sales_direction_from_rest_of_video"
+    ],
+    "w59VrNk4Ib0-01": [
+      "transfer_multiple_interlocutors",
+      "publisher_muted_identifiers"
+    ],
+    "w59VrNk4Ib0-02": [
+      "publisher_masked_part_of_responses"
+    ],
+    "w59VrNk4Ib0-03": [
+      "related_redial"
+    ],
+    "w59VrNk4Ib0-03-first": [
+      "earlier_connection",
+      "commentary_between_connections"
+    ],
+    "w59VrNk4Ib0-06": [
+      "greeting_possibly_missing"
+    ],
+    "w59VrNk4Ib0-09": [
+      "narrator_interpretation_outside_clip"
+    ],
+    "w59VrNk4Ib0-11": [
+      "conditional_next_step"
+    ],
+    "y30ND7TAs8w-02": [
+      "commentary_removed_during_transfer"
+    ]
+  },
+  "manifest_sha256": "42f2b43d54d99d352a5ea493aa6717c263f87afef3db2d6a835613d90467f485",
+  "pilot_content_checks": {
+    "w59VrNk4Ib0-07": {
+      "asr_sha256": "921382e5b33f3e72cb321c351220fce598f43bae77198314f8d251471c400c53",
+      "outcome_evidence": "meeting_supported",
+      "source_sha256": "19a96bf0710d24572ff083d6eab751ef55452cfd7ea1a07ab4beddfd6a0f3f45",
+      "spoken_pii": "possible_identifiers"
+    },
+    "w59VrNk4Ib0-10": {
+      "asr_sha256": "56de54f8306b201b619636370f6901dcaaf88b6de658362c667b25b7002ce1c5",
+      "outcome_evidence": "refusal_indirect",
+      "source_sha256": "707c7ce8048fe099b088f2b52308747738e2481285c08928f7be2820d5bea8a2",
+      "spoken_pii": "unchecked"
+    }
+  }
+}

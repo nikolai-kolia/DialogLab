@@ -1,0 +1,2531 @@
+{
+  "version": "SH-intake-1",
+  "source_profile": {
+    "language": "ru",
+    "publisher": "Олег Шевелев / olegcloser",
+    "audio_layout": "published_stereo_mix",
+    "publication_date_field": "youtube_publication_date",
+    "rights_evidence": "HANDOFF_TO_DIALOGLAB.md; see delivery.metadata_sha256",
+    "expert_access": "unconfirmed",
+    "redistribution": "unconfirmed",
+    "model_training": "unconfirmed",
+    "participant_consent": "unknown",
+    "working_transcripts": "local_unverified_asr_if_processed"
+  },
+  "delivery": {
+    "audio_archive_sha256": "ea4abe2d2096543d97766b2d3179db0a8ebf0718081515614d8131bfa2a53877",
+    "catalog_size": 48,
+    "checked_ids": [
+      "w59VrNk4Ib0-07",
+      "w59VrNk4Ib0-10"
+    ],
+    "metadata_archive_sha256": "dfe430ecc2e0d022b7331cb4177a6ccb6fda61131e32eafd5f9403493ef66d7c",
+    "metadata_sha256": {
+      "HANDOFF_TO_DIALOGLAB.md": "f5f1b986040a4e30205313cf2db513925152193bf1a03712c5e67d22b7ac57d3",
+      "INTAKE_REVIEW.md": "343fc30e1328acc7a2f67774e639b60cd3d9d16cb32ff56766787f9d42c06e7d",
+      "catalog_coverage.csv": "4d485a7ada6ab2c9e450c559e54d24dc06c2603774e677006e6a6f55eaba6575",
+      "edit_map.csv": "e46c8cee7d8d0f1898ea7241ac7ab435701dda117d0c1b6699bef30e6f407ea5",
+      "manifest.csv": "71434f21e182e9e45687e3bf3c779d21c9790319e8962be845d24e8b7da74c41",
+      "manifest.json": "42f2b43d54d99d352a5ea493aa6717c263f87afef3db2d6a835613d90467f485"
+    },
+    "source": "shevelev"
+  },
+  "records": [
+    {
+      "call_id": "Ck33jwnHpI4-01",
+      "case_group": "Ck33jwnHpI4-01",
+      "catalog_call_id": "Ck33jwnHpI4-01",
+      "video_id": "Ck33jwnHpI4",
+      "youtube_url": "https://www.youtube.com/watch?v=Ck33jwnHpI4",
+      "youtube_publication_date": "2024-01-16",
+      "audio_publication_url": "https://rutube.ru/video/7e634dbd3465d4429e7395f915a167e6/",
+      "timestamp_url": "https://rutube.ru/video/7e634dbd3465d4429e7395f915a167e6/?t=124",
+      "sector": "организация детских праздников",
+      "origin": "обращение, организованное для разбора",
+      "direction_at_seller": "обратный звонок по заявке",
+      "scope": "published",
+      "native_publication_edits": "known_or_possible",
+      "n_frames": 4875696,
+      "channels": 2,
+      "sample_rate_hz": 44100,
+      "codec": "FLAC",
+      "pcm_bits": 16,
+      "duration_s": 110.56,
+      "sha256": "1d8497ff38cdfa8ba55e7d83546211a3d04284e2cf925c010801c2966662241a",
+      "pcm_sha256": "704e38b1d2ebaee0e39c12b4d20893b2b20e8912ca1ab703dab7c0d3d302950e",
+      "source_id": "SH",
+      "kind": "calls",
+      "campaign_id": null,
+      "seller_id": null,
+      "recurring_presenter_id": "SH-presenter",
+      "client_id": null,
+      "permission_status": "author_permission_reported_by_project_author_2026-12-07",
+      "acoustic_policy": "per_contiguous_segment_only",
+      "crm_outcome": "unknown",
+      "prior_verification": "content_checked",
+      "prior_method": "local_ASR_and_signal; reference captions or video when informative",
+      "calibration": false,
+      "segments": [
+        {
+          "part": 1,
+          "source_s": [
+            124.52,
+            235.08
+          ],
+          "clip_frames": [
+            0,
+            4875696
+          ],
+          "pcm_sha256": "704e38b1d2ebaee0e39c12b4d20893b2b20e8912ca1ab703dab7c0d3d302950e"
+        }
+      ]
+    },
+    {
+      "call_id": "Ck33jwnHpI4-02",
+      "case_group": "Ck33jwnHpI4-02",
+      "catalog_call_id": "Ck33jwnHpI4-02",
+      "video_id": "Ck33jwnHpI4",
+      "youtube_url": "https://www.youtube.com/watch?v=Ck33jwnHpI4",
+      "youtube_publication_date": "2024-01-16",
+      "audio_publication_url": "https://rutube.ru/video/7e634dbd3465d4429e7395f915a167e6/",
+      "timestamp_url": "https://rutube.ru/video/7e634dbd3465d4429e7395f915a167e6/?t=683",
+      "sector": "организация детских праздников",
+      "origin": "обращение, организованное для разбора",
+      "direction_at_seller": "unknown",
+      "scope": "excerpt_speed",
+      "native_publication_edits": "known_or_possible",
+      "n_frames": 5039307,
+      "channels": 2,
+      "sample_rate_hz": 44100,
+      "codec": "FLAC",
+      "pcm_bits": 16,
+      "duration_s": 114.27,
+      "sha256": "d6c73c2ac5b44e6dbae86e3f69ad9180fe715f42c46ba7e7b5fff88308e06659",
+      "pcm_sha256": "243d425db5307e3f5376b0041147d4cc01f6ef38ec3b0edaa621a0dc2e0f1d99",
+      "source_id": "SH",
+      "kind": "calls",
+      "campaign_id": null,
+      "seller_id": null,
+      "recurring_presenter_id": "SH-presenter",
+      "client_id": null,
+      "permission_status": "author_permission_reported_by_project_author_2026-12-07",
+      "acoustic_policy": "exclude_rate_pauses_pitch",
+      "crm_outcome": "unknown",
+      "prior_verification": "content_checked",
+      "prior_method": "local_ASR_and_signal; reference captions or video when informative",
+      "calibration": false,
+      "segments": [
+        {
+          "part": 1,
+          "source_s": [
+            683.13,
+            689.42
+          ],
+          "clip_frames": [
+            0,
+            277389
+          ],
+          "pcm_sha256": "10eb8d852d1c8e616a37a6f0d33cefbbedc52109a73b812653fbda01104ada11"
+        },
+        {
+          "part": 2,
+          "source_s": [
+            794.15,
+            821.96
+          ],
+          "clip_frames": [
+            277389,
+            1503810
+          ],
+          "pcm_sha256": "0605d0702a6556f6ef752df885204fe5511e0a3b3f95fc03d6b3cd1581f53c29"
+        },
+        {
+          "part": 3,
+          "source_s": [
+            863.14,
+            884.7
+          ],
+          "clip_frames": [
+            1503810,
+            2454606
+          ],
+          "pcm_sha256": "56afba054871085f0d36136d88f4081480380e61ec1dc8ecc964ae0f739c33a6"
+        },
+        {
+          "part": 4,
+          "source_s": [
+            1469.94,
+            1528.55
+          ],
+          "clip_frames": [
+            2454606,
+            5039307
+          ],
+          "pcm_sha256": "17a0963eb2bd5edac4f596208ea5cc98bf0273f7b47f7b9d026cd25202bdd3d2"
+        }
+      ]
+    },
+    {
+      "call_id": "FMO_1GZ8w3Q-01",
+      "case_group": "FMO_1GZ8w3Q-01",
+      "catalog_call_id": "FMO_1GZ8w3Q-01",
+      "video_id": "FMO_1GZ8w3Q",
+      "youtube_url": "https://www.youtube.com/watch?v=FMO_1GZ8w3Q",
+      "youtube_publication_date": "2024-07-15",
+      "audio_publication_url": "https://rutube.ru/video/4b05f0c23f7cf117f39e94643a7fded4/",
+      "timestamp_url": "https://rutube.ru/video/4b05f0c23f7cf117f39e94643a7fded4/?t=47",
+      "sector": "фитнес-клубы",
+      "origin": "проверочная покупка",
+      "direction_at_seller": "входящий",
+      "scope": "published",
+      "native_publication_edits": "known_or_possible",
+      "n_frames": 1632582,
+      "channels": 2,
+      "sample_rate_hz": 44100,
+      "codec": "FLAC",
+      "pcm_bits": 16,
+      "duration_s": 37.02,
+      "sha256": "2d48fa779ea7fda6605238245b591a64db2688b7b9d10dd0485c83e20ed61a3b",
+      "pcm_sha256": "4b8be815f539b0092dffb409088b7325ad20f5ddd6d2db9e1fc8f5cffc6214c4",
+      "source_id": "SH",
+      "kind": "calls",
+      "campaign_id": null,
+      "seller_id": null,
+      "recurring_presenter_id": "SH-presenter",
+      "client_id": null,
+      "permission_status": "author_permission_reported_by_project_author_2026-12-07",
+      "acoustic_policy": "per_contiguous_segment_only",
+      "crm_outcome": "unknown",
+      "prior_verification": "content_checked",
+      "prior_method": "local_ASR_and_signal; reference captions or video when informative",
+      "calibration": false,
+      "segments": [
+        {
+          "part": 1,
+          "source_s": [
+            47.85,
+            84.87
+          ],
+          "clip_frames": [
+            0,
+            1632582
+          ],
+          "pcm_sha256": "4b8be815f539b0092dffb409088b7325ad20f5ddd6d2db9e1fc8f5cffc6214c4"
+        }
+      ]
+    },
+    {
+      "call_id": "FMO_1GZ8w3Q-03",
+      "case_group": "FMO_1GZ8w3Q-03",
+      "catalog_call_id": "FMO_1GZ8w3Q-03",
+      "video_id": "FMO_1GZ8w3Q",
+      "youtube_url": "https://www.youtube.com/watch?v=FMO_1GZ8w3Q",
+      "youtube_publication_date": "2024-07-15",
+      "audio_publication_url": "https://rutube.ru/video/4b05f0c23f7cf117f39e94643a7fded4/",
+      "timestamp_url": "https://rutube.ru/video/4b05f0c23f7cf117f39e94643a7fded4/?t=403",
+      "sector": "фитнес-клубы",
+      "origin": "проверочная покупка",
+      "direction_at_seller": "входящий",
+      "scope": "published",
+      "native_publication_edits": "known_or_possible",
+      "n_frames": 7357644,
+      "channels": 2,
+      "sample_rate_hz": 44100,
+      "codec": "FLAC",
+      "pcm_bits": 16,
+      "duration_s": 166.84,
+      "sha256": "eb3f70bdcc2f37bcaec866806e8bf08f7d15d9bd048f587a9c2b1d294b63a5bf",
+      "pcm_sha256": "f24d9eebc44b9956ecd43eb6e56f2422f2e76352788e5878185ca1bf49854d87",
+      "source_id": "SH",
+      "kind": "calls",
+      "campaign_id": null,
+      "seller_id": null,
+      "recurring_presenter_id": "SH-presenter",
+      "client_id": null,
+      "permission_status": "author_permission_reported_by_project_author_2026-12-07",
+      "acoustic_policy": "per_contiguous_segment_only",
+      "crm_outcome": "unknown",
+      "prior_verification": "content_checked",
+      "prior_method": "local_ASR_and_signal; reference captions or video when informative",
+      "calibration": false,
+      "segments": [
+        {
+          "part": 1,
+          "source_s": [
+            403.04,
+            569.88
+          ],
+          "clip_frames": [
+            0,
+            7357644
+          ],
+          "pcm_sha256": "f24d9eebc44b9956ecd43eb6e56f2422f2e76352788e5878185ca1bf49854d87"
+        }
+      ]
+    },
+    {
+      "call_id": "FMO_1GZ8w3Q-04",
+      "case_group": "FMO_1GZ8w3Q-04",
+      "catalog_call_id": "FMO_1GZ8w3Q-04",
+      "video_id": "FMO_1GZ8w3Q",
+      "youtube_url": "https://www.youtube.com/watch?v=FMO_1GZ8w3Q",
+      "youtube_publication_date": "2024-07-15",
+      "audio_publication_url": "https://rutube.ru/video/4b05f0c23f7cf117f39e94643a7fded4/",
+      "timestamp_url": "https://rutube.ru/video/4b05f0c23f7cf117f39e94643a7fded4/?t=1267",
+      "sector": "фитнес-клубы",
+      "origin": "проверочная покупка",
+      "direction_at_seller": "входящий",
+      "scope": "published",
+      "native_publication_edits": "known_or_possible",
+      "n_frames": 2183832,
+      "channels": 2,
+      "sample_rate_hz": 44100,
+      "codec": "FLAC",
+      "pcm_bits": 16,
+      "duration_s": 49.52,
+      "sha256": "8a608f528de58964400d74bcde5a09bb924a1b460563bb6197eb812827a769b7",
+      "pcm_sha256": "585d9135c8ba3deeb24bd2053f2a2e57e2d8e4f7f3fbfad03abc84f072cea3e0",
+      "source_id": "SH",
+      "kind": "calls",
+      "campaign_id": null,
+      "seller_id": null,
+      "recurring_presenter_id": "SH-presenter",
+      "client_id": null,
+      "permission_status": "author_permission_reported_by_project_author_2026-12-07",
+      "acoustic_policy": "per_contiguous_segment_only",
+      "crm_outcome": "unknown",
+      "prior_verification": "content_checked",
+      "prior_method": "local_ASR_and_signal; reference captions or video when informative",
+      "calibration": false,
+      "segments": [
+        {
+          "part": 1,
+          "source_s": [
+            1267.45,
+            1316.97
+          ],
+          "clip_frames": [
+            0,
+            2183832
+          ],
+          "pcm_sha256": "585d9135c8ba3deeb24bd2053f2a2e57e2d8e4f7f3fbfad03abc84f072cea3e0"
+        }
+      ]
+    },
+    {
+      "call_id": "FMO_1GZ8w3Q-2b",
+      "case_group": "FMO_1GZ8w3Q-2b",
+      "catalog_call_id": "FMO_1GZ8w3Q-2b",
+      "video_id": "FMO_1GZ8w3Q",
+      "youtube_url": "https://www.youtube.com/watch?v=FMO_1GZ8w3Q",
+      "youtube_publication_date": "2024-07-15",
+      "audio_publication_url": "https://rutube.ru/video/4b05f0c23f7cf117f39e94643a7fded4/",
+      "timestamp_url": "https://rutube.ru/video/4b05f0c23f7cf117f39e94643a7fded4/?t=599",
+      "sector": "фитнес-клубы",
+      "origin": "проверочная покупка",
+      "direction_at_seller": "обратный звонок",
+      "scope": "published",
+      "native_publication_edits": "known_or_possible",
+      "n_frames": 12512052,
+      "channels": 2,
+      "sample_rate_hz": 44100,
+      "codec": "FLAC",
+      "pcm_bits": 16,
+      "duration_s": 283.72,
+      "sha256": "bce8ce14230c3806d35dbe62f248440bab719c19c5df566eafc4b5bc569c2e90",
+      "pcm_sha256": "cde5d97b1041595426bb244b36c15f615be37e10b4c1a9343cfea78dc5e98b6e",
+      "source_id": "SH",
+      "kind": "calls",
+      "campaign_id": null,
+      "seller_id": null,
+      "recurring_presenter_id": "SH-presenter",
+      "client_id": null,
+      "permission_status": "author_permission_reported_by_project_author_2026-12-07",
+      "acoustic_policy": "per_contiguous_segment_only",
+      "crm_outcome": "unknown",
+      "prior_verification": "content_checked",
+      "prior_method": "local_ASR_and_signal; reference captions or video when informative",
+      "calibration": false,
+      "segments": [
+        {
+          "part": 1,
+          "source_s": [
+            599.3,
+            883.02
+          ],
+          "clip_frames": [
+            0,
+            12512052
+          ],
+          "pcm_sha256": "cde5d97b1041595426bb244b36c15f615be37e10b4c1a9343cfea78dc5e98b6e"
+        }
+      ]
+    },
+    {
+      "call_id": "KK3fofUcmxM-01",
+      "case_group": "KK3fofUcmxM-01",
+      "catalog_call_id": "KK3fofUcmxM-01",
+      "video_id": "KK3fofUcmxM",
+      "youtube_url": "https://www.youtube.com/watch?v=KK3fofUcmxM",
+      "youtube_publication_date": "2026-11-16",
+      "audio_publication_url": "https://rutube.ru/video/da15aac4644660a3c5c930f57822f2a2/",
+      "timestamp_url": "https://rutube.ru/video/da15aac4644660a3c5c930f57822f2a2/?t=72",
+      "sector": "падел-корты",
+      "origin": "проверочная покупка",
+      "direction_at_seller": "входящий",
+      "scope": "published",
+      "native_publication_edits": "known_or_possible",
+      "n_frames": 6383034,
+      "channels": 2,
+      "sample_rate_hz": 44100,
+      "codec": "FLAC",
+      "pcm_bits": 16,
+      "duration_s": 144.74,
+      "sha256": "3a397b9978f3258c78b4c6c1d2942c087608aae29f62f9ecebf247acf218b075",
+      "pcm_sha256": "5c8305fa7330ab1d9f03cb9cca058b7d43507d2da9511c68a5847dc404b236a6",
+      "source_id": "SH",
+      "kind": "calls",
+      "campaign_id": null,
+      "seller_id": null,
+      "recurring_presenter_id": "SH-presenter",
+      "client_id": null,
+      "permission_status": "author_permission_reported_by_project_author_2026-12-07",
+      "acoustic_policy": "per_contiguous_segment_only",
+      "crm_outcome": "unknown",
+      "prior_verification": "content_checked",
+      "prior_method": "local_ASR_and_signal; reference captions or video when informative",
+      "calibration": false,
+      "segments": [
+        {
+          "part": 1,
+          "source_s": [
+            72.25,
+            104.63
+          ],
+          "clip_frames": [
+            0,
+            1427958
+          ],
+          "pcm_sha256": "d331fbeeb1d1cd9796d069f4d0917595c86ee473dffdc985526c5c434650305d"
+        },
+        {
+          "part": 2,
+          "source_s": [
+            123.74,
+            236.1
+          ],
+          "clip_frames": [
+            1427958,
+            6383034
+          ],
+          "pcm_sha256": "0d6ec59ff3bee720a9a6bade5b82af7b29656690600fae3c7d51f7d7fe78a288"
+        }
+      ]
+    },
+    {
+      "call_id": "KK3fofUcmxM-02",
+      "case_group": "KK3fofUcmxM-02",
+      "catalog_call_id": "KK3fofUcmxM-02",
+      "video_id": "KK3fofUcmxM",
+      "youtube_url": "https://www.youtube.com/watch?v=KK3fofUcmxM",
+      "youtube_publication_date": "2026-11-16",
+      "audio_publication_url": "https://rutube.ru/video/da15aac4644660a3c5c930f57822f2a2/",
+      "timestamp_url": "https://rutube.ru/video/da15aac4644660a3c5c930f57822f2a2/?t=601",
+      "sector": "падел-корты",
+      "origin": "проверочная покупка",
+      "direction_at_seller": "входящий",
+      "scope": "published",
+      "native_publication_edits": "known_or_possible",
+      "n_frames": 11102175,
+      "channels": 2,
+      "sample_rate_hz": 44100,
+      "codec": "FLAC",
+      "pcm_bits": 16,
+      "duration_s": 251.75,
+      "sha256": "482b81c63f22c4c46f026e74709e9a7ee47a4ace6349e55241c7a8df5fdaeca1",
+      "pcm_sha256": "1b1fad9d687fd12ff7d67e8498034a5229992d422d64e3215b90d502082505d4",
+      "source_id": "SH",
+      "kind": "calls",
+      "campaign_id": null,
+      "seller_id": null,
+      "recurring_presenter_id": "SH-presenter",
+      "client_id": null,
+      "permission_status": "author_permission_reported_by_project_author_2026-12-07",
+      "acoustic_policy": "per_contiguous_segment_only",
+      "crm_outcome": "unknown",
+      "prior_verification": "content_checked",
+      "prior_method": "local_ASR_and_signal; reference captions or video when informative",
+      "calibration": false,
+      "segments": [
+        {
+          "part": 1,
+          "source_s": [
+            601.1,
+            852.85
+          ],
+          "clip_frames": [
+            0,
+            11102175
+          ],
+          "pcm_sha256": "1b1fad9d687fd12ff7d67e8498034a5229992d422d64e3215b90d502082505d4"
+        }
+      ]
+    },
+    {
+      "call_id": "VtMMQI8xAp8-office43",
+      "case_group": "VtMMQI8xAp8-office43",
+      "catalog_call_id": "unknown",
+      "video_id": "VtMMQI8xAp8",
+      "youtube_url": "https://www.youtube.com/watch?v=VtMMQI8xAp8",
+      "youtube_publication_date": "2023-11-16",
+      "audio_publication_url": "https://rutube.ru/video/bfe553cc840a60461f6c4a4b89599d45/",
+      "timestamp_url": "https://rutube.ru/video/bfe553cc840a60461f6c4a4b89599d45/?t=2575",
+      "sector": "регистрация товарных знаков",
+      "origin": "звонок менеджера в действующем отделе продаж",
+      "direction_at_seller": "исходящий",
+      "scope": "published",
+      "native_publication_edits": "known_or_possible",
+      "n_frames": 2701125,
+      "channels": 2,
+      "sample_rate_hz": 44100,
+      "codec": "FLAC",
+      "pcm_bits": 16,
+      "duration_s": 61.25,
+      "sha256": "d2eb99461c8fffe9993eaa069ff2cb45b3aba16e7a88ab4e67455ce9bfb63ccf",
+      "pcm_sha256": "51cba31504e6bf9a637f72f62fbf2d6f405c06a1f44338b044760add6048bc03",
+      "source_id": "SH",
+      "kind": "calls",
+      "campaign_id": null,
+      "seller_id": null,
+      "recurring_presenter_id": "SH-presenter",
+      "client_id": null,
+      "permission_status": "author_permission_reported_by_project_author_2026-12-07",
+      "acoustic_policy": "per_contiguous_segment_only",
+      "crm_outcome": "unknown",
+      "prior_verification": "content_checked",
+      "prior_method": "local_ASR_and_signal; reference captions or video when informative",
+      "calibration": false,
+      "segments": [
+        {
+          "part": 1,
+          "source_s": [
+            2575.88,
+            2637.13
+          ],
+          "clip_frames": [
+            0,
+            2701125
+          ],
+          "pcm_sha256": "51cba31504e6bf9a637f72f62fbf2d6f405c06a1f44338b044760add6048bc03"
+        }
+      ]
+    },
+    {
+      "call_id": "YtlJucxMyns-01",
+      "case_group": "YtlJucxMyns-01",
+      "catalog_call_id": "YtlJucxMyns-01",
+      "video_id": "YtlJucxMyns",
+      "youtube_url": "https://www.youtube.com/watch?v=YtlJucxMyns",
+      "youtube_publication_date": "2020-12-21",
+      "audio_publication_url": "https://rutube.ru/video/a3cc9e0b213585c20571baa924944e5f/",
+      "timestamp_url": "https://rutube.ru/video/a3cc9e0b213585c20571baa924944e5f/?t=115",
+      "sector": "полиграфия",
+      "origin": "проверочная покупка",
+      "direction_at_seller": "входящий",
+      "scope": "published",
+      "native_publication_edits": "known_or_possible",
+      "n_frames": 3362625,
+      "channels": 2,
+      "sample_rate_hz": 44100,
+      "codec": "FLAC",
+      "pcm_bits": 16,
+      "duration_s": 76.25,
+      "sha256": "8c04d883a5241a1e3109d0fb4b378d7f035a78bbcb71fff2b18be902c29fb375",
+      "pcm_sha256": "40c410b405b0916166701bba11b1d24ac4728fa28f8d438832decba0ae754dd7",
+      "source_id": "SH",
+      "kind": "calls",
+      "campaign_id": null,
+      "seller_id": null,
+      "recurring_presenter_id": "SH-presenter",
+      "client_id": null,
+      "permission_status": "author_permission_reported_by_project_author_2026-12-07",
+      "acoustic_policy": "per_contiguous_segment_only",
+      "crm_outcome": "unknown",
+      "prior_verification": "content_checked",
+      "prior_method": "local_ASR_and_signal; reference captions or video when informative",
+      "calibration": false,
+      "segments": [
+        {
+          "part": 1,
+          "source_s": [
+            115.85,
+            192.1
+          ],
+          "clip_frames": [
+            0,
+            3362625
+          ],
+          "pcm_sha256": "40c410b405b0916166701bba11b1d24ac4728fa28f8d438832decba0ae754dd7"
+        }
+      ]
+    },
+    {
+      "call_id": "YtlJucxMyns-02",
+      "case_group": "YtlJucxMyns-02",
+      "catalog_call_id": "YtlJucxMyns-02",
+      "video_id": "YtlJucxMyns",
+      "youtube_url": "https://www.youtube.com/watch?v=YtlJucxMyns",
+      "youtube_publication_date": "2020-12-21",
+      "audio_publication_url": "https://rutube.ru/video/a3cc9e0b213585c20571baa924944e5f/",
+      "timestamp_url": "https://rutube.ru/video/a3cc9e0b213585c20571baa924944e5f/?t=284",
+      "sector": "полиграфия",
+      "origin": "проверочная покупка",
+      "direction_at_seller": "входящий",
+      "scope": "published",
+      "native_publication_edits": "known_or_possible",
+      "n_frames": 3197250,
+      "channels": 2,
+      "sample_rate_hz": 44100,
+      "codec": "FLAC",
+      "pcm_bits": 16,
+      "duration_s": 72.5,
+      "sha256": "8b6d60ae18ea961de304785b7a928bbb2f80f42c47f0c44043aba348ab50c15b",
+      "pcm_sha256": "de905cf143ad2e557cf3ea02ea43aa42e1266987bd54f54eae2ea2829503980f",
+      "source_id": "SH",
+      "kind": "calls",
+      "campaign_id": null,
+      "seller_id": null,
+      "recurring_presenter_id": "SH-presenter",
+      "client_id": null,
+      "permission_status": "author_permission_reported_by_project_author_2026-12-07",
+      "acoustic_policy": "per_contiguous_segment_only",
+      "crm_outcome": "unknown",
+      "prior_verification": "content_checked",
+      "prior_method": "local_ASR_and_signal; reference captions or video when informative",
+      "calibration": false,
+      "segments": [
+        {
+          "part": 1,
+          "source_s": [
+            284.05,
+            356.55
+          ],
+          "clip_frames": [
+            0,
+            3197250
+          ],
+          "pcm_sha256": "de905cf143ad2e557cf3ea02ea43aa42e1266987bd54f54eae2ea2829503980f"
+        }
+      ]
+    },
+    {
+      "call_id": "YtlJucxMyns-03",
+      "case_group": "YtlJucxMyns-03",
+      "catalog_call_id": "YtlJucxMyns-03",
+      "video_id": "YtlJucxMyns",
+      "youtube_url": "https://www.youtube.com/watch?v=YtlJucxMyns",
+      "youtube_publication_date": "2020-12-21",
+      "audio_publication_url": "https://rutube.ru/video/a3cc9e0b213585c20571baa924944e5f/",
+      "timestamp_url": "https://rutube.ru/video/a3cc9e0b213585c20571baa924944e5f/?t=483",
+      "sector": "банковские вклады",
+      "origin": "проверочная покупка",
+      "direction_at_seller": "входящий",
+      "scope": "published",
+      "native_publication_edits": "known_or_possible",
+      "n_frames": 2448432,
+      "channels": 2,
+      "sample_rate_hz": 44100,
+      "codec": "FLAC",
+      "pcm_bits": 16,
+      "duration_s": 55.52,
+      "sha256": "b02b618674a4db2e2703458cadaceaa8930c7119d28fb6ae7757dcc574cb18b0",
+      "pcm_sha256": "d2014833e48153451f66c344fb0901bb78d6c9aa4ec8fb93df2d747302869a22",
+      "source_id": "SH",
+      "kind": "calls",
+      "campaign_id": null,
+      "seller_id": null,
+      "recurring_presenter_id": "SH-presenter",
+      "client_id": null,
+      "permission_status": "author_permission_reported_by_project_author_2026-12-07",
+      "acoustic_policy": "per_contiguous_segment_only",
+      "crm_outcome": "unknown",
+      "prior_verification": "content_checked",
+      "prior_method": "local_ASR_and_signal; reference captions or video when informative",
+      "calibration": false,
+      "segments": [
+        {
+          "part": 1,
+          "source_s": [
+            483.48,
+            539.0
+          ],
+          "clip_frames": [
+            0,
+            2448432
+          ],
+          "pcm_sha256": "d2014833e48153451f66c344fb0901bb78d6c9aa4ec8fb93df2d747302869a22"
+        }
+      ]
+    },
+    {
+      "call_id": "YtlJucxMyns-05",
+      "case_group": "YtlJucxMyns-05",
+      "catalog_call_id": "YtlJucxMyns-05",
+      "video_id": "YtlJucxMyns",
+      "youtube_url": "https://www.youtube.com/watch?v=YtlJucxMyns",
+      "youtube_publication_date": "2020-12-21",
+      "audio_publication_url": "https://rutube.ru/video/a3cc9e0b213585c20571baa924944e5f/",
+      "timestamp_url": "https://rutube.ru/video/a3cc9e0b213585c20571baa924944e5f/?t=702",
+      "sector": "продажа коттеджей",
+      "origin": "проверочная покупка",
+      "direction_at_seller": "входящий",
+      "scope": "published",
+      "native_publication_edits": "known_or_possible",
+      "n_frames": 1541295,
+      "channels": 2,
+      "sample_rate_hz": 44100,
+      "codec": "FLAC",
+      "pcm_bits": 16,
+      "duration_s": 34.95,
+      "sha256": "e755576953e4831c1ebd9eebb98da41536b57c7d3604acda02f5010cf178f4d4",
+      "pcm_sha256": "4e59a84b1f121627702b5802463bde8e2b061661f8ffd10559436941110411fb",
+      "source_id": "SH",
+      "kind": "calls",
+      "campaign_id": null,
+      "seller_id": null,
+      "recurring_presenter_id": "SH-presenter",
+      "client_id": null,
+      "permission_status": "author_permission_reported_by_project_author_2026-12-07",
+      "acoustic_policy": "per_contiguous_segment_only",
+      "crm_outcome": "unknown",
+      "prior_verification": "content_checked",
+      "prior_method": "local_ASR_and_signal; reference captions or video when informative",
+      "calibration": false,
+      "segments": [
+        {
+          "part": 1,
+          "source_s": [
+            702.27,
+            737.22
+          ],
+          "clip_frames": [
+            0,
+            1541295
+          ],
+          "pcm_sha256": "4e59a84b1f121627702b5802463bde8e2b061661f8ffd10559436941110411fb"
+        }
+      ]
+    },
+    {
+      "call_id": "hv4Gn30VvWE-01",
+      "case_group": "hv4Gn30VvWE-01",
+      "catalog_call_id": "hv4Gn30VvWE-01",
+      "video_id": "hv4Gn30VvWE",
+      "youtube_url": "https://www.youtube.com/watch?v=hv4Gn30VvWE",
+      "youtube_publication_date": "2023-10-27",
+      "audio_publication_url": "https://rutube.ru/video/975afd28e9d8618cae94525fed5387ec/",
+      "timestamp_url": "https://rutube.ru/video/975afd28e9d8618cae94525fed5387ec/?t=10",
+      "sector": "регистрация товарных знаков",
+      "origin": "проверочная покупка",
+      "direction_at_seller": "входящий",
+      "scope": "published",
+      "native_publication_edits": "known_or_possible",
+      "n_frames": 2004345,
+      "channels": 2,
+      "sample_rate_hz": 44100,
+      "codec": "FLAC",
+      "pcm_bits": 16,
+      "duration_s": 45.45,
+      "sha256": "0b8f03a89f7aa82fd3f440ee45db8e97cdceacdc2a7e0028c8fadbe5b0a8b66f",
+      "pcm_sha256": "969fb50a09b68ed47e61a863328536f8741f660d494c5844f233de8949b6765d",
+      "source_id": "SH",
+      "kind": "calls",
+      "campaign_id": null,
+      "seller_id": null,
+      "recurring_presenter_id": "SH-presenter",
+      "client_id": null,
+      "permission_status": "author_permission_reported_by_project_author_2026-12-07",
+      "acoustic_policy": "per_contiguous_segment_only",
+      "crm_outcome": "unknown",
+      "prior_verification": "content_checked",
+      "prior_method": "local_ASR_and_signal; reference captions or video when informative",
+      "calibration": false,
+      "segments": [
+        {
+          "part": 1,
+          "source_s": [
+            10.15,
+            55.6
+          ],
+          "clip_frames": [
+            0,
+            2004345
+          ],
+          "pcm_sha256": "969fb50a09b68ed47e61a863328536f8741f660d494c5844f233de8949b6765d"
+        }
+      ]
+    },
+    {
+      "call_id": "k2DxtJaeC8o-01",
+      "case_group": "k2DxtJaeC8o-01",
+      "catalog_call_id": "k2DxtJaeC8o-01",
+      "video_id": "k2DxtJaeC8o",
+      "youtube_url": "https://www.youtube.com/watch?v=k2DxtJaeC8o",
+      "youtube_publication_date": "2021-08-18",
+      "audio_publication_url": "https://rutube.ru/video/b63fb4187e12fa69c37cfe4d190bc3bb/",
+      "timestamp_url": "https://rutube.ru/video/b63fb4187e12fa69c37cfe4d190bc3bb/?t=180",
+      "sector": "медицинское оборудование",
+      "origin": "представлено автором как клиентский разговор",
+      "direction_at_seller": "unknown",
+      "scope": "excerpt",
+      "native_publication_edits": "known_or_possible",
+      "n_frames": 3135951,
+      "channels": 2,
+      "sample_rate_hz": 44100,
+      "codec": "FLAC",
+      "pcm_bits": 16,
+      "duration_s": 71.11,
+      "sha256": "a366156853b5e30a782683e5e72e491ab2b1add80c496e6e762c4d136b4e1e5f",
+      "pcm_sha256": "b4d67b5d3775cd5915853ff7ee2c4c0d342957601251369025cd51ffb61bcb21",
+      "source_id": "SH",
+      "kind": "calls",
+      "campaign_id": null,
+      "seller_id": null,
+      "recurring_presenter_id": "SH-presenter",
+      "client_id": null,
+      "permission_status": "author_permission_reported_by_project_author_2026-12-07",
+      "acoustic_policy": "per_contiguous_segment_only",
+      "crm_outcome": "unknown",
+      "prior_verification": "content_checked",
+      "prior_method": "local_ASR_and_signal; reference captions or video when informative",
+      "calibration": false,
+      "segments": [
+        {
+          "part": 1,
+          "source_s": [
+            180.1,
+            196.37
+          ],
+          "clip_frames": [
+            0,
+            717507
+          ],
+          "pcm_sha256": "c5df88b540ebce2e33c627cf202530a5efceea7c21d2aaacd86d375895b2d53f"
+        },
+        {
+          "part": 2,
+          "source_s": [
+            208.37,
+            212.82
+          ],
+          "clip_frames": [
+            717507,
+            913752
+          ],
+          "pcm_sha256": "8224402e69b28d30d9e3deba3e7fa3c42ad035b7ae873eb9d74d1c565e40afa6"
+        },
+        {
+          "part": 3,
+          "source_s": [
+            224.45,
+            246.11
+          ],
+          "clip_frames": [
+            913752,
+            1868958
+          ],
+          "pcm_sha256": "aa3137a03bb340276bb74e7b6cded5ecf18a1023e0ca1bec4703a42a16d094e2"
+        },
+        {
+          "part": 4,
+          "source_s": [
+            272.62,
+            299.04
+          ],
+          "clip_frames": [
+            1868958,
+            3034080
+          ],
+          "pcm_sha256": "3dda580b941c4ab2f7e01cc1b5f90617ad51f1c8a2404c11a7ad1a4b598f929b"
+        },
+        {
+          "part": 5,
+          "source_s": [
+            307.94,
+            310.25
+          ],
+          "clip_frames": [
+            3034080,
+            3135951
+          ],
+          "pcm_sha256": "2a9458cad25fb49957616e7ba2b84a52031ee479bd807955bce3ba2c991f1fe8"
+        }
+      ]
+    },
+    {
+      "call_id": "k2DxtJaeC8o-02",
+      "case_group": "k2DxtJaeC8o-02",
+      "catalog_call_id": "k2DxtJaeC8o-02",
+      "video_id": "k2DxtJaeC8o",
+      "youtube_url": "https://www.youtube.com/watch?v=k2DxtJaeC8o",
+      "youtube_publication_date": "2021-08-18",
+      "audio_publication_url": "https://rutube.ru/video/b63fb4187e12fa69c37cfe4d190bc3bb/",
+      "timestamp_url": "https://rutube.ru/video/b63fb4187e12fa69c37cfe4d190bc3bb/?t=566",
+      "sector": "оборудование",
+      "origin": "представлено автором как клиентский разговор",
+      "direction_at_seller": "unknown",
+      "scope": "excerpt",
+      "native_publication_edits": "known_or_possible",
+      "n_frames": 835695,
+      "channels": 2,
+      "sample_rate_hz": 44100,
+      "codec": "FLAC",
+      "pcm_bits": 16,
+      "duration_s": 18.95,
+      "sha256": "fdb309ca1c448ebf8b4c5e356f86db38a3d82917d99ca0109ef059e6352d8052",
+      "pcm_sha256": "6e5fc9fb1c4cda93ab25dcfea82d51f41e670a9cc2d623ff4fc5470d729ffaf6",
+      "source_id": "SH",
+      "kind": "calls",
+      "campaign_id": null,
+      "seller_id": null,
+      "recurring_presenter_id": "SH-presenter",
+      "client_id": null,
+      "permission_status": "author_permission_reported_by_project_author_2026-12-07",
+      "acoustic_policy": "per_contiguous_segment_only",
+      "crm_outcome": "unknown",
+      "prior_verification": "content_checked",
+      "prior_method": "local_ASR_and_signal; reference captions or video when informative",
+      "calibration": false,
+      "segments": [
+        {
+          "part": 1,
+          "source_s": [
+            566.15,
+            571.48
+          ],
+          "clip_frames": [
+            0,
+            235053
+          ],
+          "pcm_sha256": "8f99b4f5f9794917f96802d2031371ff4e9a9072ec5ecd8a6054fffddcf2cea8"
+        },
+        {
+          "part": 2,
+          "source_s": [
+            583.88,
+            597.5
+          ],
+          "clip_frames": [
+            235053,
+            835695
+          ],
+          "pcm_sha256": "f986321cc3e75a4d354edc032611ed35c75a85bbbbef9d640d125e253247a0f2"
+        }
+      ]
+    },
+    {
+      "call_id": "k2DxtJaeC8o-03",
+      "case_group": "k2DxtJaeC8o-03",
+      "catalog_call_id": "k2DxtJaeC8o-03",
+      "video_id": "k2DxtJaeC8o",
+      "youtube_url": "https://www.youtube.com/watch?v=k2DxtJaeC8o",
+      "youtube_publication_date": "2021-08-18",
+      "audio_publication_url": "https://rutube.ru/video/b63fb4187e12fa69c37cfe4d190bc3bb/",
+      "timestamp_url": "https://rutube.ru/video/b63fb4187e12fa69c37cfe4d190bc3bb/?t=848",
+      "sector": "организация детских праздников",
+      "origin": "представлено автором как клиентский разговор",
+      "direction_at_seller": "unknown",
+      "scope": "excerpt_speed",
+      "native_publication_edits": "known_or_possible",
+      "n_frames": 553896,
+      "channels": 2,
+      "sample_rate_hz": 44100,
+      "codec": "FLAC",
+      "pcm_bits": 16,
+      "duration_s": 12.56,
+      "sha256": "3c21460d515aa4fe4c39868248f27cd86dc609a33e476b63269d0407611e4e3d",
+      "pcm_sha256": "94fff564270237ebd89ec181506f2c69764e36caa32f746232d238b34cf295f4",
+      "source_id": "SH",
+      "kind": "calls",
+      "campaign_id": null,
+      "seller_id": null,
+      "recurring_presenter_id": "SH-presenter",
+      "client_id": null,
+      "permission_status": "author_permission_reported_by_project_author_2026-12-07",
+      "acoustic_policy": "exclude_rate_pauses_pitch",
+      "crm_outcome": "unknown",
+      "prior_verification": "content_checked",
+      "prior_method": "local_ASR_and_signal; reference captions or video when informative",
+      "calibration": false,
+      "segments": [
+        {
+          "part": 1,
+          "source_s": [
+            848.5,
+            861.06
+          ],
+          "clip_frames": [
+            0,
+            553896
+          ],
+          "pcm_sha256": "94fff564270237ebd89ec181506f2c69764e36caa32f746232d238b34cf295f4"
+        }
+      ]
+    },
+    {
+      "call_id": "k2DxtJaeC8o-04",
+      "case_group": "k2DxtJaeC8o-04",
+      "catalog_call_id": "k2DxtJaeC8o-04",
+      "video_id": "k2DxtJaeC8o",
+      "youtube_url": "https://www.youtube.com/watch?v=k2DxtJaeC8o",
+      "youtube_publication_date": "2021-08-18",
+      "audio_publication_url": "https://rutube.ru/video/b63fb4187e12fa69c37cfe4d190bc3bb/",
+      "timestamp_url": "https://rutube.ru/video/b63fb4187e12fa69c37cfe4d190bc3bb/?t=962",
+      "sector": "unknown",
+      "origin": "представлено автором как клиентский разговор",
+      "direction_at_seller": "unknown",
+      "scope": "excerpt",
+      "native_publication_edits": "known_or_possible",
+      "n_frames": 798651,
+      "channels": 2,
+      "sample_rate_hz": 44100,
+      "codec": "FLAC",
+      "pcm_bits": 16,
+      "duration_s": 18.11,
+      "sha256": "9c4ae47382bde1a086b14483ae7032e2b0de95fde718dcfbc7c8a65fb1399bf0",
+      "pcm_sha256": "6e567baa2cd4a8410438c44e6414085282e34f117da581eacf7bc1f14a2283c7",
+      "source_id": "SH",
+      "kind": "calls",
+      "campaign_id": null,
+      "seller_id": null,
+      "recurring_presenter_id": "SH-presenter",
+      "client_id": null,
+      "permission_status": "author_permission_reported_by_project_author_2026-12-07",
+      "acoustic_policy": "per_contiguous_segment_only",
+      "crm_outcome": "unknown",
+      "prior_verification": "content_checked",
+      "prior_method": "local_ASR_and_signal; reference captions or video when informative",
+      "calibration": false,
+      "segments": [
+        {
+          "part": 1,
+          "source_s": [
+            962.51,
+            980.62
+          ],
+          "clip_frames": [
+            0,
+            798651
+          ],
+          "pcm_sha256": "6e567baa2cd4a8410438c44e6414085282e34f117da581eacf7bc1f14a2283c7"
+        }
+      ]
+    },
+    {
+      "call_id": "k2DxtJaeC8o-05",
+      "case_group": "k2DxtJaeC8o-05",
+      "catalog_call_id": "k2DxtJaeC8o-05",
+      "video_id": "k2DxtJaeC8o",
+      "youtube_url": "https://www.youtube.com/watch?v=k2DxtJaeC8o",
+      "youtube_publication_date": "2021-08-18",
+      "audio_publication_url": "https://rutube.ru/video/b63fb4187e12fa69c37cfe4d190bc3bb/",
+      "timestamp_url": "https://rutube.ru/video/b63fb4187e12fa69c37cfe4d190bc3bb/?t=1074",
+      "sector": "промышленные станки",
+      "origin": "обращение, организованное для разбора",
+      "direction_at_seller": "unknown",
+      "scope": "excerpt_one",
+      "native_publication_edits": "known_or_possible",
+      "n_frames": 1708875,
+      "channels": 2,
+      "sample_rate_hz": 44100,
+      "codec": "FLAC",
+      "pcm_bits": 16,
+      "duration_s": 38.75,
+      "sha256": "a08a0494b3036d9faf9aa4429585ea36d4fea13dbe56e2fe9d72db8da9eebd6b",
+      "pcm_sha256": "079aaa19d6d2008a02a300ece85a1379bf7f8d2ba2d985b58c0ba34ec7984a9b",
+      "source_id": "SH",
+      "kind": "context",
+      "campaign_id": null,
+      "seller_id": null,
+      "recurring_presenter_id": "SH-presenter",
+      "client_id": null,
+      "permission_status": "author_permission_reported_by_project_author_2026-12-07",
+      "acoustic_policy": "per_contiguous_segment_only",
+      "crm_outcome": "unknown",
+      "prior_verification": "content_checked",
+      "prior_method": "local_ASR_and_signal; reference captions or video when informative",
+      "calibration": false,
+      "segments": [
+        {
+          "part": 1,
+          "source_s": [
+            1074.2,
+            1078.75
+          ],
+          "clip_frames": [
+            0,
+            200655
+          ],
+          "pcm_sha256": "1cd30c8b818112ee1b2b78a62f0743f5d3b27fa8a918b28c5f36046d08e25aa2"
+        },
+        {
+          "part": 2,
+          "source_s": [
+            1090.77,
+            1105.47
+          ],
+          "clip_frames": [
+            200655,
+            848925
+          ],
+          "pcm_sha256": "7b01f79c5a00274d34e28ed907ca2e0c559d26a958b755e5b408a8a7589260ef"
+        },
+        {
+          "part": 3,
+          "source_s": [
+            1110.6,
+            1130.1
+          ],
+          "clip_frames": [
+            848925,
+            1708875
+          ],
+          "pcm_sha256": "9e744518bf7bc4dbc89ef434e6c1646a3e35a054df4a193c7a452e85743cd5e4"
+        }
+      ]
+    },
+    {
+      "call_id": "k2DxtJaeC8o-05-followup",
+      "case_group": "k2DxtJaeC8o-05",
+      "catalog_call_id": "k2DxtJaeC8o-05",
+      "video_id": "k2DxtJaeC8o",
+      "youtube_url": "https://www.youtube.com/watch?v=k2DxtJaeC8o",
+      "youtube_publication_date": "2021-08-18",
+      "audio_publication_url": "https://rutube.ru/video/b63fb4187e12fa69c37cfe4d190bc3bb/",
+      "timestamp_url": "https://rutube.ru/video/b63fb4187e12fa69c37cfe4d190bc3bb/?t=1153",
+      "sector": "промышленные станки",
+      "origin": "обращение, организованное для разбора",
+      "direction_at_seller": "исходящий от менеджера",
+      "scope": "excerpt",
+      "native_publication_edits": "known_or_possible",
+      "n_frames": 1112202,
+      "channels": 2,
+      "sample_rate_hz": 44100,
+      "codec": "FLAC",
+      "pcm_bits": 16,
+      "duration_s": 25.22,
+      "sha256": "75b47647c619f72b0756517c563922eb3fa3e75769d531049af8ec0aa1db8c78",
+      "pcm_sha256": "7045b699e029e6902558651a362a5a4211849790593948f85bf5688c8c5dca09",
+      "source_id": "SH",
+      "kind": "calls",
+      "campaign_id": null,
+      "seller_id": null,
+      "recurring_presenter_id": "SH-presenter",
+      "client_id": null,
+      "permission_status": "author_permission_reported_by_project_author_2026-12-07",
+      "acoustic_policy": "per_contiguous_segment_only",
+      "crm_outcome": "unknown",
+      "prior_verification": "content_checked",
+      "prior_method": "local_ASR_and_signal; reference captions or video when informative",
+      "calibration": false,
+      "segments": [
+        {
+          "part": 1,
+          "source_s": [
+            1153.86,
+            1179.08
+          ],
+          "clip_frames": [
+            0,
+            1112202
+          ],
+          "pcm_sha256": "7045b699e029e6902558651a362a5a4211849790593948f85bf5688c8c5dca09"
+        }
+      ]
+    },
+    {
+      "call_id": "q707tQ-9olk-01",
+      "case_group": "q707tQ-9olk-01",
+      "catalog_call_id": "q707tQ-9olk-01",
+      "video_id": "q707tQ-9olk",
+      "youtube_url": "https://www.youtube.com/watch?v=q707tQ-9olk",
+      "youtube_publication_date": "2016-11-10",
+      "audio_publication_url": "https://rutube.ru/video/26d9058136c406ecf1a40133e99cee43/",
+      "timestamp_url": "https://rutube.ru/video/26d9058136c406ecf1a40133e99cee43/?t=38",
+      "sector": "создание сайтов",
+      "origin": "исходящие звонки автора в компании",
+      "direction_at_seller": "исходящий",
+      "scope": "published",
+      "native_publication_edits": "known_or_possible",
+      "n_frames": 6860637,
+      "channels": 2,
+      "sample_rate_hz": 44100,
+      "codec": "FLAC",
+      "pcm_bits": 16,
+      "duration_s": 155.57,
+      "sha256": "4d8d2ba74ecaa85b09a48926afdf679c2b64a8adcbe972f97cb1157add5538cd",
+      "pcm_sha256": "364ef8183e909c42f26317e2a7b4f54f2b7c6bf37cd789370eda3de21cdfdd28",
+      "source_id": "SH",
+      "kind": "calls",
+      "campaign_id": null,
+      "seller_id": "SH-presenter",
+      "recurring_presenter_id": "SH-presenter",
+      "client_id": null,
+      "permission_status": "author_permission_reported_by_project_author_2026-12-07",
+      "acoustic_policy": "per_contiguous_segment_only",
+      "crm_outcome": "unknown",
+      "prior_verification": "content_checked",
+      "prior_method": "local_ASR_and_signal; reference captions or video when informative",
+      "calibration": false,
+      "segments": [
+        {
+          "part": 1,
+          "source_s": [
+            38.46,
+            194.03
+          ],
+          "clip_frames": [
+            0,
+            6860637
+          ],
+          "pcm_sha256": "364ef8183e909c42f26317e2a7b4f54f2b7c6bf37cd789370eda3de21cdfdd28"
+        }
+      ]
+    },
+    {
+      "call_id": "q707tQ-9olk-02",
+      "case_group": "q707tQ-9olk-02",
+      "catalog_call_id": "q707tQ-9olk-02",
+      "video_id": "q707tQ-9olk",
+      "youtube_url": "https://www.youtube.com/watch?v=q707tQ-9olk",
+      "youtube_publication_date": "2016-11-10",
+      "audio_publication_url": "https://rutube.ru/video/26d9058136c406ecf1a40133e99cee43/",
+      "timestamp_url": "https://rutube.ru/video/26d9058136c406ecf1a40133e99cee43/?t=267",
+      "sector": "создание сайтов",
+      "origin": "исходящие звонки автора в компании",
+      "direction_at_seller": "исходящий",
+      "scope": "published",
+      "native_publication_edits": "known_or_possible",
+      "n_frames": 15388695,
+      "channels": 2,
+      "sample_rate_hz": 44100,
+      "codec": "FLAC",
+      "pcm_bits": 16,
+      "duration_s": 348.95,
+      "sha256": "4f5c1170d9cecb2d70c29271847ac67e72a6c1026018334c0a6378e6fde4b20f",
+      "pcm_sha256": "21c63d79280b4d15304a234c3be0350399edb04c98d1ad8ae0fab28ae5b90225",
+      "source_id": "SH",
+      "kind": "calls",
+      "campaign_id": null,
+      "seller_id": "SH-presenter",
+      "recurring_presenter_id": "SH-presenter",
+      "client_id": null,
+      "permission_status": "author_permission_reported_by_project_author_2026-12-07",
+      "acoustic_policy": "per_contiguous_segment_only",
+      "crm_outcome": "unknown",
+      "prior_verification": "content_checked",
+      "prior_method": "local_ASR_and_signal; reference captions or video when informative",
+      "calibration": false,
+      "segments": [
+        {
+          "part": 1,
+          "source_s": [
+            267.45,
+            616.4
+          ],
+          "clip_frames": [
+            0,
+            15388695
+          ],
+          "pcm_sha256": "21c63d79280b4d15304a234c3be0350399edb04c98d1ad8ae0fab28ae5b90225"
+        }
+      ]
+    },
+    {
+      "call_id": "q707tQ-9olk-03",
+      "case_group": "q707tQ-9olk-03",
+      "catalog_call_id": "q707tQ-9olk-03",
+      "video_id": "q707tQ-9olk",
+      "youtube_url": "https://www.youtube.com/watch?v=q707tQ-9olk",
+      "youtube_publication_date": "2016-11-10",
+      "audio_publication_url": "https://rutube.ru/video/26d9058136c406ecf1a40133e99cee43/",
+      "timestamp_url": "https://rutube.ru/video/26d9058136c406ecf1a40133e99cee43/?t=712",
+      "sector": "аудит и продвижение сайтов",
+      "origin": "исходящие звонки автора в компании",
+      "direction_at_seller": "исходящий",
+      "scope": "published",
+      "native_publication_edits": "known_or_possible",
+      "n_frames": 9306423,
+      "channels": 2,
+      "sample_rate_hz": 44100,
+      "codec": "FLAC",
+      "pcm_bits": 16,
+      "duration_s": 211.03,
+      "sha256": "f212a4743c2557e8ef17be020d446e149375cae01bfb7a86caa5b4d05abcb5fc",
+      "pcm_sha256": "57bcdc4b98b98bf4c0d44029ed0fc06b487ceec188616db9ba68ba0a79a27be2",
+      "source_id": "SH",
+      "kind": "calls",
+      "campaign_id": null,
+      "seller_id": "SH-presenter",
+      "recurring_presenter_id": "SH-presenter",
+      "client_id": null,
+      "permission_status": "author_permission_reported_by_project_author_2026-12-07",
+      "acoustic_policy": "per_contiguous_segment_only",
+      "crm_outcome": "unknown",
+      "prior_verification": "content_checked",
+      "prior_method": "local_ASR_and_signal; reference captions or video when informative",
+      "calibration": false,
+      "segments": [
+        {
+          "part": 1,
+          "source_s": [
+            712.1,
+            923.13
+          ],
+          "clip_frames": [
+            0,
+            9306423
+          ],
+          "pcm_sha256": "57bcdc4b98b98bf4c0d44029ed0fc06b487ceec188616db9ba68ba0a79a27be2"
+        }
+      ]
+    },
+    {
+      "call_id": "q707tQ-9olk-04",
+      "case_group": "q707tQ-9olk-04",
+      "catalog_call_id": "q707tQ-9olk-04",
+      "video_id": "q707tQ-9olk",
+      "youtube_url": "https://www.youtube.com/watch?v=q707tQ-9olk",
+      "youtube_publication_date": "2016-11-10",
+      "audio_publication_url": "https://rutube.ru/video/26d9058136c406ecf1a40133e99cee43/",
+      "timestamp_url": "https://rutube.ru/video/26d9058136c406ecf1a40133e99cee43/?t=1114",
+      "sector": "создание сайтов",
+      "origin": "исходящие звонки автора в компании",
+      "direction_at_seller": "исходящий",
+      "scope": "published",
+      "native_publication_edits": "known_or_possible",
+      "n_frames": 10668672,
+      "channels": 2,
+      "sample_rate_hz": 44100,
+      "codec": "FLAC",
+      "pcm_bits": 16,
+      "duration_s": 241.92,
+      "sha256": "4bc95fa0c990bfa6bbed4322d3e7fe67c3553cb0c567f5da527db656691d2a8a",
+      "pcm_sha256": "aea63f88de4ac57b42b8676bcd8625cdbc5da95112f7c9e52089c1c2f2e280b6",
+      "source_id": "SH",
+      "kind": "calls",
+      "campaign_id": null,
+      "seller_id": "SH-presenter",
+      "recurring_presenter_id": "SH-presenter",
+      "client_id": null,
+      "permission_status": "author_permission_reported_by_project_author_2026-12-07",
+      "acoustic_policy": "per_contiguous_segment_only",
+      "crm_outcome": "unknown",
+      "prior_verification": "content_checked",
+      "prior_method": "local_ASR_and_signal; reference captions or video when informative",
+      "calibration": false,
+      "segments": [
+        {
+          "part": 1,
+          "source_s": [
+            1114.75,
+            1356.67
+          ],
+          "clip_frames": [
+            0,
+            10668672
+          ],
+          "pcm_sha256": "aea63f88de4ac57b42b8676bcd8625cdbc5da95112f7c9e52089c1c2f2e280b6"
+        }
+      ]
+    },
+    {
+      "call_id": "q707tQ-9olk-04-first",
+      "case_group": "q707tQ-9olk-04",
+      "catalog_call_id": "q707tQ-9olk-04",
+      "video_id": "q707tQ-9olk",
+      "youtube_url": "https://www.youtube.com/watch?v=q707tQ-9olk",
+      "youtube_publication_date": "2016-11-10",
+      "audio_publication_url": "https://rutube.ru/video/26d9058136c406ecf1a40133e99cee43/",
+      "timestamp_url": "https://rutube.ru/video/26d9058136c406ecf1a40133e99cee43/?t=1057",
+      "sector": "создание сайтов",
+      "origin": "исходящие звонки автора в компании",
+      "direction_at_seller": "исходящий",
+      "scope": "published",
+      "native_publication_edits": "known_or_possible",
+      "n_frames": 1560699,
+      "channels": 2,
+      "sample_rate_hz": 44100,
+      "codec": "FLAC",
+      "pcm_bits": 16,
+      "duration_s": 35.39,
+      "sha256": "69587928f86b935ee98d663266765559f56633765070fb0ca31e520cad8d718f",
+      "pcm_sha256": "61e1e79ee9837c3b33d6a8413e88d9f626f999d737c0a660423625f162aa8f1a",
+      "source_id": "SH",
+      "kind": "calls",
+      "campaign_id": null,
+      "seller_id": "SH-presenter",
+      "recurring_presenter_id": "SH-presenter",
+      "client_id": null,
+      "permission_status": "author_permission_reported_by_project_author_2026-12-07",
+      "acoustic_policy": "per_contiguous_segment_only",
+      "crm_outcome": "unknown",
+      "prior_verification": "content_checked",
+      "prior_method": "local_ASR_and_signal; reference captions or video when informative",
+      "calibration": false,
+      "segments": [
+        {
+          "part": 1,
+          "source_s": [
+            1057.91,
+            1093.3
+          ],
+          "clip_frames": [
+            0,
+            1560699
+          ],
+          "pcm_sha256": "61e1e79ee9837c3b33d6a8413e88d9f626f999d737c0a660423625f162aa8f1a"
+        }
+      ]
+    },
+    {
+      "call_id": "q707tQ-9olk-05",
+      "case_group": "q707tQ-9olk-05",
+      "catalog_call_id": "q707tQ-9olk-05",
+      "video_id": "q707tQ-9olk",
+      "youtube_url": "https://www.youtube.com/watch?v=q707tQ-9olk",
+      "youtube_publication_date": "2016-11-10",
+      "audio_publication_url": "https://rutube.ru/video/26d9058136c406ecf1a40133e99cee43/",
+      "timestamp_url": "https://rutube.ru/video/26d9058136c406ecf1a40133e99cee43/?t=1478",
+      "sector": "создание сайтов",
+      "origin": "исходящие звонки автора в компании",
+      "direction_at_seller": "исходящий",
+      "scope": "published",
+      "native_publication_edits": "known_or_possible",
+      "n_frames": 1179234,
+      "channels": 2,
+      "sample_rate_hz": 44100,
+      "codec": "FLAC",
+      "pcm_bits": 16,
+      "duration_s": 26.74,
+      "sha256": "76bcf18beb0831ec72f66cb5e94874921e842d5f0cbd0228f8839d3c54f09812",
+      "pcm_sha256": "9cf5d04429fafa6fb762ec722cf470829adbaa587b3a94f9f9b1fe2f19c5727b",
+      "source_id": "SH",
+      "kind": "calls",
+      "campaign_id": null,
+      "seller_id": "SH-presenter",
+      "recurring_presenter_id": "SH-presenter",
+      "client_id": null,
+      "permission_status": "author_permission_reported_by_project_author_2026-12-07",
+      "acoustic_policy": "per_contiguous_segment_only",
+      "crm_outcome": "unknown",
+      "prior_verification": "content_checked",
+      "prior_method": "local_ASR_and_signal; reference captions or video when informative",
+      "calibration": false,
+      "segments": [
+        {
+          "part": 1,
+          "source_s": [
+            1478.48,
+            1505.22
+          ],
+          "clip_frames": [
+            0,
+            1179234
+          ],
+          "pcm_sha256": "9cf5d04429fafa6fb762ec722cf470829adbaa587b3a94f9f9b1fe2f19c5727b"
+        }
+      ]
+    },
+    {
+      "call_id": "q707tQ-9olk-06",
+      "case_group": "q707tQ-9olk-06",
+      "catalog_call_id": "q707tQ-9olk-06",
+      "video_id": "q707tQ-9olk",
+      "youtube_url": "https://www.youtube.com/watch?v=q707tQ-9olk",
+      "youtube_publication_date": "2016-11-10",
+      "audio_publication_url": "https://rutube.ru/video/26d9058136c406ecf1a40133e99cee43/",
+      "timestamp_url": "https://rutube.ru/video/26d9058136c406ecf1a40133e99cee43/?t=1598",
+      "sector": "создание сайтов",
+      "origin": "исходящие звонки автора в компании",
+      "direction_at_seller": "исходящий",
+      "scope": "published",
+      "native_publication_edits": "known_or_possible",
+      "n_frames": 2436525,
+      "channels": 2,
+      "sample_rate_hz": 44100,
+      "codec": "FLAC",
+      "pcm_bits": 16,
+      "duration_s": 55.25,
+      "sha256": "755ab78bb81cbdc8628e9c3d8dbf66adea8f61dfc37406b28c6a82379a061cd9",
+      "pcm_sha256": "46782014d17b7cd84df580b9a13f806f30d2fed3e5ffa08a23c6b86197535982",
+      "source_id": "SH",
+      "kind": "calls",
+      "campaign_id": null,
+      "seller_id": "SH-presenter",
+      "recurring_presenter_id": "SH-presenter",
+      "client_id": null,
+      "permission_status": "author_permission_reported_by_project_author_2026-12-07",
+      "acoustic_policy": "per_contiguous_segment_only",
+      "crm_outcome": "unknown",
+      "prior_verification": "content_checked",
+      "prior_method": "local_ASR_and_signal; reference captions or video when informative",
+      "calibration": false,
+      "segments": [
+        {
+          "part": 1,
+          "source_s": [
+            1598.75,
+            1654.0
+          ],
+          "clip_frames": [
+            0,
+            2436525
+          ],
+          "pcm_sha256": "46782014d17b7cd84df580b9a13f806f30d2fed3e5ffa08a23c6b86197535982"
+        }
+      ]
+    },
+    {
+      "call_id": "q707tQ-9olk-06-first",
+      "case_group": "q707tQ-9olk-06",
+      "catalog_call_id": "q707tQ-9olk-06",
+      "video_id": "q707tQ-9olk",
+      "youtube_url": "https://www.youtube.com/watch?v=q707tQ-9olk",
+      "youtube_publication_date": "2016-11-10",
+      "audio_publication_url": "https://rutube.ru/video/26d9058136c406ecf1a40133e99cee43/",
+      "timestamp_url": "https://rutube.ru/video/26d9058136c406ecf1a40133e99cee43/?t=1540",
+      "sector": "создание сайтов",
+      "origin": "исходящие звонки автора в компании",
+      "direction_at_seller": "исходящий",
+      "scope": "published",
+      "native_publication_edits": "known_or_possible",
+      "n_frames": 934479,
+      "channels": 2,
+      "sample_rate_hz": 44100,
+      "codec": "FLAC",
+      "pcm_bits": 16,
+      "duration_s": 21.19,
+      "sha256": "0e768e13086828b1f4cd192e5024c6100469cc0d2c0bef508bd77d97959b9f85",
+      "pcm_sha256": "e7f8d9f172a62e414f7f3ea7445a610f6f92c50876fc300eaf2980ade4a56ad0",
+      "source_id": "SH",
+      "kind": "calls",
+      "campaign_id": null,
+      "seller_id": "SH-presenter",
+      "recurring_presenter_id": "SH-presenter",
+      "client_id": null,
+      "permission_status": "author_permission_reported_by_project_author_2026-12-07",
+      "acoustic_policy": "per_contiguous_segment_only",
+      "crm_outcome": "unknown",
+      "prior_verification": "content_checked",
+      "prior_method": "local_ASR_and_signal; reference captions or video when informative",
+      "calibration": false,
+      "segments": [
+        {
+          "part": 1,
+          "source_s": [
+            1540.17,
+            1561.36
+          ],
+          "clip_frames": [
+            0,
+            934479
+          ],
+          "pcm_sha256": "e7f8d9f172a62e414f7f3ea7445a610f6f92c50876fc300eaf2980ade4a56ad0"
+        }
+      ]
+    },
+    {
+      "call_id": "q707tQ-9olk-07",
+      "case_group": "q707tQ-9olk-07",
+      "catalog_call_id": "q707tQ-9olk-07",
+      "video_id": "q707tQ-9olk",
+      "youtube_url": "https://www.youtube.com/watch?v=q707tQ-9olk",
+      "youtube_publication_date": "2016-11-10",
+      "audio_publication_url": "https://rutube.ru/video/26d9058136c406ecf1a40133e99cee43/",
+      "timestamp_url": "https://rutube.ru/video/26d9058136c406ecf1a40133e99cee43/?t=1823",
+      "sector": "создание сайтов",
+      "origin": "исходящие звонки автора в компании",
+      "direction_at_seller": "исходящий",
+      "scope": "published",
+      "native_publication_edits": "known_or_possible",
+      "n_frames": 1873368,
+      "channels": 2,
+      "sample_rate_hz": 44100,
+      "codec": "FLAC",
+      "pcm_bits": 16,
+      "duration_s": 42.48,
+      "sha256": "c7bef4dd4baee4290dbb2a828c90abcbadf3abff34f454b0b356a070ab6abdc8",
+      "pcm_sha256": "d37f9a9af360316402796ae62d4fe401754cbb7416e416fc756bebfabd2e0002",
+      "source_id": "SH",
+      "kind": "calls",
+      "campaign_id": null,
+      "seller_id": "SH-presenter",
+      "recurring_presenter_id": "SH-presenter",
+      "client_id": null,
+      "permission_status": "author_permission_reported_by_project_author_2026-12-07",
+      "acoustic_policy": "per_contiguous_segment_only",
+      "crm_outcome": "unknown",
+      "prior_verification": "content_checked",
+      "prior_method": "local_ASR_and_signal; reference captions or video when informative",
+      "calibration": false,
+      "segments": [
+        {
+          "part": 1,
+          "source_s": [
+            1823.67,
+            1866.15
+          ],
+          "clip_frames": [
+            0,
+            1873368
+          ],
+          "pcm_sha256": "d37f9a9af360316402796ae62d4fe401754cbb7416e416fc756bebfabd2e0002"
+        }
+      ]
+    },
+    {
+      "call_id": "q707tQ-9olk-07-busy",
+      "case_group": "q707tQ-9olk-07",
+      "catalog_call_id": "q707tQ-9olk-07",
+      "video_id": "q707tQ-9olk",
+      "youtube_url": "https://www.youtube.com/watch?v=q707tQ-9olk",
+      "youtube_publication_date": "2016-11-10",
+      "audio_publication_url": "https://rutube.ru/video/26d9058136c406ecf1a40133e99cee43/",
+      "timestamp_url": "https://rutube.ru/video/26d9058136c406ecf1a40133e99cee43/?t=1753",
+      "sector": "создание сайтов",
+      "origin": "исходящие звонки автора в компании",
+      "direction_at_seller": "исходящий",
+      "scope": "published",
+      "native_publication_edits": "known_or_possible",
+      "n_frames": 377496,
+      "channels": 2,
+      "sample_rate_hz": 44100,
+      "codec": "FLAC",
+      "pcm_bits": 16,
+      "duration_s": 8.56,
+      "sha256": "192b382dd0ed2eba620738057e3d2d846cef445936b04509d3eaefd7765753f3",
+      "pcm_sha256": "d162bd947e9d77e3869cf8a6cb50d41a95bd29ac3396598fefb1f54426fd266f",
+      "source_id": "SH",
+      "kind": "calls",
+      "campaign_id": null,
+      "seller_id": "SH-presenter",
+      "recurring_presenter_id": "SH-presenter",
+      "client_id": null,
+      "permission_status": "author_permission_reported_by_project_author_2026-12-07",
+      "acoustic_policy": "per_contiguous_segment_only",
+      "crm_outcome": "unknown",
+      "prior_verification": "content_checked",
+      "prior_method": "local_ASR_and_signal; reference captions or video when informative",
+      "calibration": false,
+      "segments": [
+        {
+          "part": 1,
+          "source_s": [
+            1753.23,
+            1761.79
+          ],
+          "clip_frames": [
+            0,
+            377496
+          ],
+          "pcm_sha256": "d162bd947e9d77e3869cf8a6cb50d41a95bd29ac3396598fefb1f54426fd266f"
+        }
+      ]
+    },
+    {
+      "call_id": "q707tQ-9olk-07-reception",
+      "case_group": "q707tQ-9olk-07",
+      "catalog_call_id": "q707tQ-9olk-07",
+      "video_id": "q707tQ-9olk",
+      "youtube_url": "https://www.youtube.com/watch?v=q707tQ-9olk",
+      "youtube_publication_date": "2016-11-10",
+      "audio_publication_url": "https://rutube.ru/video/26d9058136c406ecf1a40133e99cee43/",
+      "timestamp_url": "https://rutube.ru/video/26d9058136c406ecf1a40133e99cee43/?t=1733",
+      "sector": "создание сайтов",
+      "origin": "исходящие звонки автора в компании",
+      "direction_at_seller": "исходящий",
+      "scope": "excerpt",
+      "native_publication_edits": "known_or_possible",
+      "n_frames": 654885,
+      "channels": 2,
+      "sample_rate_hz": 44100,
+      "codec": "FLAC",
+      "pcm_bits": 16,
+      "duration_s": 14.85,
+      "sha256": "c38791968db13b023d8e07766c0d1d25c30f54281e745fd948d0da08125399a8",
+      "pcm_sha256": "04648674c05e61198e5d078524353c8f103283eaf36ef10607645f333df0421c",
+      "source_id": "SH",
+      "kind": "calls",
+      "campaign_id": null,
+      "seller_id": "SH-presenter",
+      "recurring_presenter_id": "SH-presenter",
+      "client_id": null,
+      "permission_status": "author_permission_reported_by_project_author_2026-12-07",
+      "acoustic_policy": "per_contiguous_segment_only",
+      "crm_outcome": "unknown",
+      "prior_verification": "content_checked",
+      "prior_method": "local_ASR_and_signal; reference captions or video when informative",
+      "calibration": false,
+      "segments": [
+        {
+          "part": 1,
+          "source_s": [
+            1733.18,
+            1748.03
+          ],
+          "clip_frames": [
+            0,
+            654885
+          ],
+          "pcm_sha256": "04648674c05e61198e5d078524353c8f103283eaf36ef10607645f333df0421c"
+        }
+      ]
+    },
+    {
+      "call_id": "uxiyfN70T24-01",
+      "case_group": "uxiyfN70T24-01",
+      "catalog_call_id": "uxiyfN70T24-01",
+      "video_id": "uxiyfN70T24",
+      "youtube_url": "https://www.youtube.com/watch?v=uxiyfN70T24",
+      "youtube_publication_date": "2024-07-04",
+      "audio_publication_url": "https://rutube.ru/video/57a5f217c6023ce27673df09861a465c/",
+      "timestamp_url": "https://rutube.ru/video/57a5f217c6023ce27673df09861a465c/?t=59",
+      "sector": "мебель на заказ",
+      "origin": "проверочная покупка",
+      "direction_at_seller": "входящий",
+      "scope": "published",
+      "native_publication_edits": "known_or_possible",
+      "n_frames": 2092545,
+      "channels": 2,
+      "sample_rate_hz": 44100,
+      "codec": "FLAC",
+      "pcm_bits": 16,
+      "duration_s": 47.45,
+      "sha256": "b9410ae85657de191fca2929871a06af9a1869b7a77a9036b63d65d17192ad70",
+      "pcm_sha256": "8c17b073c2fd2672a44b21007a691a2edb3a423e030a6bff3f02162268e3375d",
+      "source_id": "SH",
+      "kind": "calls",
+      "campaign_id": null,
+      "seller_id": null,
+      "recurring_presenter_id": "SH-presenter",
+      "client_id": null,
+      "permission_status": "author_permission_reported_by_project_author_2026-12-07",
+      "acoustic_policy": "per_contiguous_segment_only",
+      "crm_outcome": "unknown",
+      "prior_verification": "content_checked",
+      "prior_method": "local_ASR_and_signal; reference captions or video when informative",
+      "calibration": false,
+      "segments": [
+        {
+          "part": 1,
+          "source_s": [
+            59.6,
+            107.05
+          ],
+          "clip_frames": [
+            0,
+            2092545
+          ],
+          "pcm_sha256": "8c17b073c2fd2672a44b21007a691a2edb3a423e030a6bff3f02162268e3375d"
+        }
+      ]
+    },
+    {
+      "call_id": "uxiyfN70T24-03",
+      "case_group": "uxiyfN70T24-03",
+      "catalog_call_id": "uxiyfN70T24-03",
+      "video_id": "uxiyfN70T24",
+      "youtube_url": "https://www.youtube.com/watch?v=uxiyfN70T24",
+      "youtube_publication_date": "2024-07-04",
+      "audio_publication_url": "https://rutube.ru/video/57a5f217c6023ce27673df09861a465c/",
+      "timestamp_url": "https://rutube.ru/video/57a5f217c6023ce27673df09861a465c/?t=591",
+      "sector": "мебель на заказ",
+      "origin": "проверочная покупка",
+      "direction_at_seller": "входящий",
+      "scope": "published",
+      "native_publication_edits": "known_or_possible",
+      "n_frames": 1435455,
+      "channels": 2,
+      "sample_rate_hz": 44100,
+      "codec": "FLAC",
+      "pcm_bits": 16,
+      "duration_s": 32.55,
+      "sha256": "55a494214c6cae6332dd3a4761d62d66155c49db46767715e74ee4a982332131",
+      "pcm_sha256": "c30b262d35753ca15384e77ce23e14d9b5b8439453898dd9a2c18ad5206031ee",
+      "source_id": "SH",
+      "kind": "calls",
+      "campaign_id": null,
+      "seller_id": null,
+      "recurring_presenter_id": "SH-presenter",
+      "client_id": null,
+      "permission_status": "author_permission_reported_by_project_author_2026-12-07",
+      "acoustic_policy": "per_contiguous_segment_only",
+      "crm_outcome": "unknown",
+      "prior_verification": "content_checked",
+      "prior_method": "local_ASR_and_signal; reference captions or video when informative",
+      "calibration": false,
+      "segments": [
+        {
+          "part": 1,
+          "source_s": [
+            591.65,
+            624.2
+          ],
+          "clip_frames": [
+            0,
+            1435455
+          ],
+          "pcm_sha256": "c30b262d35753ca15384e77ce23e14d9b5b8439453898dd9a2c18ad5206031ee"
+        }
+      ]
+    },
+    {
+      "call_id": "uxiyfN70T24-04",
+      "case_group": "uxiyfN70T24-04",
+      "catalog_call_id": "uxiyfN70T24-04",
+      "video_id": "uxiyfN70T24",
+      "youtube_url": "https://www.youtube.com/watch?v=uxiyfN70T24",
+      "youtube_publication_date": "2024-07-04",
+      "audio_publication_url": "https://rutube.ru/video/57a5f217c6023ce27673df09861a465c/",
+      "timestamp_url": "https://rutube.ru/video/57a5f217c6023ce27673df09861a465c/?t=797",
+      "sector": "мебель на заказ",
+      "origin": "проверочная покупка",
+      "direction_at_seller": "входящий",
+      "scope": "published",
+      "native_publication_edits": "known_or_possible",
+      "n_frames": 1881747,
+      "channels": 2,
+      "sample_rate_hz": 44100,
+      "codec": "FLAC",
+      "pcm_bits": 16,
+      "duration_s": 42.67,
+      "sha256": "cdc1718a37fd74029e52c4835a5815dbd1e07776f57bb851d9d352499698f292",
+      "pcm_sha256": "81e6c1fc7acc37dc9776b4ab2b5fbf6e48f6966b385519a9a1e99c28c31331b9",
+      "source_id": "SH",
+      "kind": "calls",
+      "campaign_id": null,
+      "seller_id": null,
+      "recurring_presenter_id": "SH-presenter",
+      "client_id": null,
+      "permission_status": "author_permission_reported_by_project_author_2026-12-07",
+      "acoustic_policy": "per_contiguous_segment_only",
+      "crm_outcome": "unknown",
+      "prior_verification": "content_checked",
+      "prior_method": "local_ASR_and_signal; reference captions or video when informative",
+      "calibration": false,
+      "segments": [
+        {
+          "part": 1,
+          "source_s": [
+            797.98,
+            840.65
+          ],
+          "clip_frames": [
+            0,
+            1881747
+          ],
+          "pcm_sha256": "81e6c1fc7acc37dc9776b4ab2b5fbf6e48f6966b385519a9a1e99c28c31331b9"
+        }
+      ]
+    },
+    {
+      "call_id": "uxiyfN70T24-bank",
+      "case_group": "uxiyfN70T24-bank",
+      "catalog_call_id": "uxiyfN70T24-bank",
+      "video_id": "uxiyfN70T24",
+      "youtube_url": "https://www.youtube.com/watch?v=uxiyfN70T24",
+      "youtube_publication_date": "2024-07-04",
+      "audio_publication_url": "https://rutube.ru/video/57a5f217c6023ce27673df09861a465c/",
+      "timestamp_url": "https://rutube.ru/video/57a5f217c6023ce27673df09861a465c/?t=203",
+      "sector": "банковские и инвестиционные услуги",
+      "origin": "входящий Олегу звонок во время съёмки",
+      "direction_at_seller": "исходящий от менеджера",
+      "scope": "published",
+      "native_publication_edits": "known_or_possible",
+      "n_frames": 2414034,
+      "channels": 2,
+      "sample_rate_hz": 44100,
+      "codec": "FLAC",
+      "pcm_bits": 16,
+      "duration_s": 54.74,
+      "sha256": "26100cefa9b6fb71f500eec1a3ff03035a3bc61ff044d1402138f678f6b9ca07",
+      "pcm_sha256": "2ecd044aa8b32e9f6d6397c230af1d1fb3145f2102182f21583a022d1f899dc4",
+      "source_id": "SH",
+      "kind": "calls",
+      "campaign_id": null,
+      "seller_id": null,
+      "recurring_presenter_id": "SH-presenter",
+      "client_id": null,
+      "permission_status": "author_permission_reported_by_project_author_2026-12-07",
+      "acoustic_policy": "per_contiguous_segment_only",
+      "crm_outcome": "unknown",
+      "prior_verification": "content_checked",
+      "prior_method": "local_ASR_and_signal; reference captions or video when informative",
+      "calibration": false,
+      "segments": [
+        {
+          "part": 1,
+          "source_s": [
+            203.38,
+            258.12
+          ],
+          "clip_frames": [
+            0,
+            2414034
+          ],
+          "pcm_sha256": "2ecd044aa8b32e9f6d6397c230af1d1fb3145f2102182f21583a022d1f899dc4"
+        }
+      ]
+    },
+    {
+      "call_id": "w59VrNk4Ib0-01",
+      "case_group": "w59VrNk4Ib0-01",
+      "catalog_call_id": "w59VrNk4Ib0-01",
+      "video_id": "w59VrNk4Ib0",
+      "youtube_url": "https://www.youtube.com/watch?v=w59VrNk4Ib0",
+      "youtube_publication_date": "2016-02-06",
+      "audio_publication_url": "https://rutube.ru/video/be9a0f936d0dbefe0bfa8340b7bdca63/",
+      "timestamp_url": "https://rutube.ru/video/be9a0f936d0dbefe0bfa8340b7bdca63/?t=142",
+      "sector": "оптовая продажа выпечки",
+      "origin": "исходящие звонки автора от своей пекарни",
+      "direction_at_seller": "исходящий",
+      "scope": "published",
+      "native_publication_edits": "known_or_possible",
+      "n_frames": 7069671,
+      "channels": 2,
+      "sample_rate_hz": 44100,
+      "codec": "FLAC",
+      "pcm_bits": 16,
+      "duration_s": 160.31,
+      "sha256": "c2034b02600e85d879538511786c562fe1ebff18dbc3ff8fb1967d9c4ef6dab3",
+      "pcm_sha256": "a8be5d5bd9263cf04976cc0bfc60ac200f6050c7f8d6ba281827ef8b8d91c53a",
+      "source_id": "SH",
+      "kind": "calls",
+      "campaign_id": "SH-bakery",
+      "seller_id": "SH-presenter",
+      "recurring_presenter_id": "SH-presenter",
+      "client_id": null,
+      "permission_status": "author_permission_reported_by_project_author_2026-12-07",
+      "acoustic_policy": "per_contiguous_segment_only",
+      "crm_outcome": "unknown",
+      "prior_verification": "content_checked",
+      "prior_method": "local_ASR_and_signal; reference captions or video when informative",
+      "calibration": false,
+      "segments": [
+        {
+          "part": 1,
+          "source_s": [
+            142.74,
+            303.05
+          ],
+          "clip_frames": [
+            0,
+            7069671
+          ],
+          "pcm_sha256": "a8be5d5bd9263cf04976cc0bfc60ac200f6050c7f8d6ba281827ef8b8d91c53a"
+        }
+      ]
+    },
+    {
+      "call_id": "w59VrNk4Ib0-02",
+      "case_group": "w59VrNk4Ib0-02",
+      "catalog_call_id": "w59VrNk4Ib0-02",
+      "video_id": "w59VrNk4Ib0",
+      "youtube_url": "https://www.youtube.com/watch?v=w59VrNk4Ib0",
+      "youtube_publication_date": "2016-02-06",
+      "audio_publication_url": "https://rutube.ru/video/be9a0f936d0dbefe0bfa8340b7bdca63/",
+      "timestamp_url": "https://rutube.ru/video/be9a0f936d0dbefe0bfa8340b7bdca63/?t=312",
+      "sector": "оптовая продажа выпечки",
+      "origin": "исходящие звонки автора от своей пекарни",
+      "direction_at_seller": "исходящий",
+      "scope": "published",
+      "native_publication_edits": "known_or_possible",
+      "n_frames": 1234359,
+      "channels": 2,
+      "sample_rate_hz": 44100,
+      "codec": "FLAC",
+      "pcm_bits": 16,
+      "duration_s": 27.99,
+      "sha256": "703ce1ef3000e9786b34959366eec81292ddde35fbdabab92906e992fc70308b",
+      "pcm_sha256": "f07f5c96a75544dd4b8a3fa0d73b0f7661362a861df896d60be89a0201ff02db",
+      "source_id": "SH",
+      "kind": "calls",
+      "campaign_id": "SH-bakery",
+      "seller_id": "SH-presenter",
+      "recurring_presenter_id": "SH-presenter",
+      "client_id": null,
+      "permission_status": "author_permission_reported_by_project_author_2026-12-07",
+      "acoustic_policy": "per_contiguous_segment_only",
+      "crm_outcome": "unknown",
+      "prior_verification": "content_checked",
+      "prior_method": "local_ASR_and_signal; reference captions or video when informative",
+      "calibration": false,
+      "segments": [
+        {
+          "part": 1,
+          "source_s": [
+            312.48,
+            340.47
+          ],
+          "clip_frames": [
+            0,
+            1234359
+          ],
+          "pcm_sha256": "f07f5c96a75544dd4b8a3fa0d73b0f7661362a861df896d60be89a0201ff02db"
+        }
+      ]
+    },
+    {
+      "call_id": "w59VrNk4Ib0-03",
+      "case_group": "w59VrNk4Ib0-03",
+      "catalog_call_id": "w59VrNk4Ib0-03",
+      "video_id": "w59VrNk4Ib0",
+      "youtube_url": "https://www.youtube.com/watch?v=w59VrNk4Ib0",
+      "youtube_publication_date": "2016-02-06",
+      "audio_publication_url": "https://rutube.ru/video/be9a0f936d0dbefe0bfa8340b7bdca63/",
+      "timestamp_url": "https://rutube.ru/video/be9a0f936d0dbefe0bfa8340b7bdca63/?t=496",
+      "sector": "оптовая продажа выпечки",
+      "origin": "исходящие звонки автора от своей пекарни",
+      "direction_at_seller": "исходящий",
+      "scope": "published",
+      "native_publication_edits": "known_or_possible",
+      "n_frames": 4144518,
+      "channels": 2,
+      "sample_rate_hz": 44100,
+      "codec": "FLAC",
+      "pcm_bits": 16,
+      "duration_s": 93.98,
+      "sha256": "f4b546406c997bdc1d98757a5a0379350451c8d8be6deaaa2a623cf149d454c0",
+      "pcm_sha256": "bacdf180f9737dbabed8a26e31ca1421394482cb460f776472523335cc33dccf",
+      "source_id": "SH",
+      "kind": "calls",
+      "campaign_id": "SH-bakery",
+      "seller_id": "SH-presenter",
+      "recurring_presenter_id": "SH-presenter",
+      "client_id": null,
+      "permission_status": "author_permission_reported_by_project_author_2026-12-07",
+      "acoustic_policy": "per_contiguous_segment_only",
+      "crm_outcome": "unknown",
+      "prior_verification": "content_checked",
+      "prior_method": "local_ASR_and_signal; reference captions or video when informative",
+      "calibration": false,
+      "segments": [
+        {
+          "part": 1,
+          "source_s": [
+            496.14,
+            590.12
+          ],
+          "clip_frames": [
+            0,
+            4144518
+          ],
+          "pcm_sha256": "bacdf180f9737dbabed8a26e31ca1421394482cb460f776472523335cc33dccf"
+        }
+      ]
+    },
+    {
+      "call_id": "w59VrNk4Ib0-03-first",
+      "case_group": "w59VrNk4Ib0-03",
+      "catalog_call_id": "w59VrNk4Ib0-03",
+      "video_id": "w59VrNk4Ib0",
+      "youtube_url": "https://www.youtube.com/watch?v=w59VrNk4Ib0",
+      "youtube_publication_date": "2016-02-06",
+      "audio_publication_url": "https://rutube.ru/video/be9a0f936d0dbefe0bfa8340b7bdca63/",
+      "timestamp_url": "https://rutube.ru/video/be9a0f936d0dbefe0bfa8340b7bdca63/?t=352",
+      "sector": "оптовая продажа выпечки",
+      "origin": "исходящие звонки автора от своей пекарни",
+      "direction_at_seller": "исходящий",
+      "scope": "published",
+      "native_publication_edits": "known_or_possible",
+      "n_frames": 4966542,
+      "channels": 2,
+      "sample_rate_hz": 44100,
+      "codec": "FLAC",
+      "pcm_bits": 16,
+      "duration_s": 112.62,
+      "sha256": "a409a8f5550f3b517951533a4c0074b9a129faa19d89b61e870dd640ca4f7b44",
+      "pcm_sha256": "0fa8857e6591d8fe11321c98da6e5babb1d1a407feab3dadfc04a731992952db",
+      "source_id": "SH",
+      "kind": "calls",
+      "campaign_id": "SH-bakery",
+      "seller_id": "SH-presenter",
+      "recurring_presenter_id": "SH-presenter",
+      "client_id": null,
+      "permission_status": "author_permission_reported_by_project_author_2026-12-07",
+      "acoustic_policy": "per_contiguous_segment_only",
+      "crm_outcome": "unknown",
+      "prior_verification": "content_checked",
+      "prior_method": "local_ASR_and_signal; reference captions or video when informative",
+      "calibration": false,
+      "segments": [
+        {
+          "part": 1,
+          "source_s": [
+            352.42,
+            465.04
+          ],
+          "clip_frames": [
+            0,
+            4966542
+          ],
+          "pcm_sha256": "0fa8857e6591d8fe11321c98da6e5babb1d1a407feab3dadfc04a731992952db"
+        }
+      ]
+    },
+    {
+      "call_id": "w59VrNk4Ib0-04",
+      "case_group": "w59VrNk4Ib0-04",
+      "catalog_call_id": "w59VrNk4Ib0-04",
+      "video_id": "w59VrNk4Ib0",
+      "youtube_url": "https://www.youtube.com/watch?v=w59VrNk4Ib0",
+      "youtube_publication_date": "2016-02-06",
+      "audio_publication_url": "https://rutube.ru/video/be9a0f936d0dbefe0bfa8340b7bdca63/",
+      "timestamp_url": "https://rutube.ru/video/be9a0f936d0dbefe0bfa8340b7bdca63/?t=632",
+      "sector": "оптовая продажа выпечки",
+      "origin": "исходящие звонки автора от своей пекарни",
+      "direction_at_seller": "исходящий",
+      "scope": "published",
+      "native_publication_edits": "known_or_possible",
+      "n_frames": 7069230,
+      "channels": 2,
+      "sample_rate_hz": 44100,
+      "codec": "FLAC",
+      "pcm_bits": 16,
+      "duration_s": 160.3,
+      "sha256": "271282decf397f4045c55de1b33fb9802e34f84248e20d33ec7e6e2ddc3b9c11",
+      "pcm_sha256": "d5cfa87aff433921d66be62b5a6d288836a8eae7a82e0a32dbed22230c451ae9",
+      "source_id": "SH",
+      "kind": "calls",
+      "campaign_id": "SH-bakery",
+      "seller_id": "SH-presenter",
+      "recurring_presenter_id": "SH-presenter",
+      "client_id": null,
+      "permission_status": "author_permission_reported_by_project_author_2026-12-07",
+      "acoustic_policy": "per_contiguous_segment_only",
+      "crm_outcome": "unknown",
+      "prior_verification": "content_checked",
+      "prior_method": "local_ASR_and_signal; reference captions or video when informative",
+      "calibration": false,
+      "segments": [
+        {
+          "part": 1,
+          "source_s": [
+            632.85,
+            793.15
+          ],
+          "clip_frames": [
+            0,
+            7069230
+          ],
+          "pcm_sha256": "d5cfa87aff433921d66be62b5a6d288836a8eae7a82e0a32dbed22230c451ae9"
+        }
+      ]
+    },
+    {
+      "call_id": "w59VrNk4Ib0-05",
+      "case_group": "w59VrNk4Ib0-05",
+      "catalog_call_id": "w59VrNk4Ib0-05",
+      "video_id": "w59VrNk4Ib0",
+      "youtube_url": "https://www.youtube.com/watch?v=w59VrNk4Ib0",
+      "youtube_publication_date": "2016-02-06",
+      "audio_publication_url": "https://rutube.ru/video/be9a0f936d0dbefe0bfa8340b7bdca63/",
+      "timestamp_url": "https://rutube.ru/video/be9a0f936d0dbefe0bfa8340b7bdca63/?t=800",
+      "sector": "оптовая продажа выпечки",
+      "origin": "исходящие звонки автора от своей пекарни",
+      "direction_at_seller": "исходящий",
+      "scope": "published",
+      "native_publication_edits": "known_or_possible",
+      "n_frames": 2884581,
+      "channels": 2,
+      "sample_rate_hz": 44100,
+      "codec": "FLAC",
+      "pcm_bits": 16,
+      "duration_s": 65.41,
+      "sha256": "8ebd38ee9c4ff391ab684048cd05c2756d81e29474cc9870c5c0e7e4a6677f87",
+      "pcm_sha256": "ff4e01e6dbc0c2d882c0e3f5054e15addf6dbd6effe68ed69597817f9f09324b",
+      "source_id": "SH",
+      "kind": "calls",
+      "campaign_id": "SH-bakery",
+      "seller_id": "SH-presenter",
+      "recurring_presenter_id": "SH-presenter",
+      "client_id": null,
+      "permission_status": "author_permission_reported_by_project_author_2026-12-07",
+      "acoustic_policy": "per_contiguous_segment_only",
+      "crm_outcome": "unknown",
+      "prior_verification": "content_checked",
+      "prior_method": "local_ASR_and_signal; reference captions or video when informative",
+      "calibration": false,
+      "segments": [
+        {
+          "part": 1,
+          "source_s": [
+            800.79,
+            866.2
+          ],
+          "clip_frames": [
+            0,
+            2884581
+          ],
+          "pcm_sha256": "ff4e01e6dbc0c2d882c0e3f5054e15addf6dbd6effe68ed69597817f9f09324b"
+        }
+      ]
+    },
+    {
+      "call_id": "w59VrNk4Ib0-06",
+      "case_group": "w59VrNk4Ib0-06",
+      "catalog_call_id": "w59VrNk4Ib0-06",
+      "video_id": "w59VrNk4Ib0",
+      "youtube_url": "https://www.youtube.com/watch?v=w59VrNk4Ib0",
+      "youtube_publication_date": "2016-02-06",
+      "audio_publication_url": "https://rutube.ru/video/be9a0f936d0dbefe0bfa8340b7bdca63/",
+      "timestamp_url": "https://rutube.ru/video/be9a0f936d0dbefe0bfa8340b7bdca63/?t=878",
+      "sector": "оптовая продажа выпечки",
+      "origin": "исходящие звонки автора от своей пекарни",
+      "direction_at_seller": "исходящий",
+      "scope": "excerpt",
+      "native_publication_edits": "known_or_possible",
+      "n_frames": 2674665,
+      "channels": 2,
+      "sample_rate_hz": 44100,
+      "codec": "FLAC",
+      "pcm_bits": 16,
+      "duration_s": 60.65,
+      "sha256": "88c9499e9d2bee29a575baa4c837eaeac1041f172e4dad6444f19b68d3559d09",
+      "pcm_sha256": "8f5ed635fb71208f9ee92aff0e675c2089301bbe507e5609da8d9b20a11dde92",
+      "source_id": "SH",
+      "kind": "calls",
+      "campaign_id": "SH-bakery",
+      "seller_id": "SH-presenter",
+      "recurring_presenter_id": "SH-presenter",
+      "client_id": null,
+      "permission_status": "author_permission_reported_by_project_author_2026-12-07",
+      "acoustic_policy": "per_contiguous_segment_only",
+      "crm_outcome": "unknown",
+      "prior_verification": "content_checked",
+      "prior_method": "local_ASR_and_signal; reference captions or video when informative",
+      "calibration": false,
+      "segments": [
+        {
+          "part": 1,
+          "source_s": [
+            878.45,
+            939.1
+          ],
+          "clip_frames": [
+            0,
+            2674665
+          ],
+          "pcm_sha256": "8f5ed635fb71208f9ee92aff0e675c2089301bbe507e5609da8d9b20a11dde92"
+        }
+      ]
+    },
+    {
+      "call_id": "w59VrNk4Ib0-07",
+      "case_group": "w59VrNk4Ib0-07",
+      "catalog_call_id": "w59VrNk4Ib0-07",
+      "video_id": "w59VrNk4Ib0",
+      "youtube_url": "https://www.youtube.com/watch?v=w59VrNk4Ib0",
+      "youtube_publication_date": "2016-02-06",
+      "audio_publication_url": "https://rutube.ru/video/be9a0f936d0dbefe0bfa8340b7bdca63/",
+      "timestamp_url": "https://rutube.ru/video/be9a0f936d0dbefe0bfa8340b7bdca63/?t=978",
+      "sector": "оптовая продажа выпечки",
+      "origin": "исходящие звонки автора от своей пекарни",
+      "direction_at_seller": "исходящий",
+      "scope": "published",
+      "native_publication_edits": "known_or_possible",
+      "n_frames": 6950601,
+      "channels": 2,
+      "sample_rate_hz": 44100,
+      "codec": "FLAC",
+      "pcm_bits": 16,
+      "duration_s": 157.61,
+      "sha256": "19a96bf0710d24572ff083d6eab751ef55452cfd7ea1a07ab4beddfd6a0f3f45",
+      "pcm_sha256": "6354278c7468ca2588eb6770a3c180e462fa6ecdb33f43db711ffd9fcbef9b43",
+      "source_id": "SH",
+      "kind": "calls",
+      "campaign_id": "SH-bakery",
+      "seller_id": "SH-presenter",
+      "recurring_presenter_id": "SH-presenter",
+      "client_id": null,
+      "permission_status": "author_permission_reported_by_project_author_2026-12-07",
+      "acoustic_policy": "per_contiguous_segment_only",
+      "crm_outcome": "unknown",
+      "prior_verification": "content_checked",
+      "prior_method": "local_ASR_and_signal; reference captions or video when informative",
+      "calibration": true,
+      "segments": [
+        {
+          "part": 1,
+          "source_s": [
+            978.12,
+            1135.73
+          ],
+          "clip_frames": [
+            0,
+            6950601
+          ],
+          "pcm_sha256": "6354278c7468ca2588eb6770a3c180e462fa6ecdb33f43db711ffd9fcbef9b43"
+        }
+      ]
+    },
+    {
+      "call_id": "w59VrNk4Ib0-09",
+      "case_group": "w59VrNk4Ib0-09",
+      "catalog_call_id": "w59VrNk4Ib0-09",
+      "video_id": "w59VrNk4Ib0",
+      "youtube_url": "https://www.youtube.com/watch?v=w59VrNk4Ib0",
+      "youtube_publication_date": "2016-02-06",
+      "audio_publication_url": "https://rutube.ru/video/be9a0f936d0dbefe0bfa8340b7bdca63/",
+      "timestamp_url": "https://rutube.ru/video/be9a0f936d0dbefe0bfa8340b7bdca63/?t=1262",
+      "sector": "оптовая продажа выпечки",
+      "origin": "исходящие звонки автора от своей пекарни",
+      "direction_at_seller": "исходящий",
+      "scope": "published",
+      "native_publication_edits": "known_or_possible",
+      "n_frames": 5001381,
+      "channels": 2,
+      "sample_rate_hz": 44100,
+      "codec": "FLAC",
+      "pcm_bits": 16,
+      "duration_s": 113.41,
+      "sha256": "98d862f0190f5af9c0fbff9091330470c94e329f32d7f89d7e1fd9e9e194b6d3",
+      "pcm_sha256": "5a01ebb781db2f740eeddca16428408feae96dd54e6f47cd8dbf18450f453e36",
+      "source_id": "SH",
+      "kind": "calls",
+      "campaign_id": "SH-bakery",
+      "seller_id": "SH-presenter",
+      "recurring_presenter_id": "SH-presenter",
+      "client_id": null,
+      "permission_status": "author_permission_reported_by_project_author_2026-12-07",
+      "acoustic_policy": "per_contiguous_segment_only",
+      "crm_outcome": "unknown",
+      "prior_verification": "content_checked",
+      "prior_method": "local_ASR_and_signal; reference captions or video when informative",
+      "calibration": false,
+      "segments": [
+        {
+          "part": 1,
+          "source_s": [
+            1262.94,
+            1376.35
+          ],
+          "clip_frames": [
+            0,
+            5001381
+          ],
+          "pcm_sha256": "5a01ebb781db2f740eeddca16428408feae96dd54e6f47cd8dbf18450f453e36"
+        }
+      ]
+    },
+    {
+      "call_id": "w59VrNk4Ib0-10",
+      "case_group": "w59VrNk4Ib0-10",
+      "catalog_call_id": "w59VrNk4Ib0-10",
+      "video_id": "w59VrNk4Ib0",
+      "youtube_url": "https://www.youtube.com/watch?v=w59VrNk4Ib0",
+      "youtube_publication_date": "2016-02-06",
+      "audio_publication_url": "https://rutube.ru/video/be9a0f936d0dbefe0bfa8340b7bdca63/",
+      "timestamp_url": "https://rutube.ru/video/be9a0f936d0dbefe0bfa8340b7bdca63/?t=1431",
+      "sector": "оптовая продажа выпечки",
+      "origin": "исходящие звонки автора от своей пекарни",
+      "direction_at_seller": "исходящий",
+      "scope": "published",
+      "native_publication_edits": "known_or_possible",
+      "n_frames": 2051973,
+      "channels": 2,
+      "sample_rate_hz": 44100,
+      "codec": "FLAC",
+      "pcm_bits": 16,
+      "duration_s": 46.53,
+      "sha256": "707c7ce8048fe099b088f2b52308747738e2481285c08928f7be2820d5bea8a2",
+      "pcm_sha256": "3160daf1f210bbd1de36ab767ca1959dca8207540b93619bc72a8fe0fc1101bf",
+      "source_id": "SH",
+      "kind": "calls",
+      "campaign_id": "SH-bakery",
+      "seller_id": "SH-presenter",
+      "recurring_presenter_id": "SH-presenter",
+      "client_id": null,
+      "permission_status": "author_permission_reported_by_project_author_2026-12-07",
+      "acoustic_policy": "per_contiguous_segment_only",
+      "crm_outcome": "unknown",
+      "prior_verification": "content_checked",
+      "prior_method": "local_ASR_and_signal; reference captions or video when informative",
+      "calibration": true,
+      "segments": [
+        {
+          "part": 1,
+          "source_s": [
+            1431.22,
+            1477.75
+          ],
+          "clip_frames": [
+            0,
+            2051973
+          ],
+          "pcm_sha256": "3160daf1f210bbd1de36ab767ca1959dca8207540b93619bc72a8fe0fc1101bf"
+        }
+      ]
+    },
+    {
+      "call_id": "w59VrNk4Ib0-11",
+      "case_group": "w59VrNk4Ib0-11",
+      "catalog_call_id": "w59VrNk4Ib0-11",
+      "video_id": "w59VrNk4Ib0",
+      "youtube_url": "https://www.youtube.com/watch?v=w59VrNk4Ib0",
+      "youtube_publication_date": "2016-02-06",
+      "audio_publication_url": "https://rutube.ru/video/be9a0f936d0dbefe0bfa8340b7bdca63/",
+      "timestamp_url": "https://rutube.ru/video/be9a0f936d0dbefe0bfa8340b7bdca63/?t=1488",
+      "sector": "оптовая продажа выпечки",
+      "origin": "исходящие звонки автора от своей пекарни",
+      "direction_at_seller": "исходящий",
+      "scope": "published",
+      "native_publication_edits": "known_or_possible",
+      "n_frames": 6140043,
+      "channels": 2,
+      "sample_rate_hz": 44100,
+      "codec": "FLAC",
+      "pcm_bits": 16,
+      "duration_s": 139.23,
+      "sha256": "a1c50fdf9d47fdce3fcafd0209fb0b3437cf9e361076281224bccd059a34d0b7",
+      "pcm_sha256": "6ec0bd647eb571ce4750e15894efecf917d7ecebbc8db73a663b83ad1abbc4ed",
+      "source_id": "SH",
+      "kind": "calls",
+      "campaign_id": "SH-bakery",
+      "seller_id": "SH-presenter",
+      "recurring_presenter_id": "SH-presenter",
+      "client_id": null,
+      "permission_status": "author_permission_reported_by_project_author_2026-12-07",
+      "acoustic_policy": "per_contiguous_segment_only",
+      "crm_outcome": "unknown",
+      "prior_verification": "content_checked",
+      "prior_method": "local_ASR_and_signal; reference captions or video when informative",
+      "calibration": false,
+      "segments": [
+        {
+          "part": 1,
+          "source_s": [
+            1488.37,
+            1627.6
+          ],
+          "clip_frames": [
+            0,
+            6140043
+          ],
+          "pcm_sha256": "6ec0bd647eb571ce4750e15894efecf917d7ecebbc8db73a663b83ad1abbc4ed"
+        }
+      ]
+    },
+    {
+      "call_id": "y30ND7TAs8w-02",
+      "case_group": "y30ND7TAs8w-02",
+      "catalog_call_id": "y30ND7TAs8w-02",
+      "video_id": "y30ND7TAs8w",
+      "youtube_url": "https://www.youtube.com/watch?v=y30ND7TAs8w",
+      "youtube_publication_date": "2023-11-05",
+      "audio_publication_url": "https://rutube.ru/video/0f898a6ec0edb5db2573a52e099ea39c/",
+      "timestamp_url": "https://rutube.ru/video/0f898a6ec0edb5db2573a52e099ea39c/?t=17",
+      "sector": "регистрация товарных знаков",
+      "origin": "проверочная покупка",
+      "direction_at_seller": "входящий",
+      "scope": "published",
+      "native_publication_edits": "known_or_possible",
+      "n_frames": 2689659,
+      "channels": 2,
+      "sample_rate_hz": 44100,
+      "codec": "FLAC",
+      "pcm_bits": 16,
+      "duration_s": 60.99,
+      "sha256": "c50cb0b0ff4475375e70b46eb0ccb1c749ae08f29b64ba262b6ea26d6a5e16ba",
+      "pcm_sha256": "77dedfe3e0da796f8ff4319c8d02ecf4ba718c49ccd0a0f51b5043811cfb4def",
+      "source_id": "SH",
+      "kind": "calls",
+      "campaign_id": null,
+      "seller_id": null,
+      "recurring_presenter_id": "SH-presenter",
+      "client_id": null,
+      "permission_status": "author_permission_reported_by_project_author_2026-12-07",
+      "acoustic_policy": "per_contiguous_segment_only",
+      "crm_outcome": "unknown",
+      "prior_verification": "content_checked",
+      "prior_method": "local_ASR_and_signal; reference captions or video when informative",
+      "calibration": false,
+      "segments": [
+        {
+          "part": 1,
+          "source_s": [
+            17.4,
+            35.78
+          ],
+          "clip_frames": [
+            0,
+            810558
+          ],
+          "pcm_sha256": "01402586b5fa64ab85f961fe3a4f6ed8d54a88f857f3eb7a35e056815f97c856"
+        },
+        {
+          "part": 2,
+          "source_s": [
+            45.92,
+            88.53
+          ],
+          "clip_frames": [
+            810558,
+            2689659
+          ],
+          "pcm_sha256": "1b2085bc70066cf110d39dd4be6d2dbfe1afe1b3f30036b214843382549d15fd"
+        }
+      ]
+    },
+    {
+      "call_id": "y30ND7TAs8w-03",
+      "case_group": "y30ND7TAs8w-03",
+      "catalog_call_id": "y30ND7TAs8w-03",
+      "video_id": "y30ND7TAs8w",
+      "youtube_url": "https://www.youtube.com/watch?v=y30ND7TAs8w",
+      "youtube_publication_date": "2023-11-05",
+      "audio_publication_url": "https://rutube.ru/video/0f898a6ec0edb5db2573a52e099ea39c/",
+      "timestamp_url": "https://rutube.ru/video/0f898a6ec0edb5db2573a52e099ea39c/?t=302",
+      "sector": "регистрация товарных знаков",
+      "origin": "проверочная покупка",
+      "direction_at_seller": "входящий",
+      "scope": "published",
+      "native_publication_edits": "known_or_possible",
+      "n_frames": 844515,
+      "channels": 2,
+      "sample_rate_hz": 44100,
+      "codec": "FLAC",
+      "pcm_bits": 16,
+      "duration_s": 19.15,
+      "sha256": "6bd01d17ff2f285021cd63ba229f2be3f783de42bdbd2bdd00e0a5dc8f852fff",
+      "pcm_sha256": "a3e3ffe24e2d3a1924ffdb0e36c4a30235eabba22d00ae7314dafe889b39c00a",
+      "source_id": "SH",
+      "kind": "calls",
+      "campaign_id": null,
+      "seller_id": null,
+      "recurring_presenter_id": "SH-presenter",
+      "client_id": null,
+      "permission_status": "author_permission_reported_by_project_author_2026-12-07",
+      "acoustic_policy": "per_contiguous_segment_only",
+      "crm_outcome": "unknown",
+      "prior_verification": "content_checked",
+      "prior_method": "local_ASR_and_signal; reference captions or video when informative",
+      "calibration": false,
+      "segments": [
+        {
+          "part": 1,
+          "source_s": [
+            302.85,
+            322.0
+          ],
+          "clip_frames": [
+            0,
+            844515
+          ],
+          "pcm_sha256": "a3e3ffe24e2d3a1924ffdb0e36c4a30235eabba22d00ae7314dafe889b39c00a"
+        }
+      ]
+    }
+  ]
+}

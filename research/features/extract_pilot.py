@@ -116,6 +116,8 @@ def cosine(a, b):
 def pitch(signal):
     # Короткие кадры с шагом 100 мс. Нормированная автокорреляция по общей части пары.
     size = 640
+    if len(signal) < size:
+        return None, 0
     frames = np.lib.stride_tricks.sliding_window_view(signal, size)[::1600]
     frequencies = []
     lags = np.arange(46, 214)
@@ -179,12 +181,12 @@ def extract(call, seller, resource):
     if [a["channel"] for a in call["audio"]] != [
         "SPEAKER_00",
         "SPEAKER_01",
-    ] or seller not in (0, 1):
+    ] or type(seller) is not int or seller not in (0, 1):
         raise ValueError("Нарушена схема каналов")
     tokens = [[], []]
     aligned = {}
     for window in text["windows"]:
-        if window["channel"] not in (0, 1) or not (
+        if type(window["channel"]) is not int or window["channel"] not in (0, 1) or not (
             0 <= window["start_s"] < window["end_s"] <= duration
         ):
             raise ValueError("Канал или время ASR за границами записи")
@@ -195,6 +197,8 @@ def extract(call, seller, resource):
         if channel in grouping:
             raise ValueError("Повтор окна ASR внутри канала")
         grouping[channel] = words
+    if not all(tokens):
+        raise ValueError("Нет распознанных слов для одной или обеих сторон. Требуется проверка ASR")
     result = {"duration_s": duration}
     active, semantics = {}, {}
     for name, ch in [("seller", seller), ("client", 1 - seller)]:

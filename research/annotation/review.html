@@ -176,14 +176,12 @@
       <section class="card">
         <audio id="audio" controls preload="metadata"></audio
         ><label
-          >Канал представителя площадки<select id="role">
+          >Кто продаёт обсуждаемое предложение? <select id="role">
             <option value="">Выберите по записи</option>
-            <option value="0">Левый · канал 0</option>
-            <option value="1">Правый · канал 1</option>
-            <option value="unclear">Роль неразличима</option>
+
           </select></label
         ><small
-          >Поставщик, которому предлагают размещение, выступает клиентом. При
+          >Первый голос определяется по вступлению в переговоры, без голоса комментатора. При
           неразличимой роли укажите ND по компетенциям продавца.</small
         >
       </section>
@@ -237,6 +235,9 @@
         let dirty = false;
         const token = {
           form_version: config.form_version,
+          assignment_sha256: config.assignment_sha256,
+          mode: config.mode,
+          rubric_version: config.rubric_version,
           expert: config.expert,
           source: config.source,
           manifest_sha256: config.manifest_sha256,
@@ -255,7 +256,7 @@
         function issues(call) {
           const row = records[call.id],
             problems = [];
-          if (!row.role) problems.push("выберите канал продавца");
+          if (!row.role) problems.push("укажите голос продавца");
           for (const [key, item] of [
             ...Object.entries(row.skills),
             ["Итог", row.outcome],
@@ -393,10 +394,11 @@
               choices,
             ),
           );
-          $("audio").src = "../../media/" + current.id + ".wav";
+          $("audio").src = "media/" + current.id + ".wav";
           progress();
         }
         function save(status) {
+          if (status === "final" && config.mode === "internal_preview") return;
           if (status === "final")
             for (const c of config.calls) {
               const p = issues(c);
@@ -465,7 +467,7 @@
           for (const r of Object.values(data.records)) {
             if (
               !keys(r, ["role", "skills", "outcome", "deal_evidence"]) ||
-              !["", "0", "1", "unclear"].includes(r.role) ||
+              !["", ...config.roles.map(row => row[0])].includes(r.role) ||
               r.deal_evidence !== "unavailable" ||
               !keys(r.skills, skillIds) ||
               !Object.values(r.skills).every((i) => validItem(i, ratings)) ||
@@ -483,13 +485,15 @@
           render();
           $("msg").textContent = "Черновик восстановлен.";
         }
+        for (const [value, label] of config.roles) $("role").append(option(value, label));
+        if (config.mode === "internal_preview") { $("finish").disabled = true; $("finish").textContent = "Предпросмотр координатора"; }
         $("identity").textContent =
-          "Эксперт " + config.expert + " · рубрика 1.0";
+          "Эксперт " + config.expert + " · рубрика " + config.rubric_version;
         for (const c of config.calls)
           $("nav").append(
             option(
               c.id,
-              c.id +
+              "Эпизод " + c.group.slice(-5) + " · контакт " + c.contact +
                 " · " +
                 Math.floor(c.duration / 60) +
                 " мин " +
