@@ -1,0 +1,537 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; media-src 'self' file:; connect-src 'none'; object-src 'none'; base-uri 'none'"
+    />
+    <title>DialogLab · Экспертная разметка</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: #f4f3ef;
+        color: #202722;
+        font:
+          16px/1.5 Inter,
+          Arial,
+          sans-serif;
+      }
+      main {
+        max-width: 920px;
+        margin: auto;
+        padding: 28px 20px 70px;
+      }
+      header,
+      .row,
+      .actions {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      header {
+        justify-content: space-between;
+        border-bottom: 1px solid #bec5bb;
+        padding-bottom: 14px;
+      }
+      header b {
+        font-size: 21px;
+      }
+      h1 {
+        font-size: clamp(28px, 5vw, 41px);
+        line-height: 1.15;
+        letter-spacing: -0.035em;
+        margin: 28px 0 12px;
+      }
+      h2 {
+        font-size: 24px;
+        margin: 32px 0 10px;
+      }
+      p {
+        margin: 8px 0 15px;
+      }
+      .card {
+        background: white;
+        border: 1px solid #cbd1c8;
+        border-radius: 10px;
+        padding: 18px;
+        margin: 10px 0;
+      }
+      .card h3 {
+        margin: 0 0 12px;
+        font-size: 17px;
+      }
+      label {
+        display: block;
+        color: #344238;
+        font-size: 14px;
+        font-weight: 600;
+      }
+      select,
+      input,
+      textarea,
+      button {
+        font: inherit;
+      }
+      select,
+      input,
+      textarea {
+        max-width: 100%;
+        border: 1px solid #9fa99e;
+        border-radius: 5px;
+        padding: 7px;
+        background: white;
+        color: #18251e;
+      }
+      select,
+      textarea {
+        display: block;
+        width: 100%;
+        margin: 4px 0 9px;
+      }
+      textarea {
+        resize: vertical;
+        min-height: 50px;
+      }
+      input[type="number"] {
+        width: 102px;
+      }
+      .row label {
+        min-width: 0;
+      }
+      button,
+      .pick {
+        border: 1px solid #718477;
+        border-radius: 5px;
+        background: white;
+        color: #233e2e;
+        padding: 7px 12px;
+        cursor: pointer;
+        font-size: 14px;
+        font-weight: 600;
+      }
+      .primary {
+        background: #215d42;
+        color: white;
+      }
+      .row button {
+        padding: 5px 8px;
+      }
+      audio {
+        width: 100%;
+        margin: 9px 0;
+      }
+      details {
+        margin: 8px 0 12px;
+      }
+      summary {
+        cursor: pointer;
+        color: #28563c;
+      }
+      ol {
+        margin: 8px 0 16px;
+      }
+      .actions {
+        margin-top: 24px;
+      }
+      #msg {
+        white-space: pre-line;
+        font-weight: 600;
+        color: #663913;
+      }
+      small {
+        color: #455349;
+      }
+      button:focus-visible,
+      select:focus-visible,
+      input:focus-visible,
+      textarea:focus-visible,
+      summary:focus-visible,
+      .pick:focus-within {
+        outline: 3px solid #327aab;
+        outline-offset: 2px;
+      }
+      .pick input {
+        width: 1px;
+        height: 1px;
+        opacity: 0;
+        position: absolute;
+      }
+      .nav {
+        max-width: 380px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header><b>DialogLab</b><span id="identity"></span></header>
+      <h1>Экспертная разметка</h1>
+      <label class="nav">Разговор<select id="nav"></select></label
+      ><small id="progress"></small>
+      <section class="card">
+        <audio id="audio" controls preload="metadata"></audio
+        ><label
+          >Канал представителя площадки<select id="role">
+            <option value="">Выберите по записи</option>
+            <option value="0">Левый · канал 0</option>
+            <option value="1">Правый · канал 1</option>
+            <option value="unclear">Роль неразличима</option>
+          </select></label
+        ><small
+          >Поставщик, которому предлагают размещение, выступает клиентом. При
+          неразличимой роли укажите ND по компетенциям продавца.</small
+        >
+      </section>
+      <h2>Действия продавца</h2>
+      <p>
+        Прослушайте звонок целиком. Для численной оценки укажите интервал и
+        наблюдаемое действие. Для NA и ND поясните причину. Используйте
+        обезличенный пересказ.
+      </p>
+      <div id="skills"></div>
+      <h2>Итог разговора</h2>
+      <div id="outcome"></div>
+      <p>Внешнее подтверждение сделки для этого источника отсутствует.</p>
+      <div class="actions">
+        <button id="draft">Скачать черновик</button
+        ><label class="pick"
+          >Открыть свой черновик<input
+            id="restore"
+            type="file"
+            accept="application/json,.json" /></label
+        ><button class="primary" id="finish">Скачать итоговые оценки</button>
+      </div>
+      <p id="msg" role="status" aria-live="polite"></p>
+      <small
+        >Заполненные поля хранятся в этой вкладке. Для продолжения после
+        закрытия скачайте черновик.</small
+      >
+    </main>
+    <script>
+      "use strict";
+      const config = /*PACKAGE*/ null;
+      if (!config) {
+        document.querySelector("main").textContent =
+          "Для открытия бланка выполните в корне DialogLab: python research/annotation/prepare_review.py --expert E01 --serve";
+      } else {
+        const $ = (id) => document.getElementById(id);
+        const skillIds = config.skills.map((r) => r[0]);
+        const ratings = ["0", "1", "2", "3", "NA", "ND"];
+        const outcomes = config.outcomes.map((r) => r[0]);
+        const blankItem = () => ({ value: "", start: "", end: "", note: "" });
+        const blankCall = () => ({
+          role: "",
+          skills: Object.fromEntries(skillIds.map((k) => [k, blankItem()])),
+          outcome: blankItem(),
+          deal_evidence: "unavailable",
+        });
+        let records = Object.fromEntries(
+          config.calls.map((c) => [c.id, blankCall()]),
+        );
+        let current = config.calls[0];
+        let dirty = false;
+        const token = {
+          form_version: config.form_version,
+          expert: config.expert,
+          source: config.source,
+          manifest_sha256: config.manifest_sha256,
+          rubric_sha256: config.rubric_sha256,
+        };
+        function el(tag, text) {
+          const n = document.createElement(tag);
+          if (text !== undefined) n.textContent = text;
+          return n;
+        }
+        function option(value, text) {
+          const n = el("option", text);
+          n.value = value;
+          return n;
+        }
+        function issues(call) {
+          const row = records[call.id],
+            problems = [];
+          if (!row.role) problems.push("выберите канал продавца");
+          for (const [key, item] of [
+            ...Object.entries(row.skills),
+            ["Итог", row.outcome],
+          ]) {
+            const sufficient =
+              item.value !== "" && !["NA", "ND"].includes(item.value);
+            if (!item.value) problems.push(key + " — выберите оценку");
+            if (!item.note.trim()) problems.push(key + " — нужно обоснование");
+            if (key !== "Итог" && row.role === "unclear" && item.value !== "ND")
+              problems.push(key + " — при неизвестной роли требуется ND");
+            if (sufficient || item.start !== "" || item.end !== "") {
+              const a = Number(item.start),
+                b = Number(item.end);
+              if (
+                item.start.trim() === "" ||
+                item.end.trim() === "" ||
+                !Number.isFinite(a) ||
+                !Number.isFinite(b) ||
+                a < 0 ||
+                b <= a ||
+                b > call.duration
+              )
+                problems.push(
+                  key +
+                    " — задайте интервал в пределах записи (начало < конец)",
+                );
+            }
+          }
+          return problems;
+        }
+        function progress() {
+          const n = config.calls.filter((c) => issues(c).length === 0).length;
+          $("progress").textContent =
+            `Полностью заполнено ${n} из ${config.calls.length}`;
+        }
+        function changed() {
+          dirty = true;
+          $("msg").textContent = "";
+          progress();
+        }
+        function evidence(item, card) {
+          const row = el("div");
+          row.className = "row";
+          for (const [key, title] of [
+            ["start", "Начало, с"],
+            ["end", "Конец, с"],
+          ]) {
+            const label = el("label", title + " "),
+              input = el("input");
+            input.type = "number";
+            input.step = "any";
+            input.min = "0";
+            input.max = current.duration;
+            input.value = item[key];
+            label.append(input);
+            row.append(label);
+            input.oninput = () => {
+              item[key] = input.value;
+              changed();
+            };
+            const stamp = el(
+              "button",
+              key === "start" ? "Начало из плеера" : "Конец из плеера",
+            );
+            stamp.onclick = () => {
+              const t = $("audio").currentTime;
+              input.value = Math.min(
+                current.duration,
+                Math.round(t * 100) / 100,
+              );
+              input.oninput();
+            };
+            row.append(stamp);
+          }
+          card.append(row);
+          const label = el("label", "Основание или причина пропуска"),
+            note = el("textarea");
+          note.value = item.note;
+          note.maxLength = 1000;
+          note.oninput = () => {
+            item.note = note.value;
+            changed();
+          };
+          label.append(note);
+          card.append(label);
+        }
+        function formItem(item, title, choices, anchors) {
+          const card = el("section");
+          card.className = "card";
+          card.append(el("h3", title));
+          if (anchors) {
+            const detail = el("details");
+            detail.append(el("summary", "Поведенческие якоря"));
+            const list = el("ol");
+            list.start = 0;
+            for (const a of anchors) list.append(el("li", a));
+            detail.append(list);
+            card.append(detail);
+          }
+          const label = el("label", "Оценка"),
+            select = el("select");
+          select.append(option("", "Выберите вариант"));
+          for (const [v, t] of choices) select.append(option(v, t));
+          select.value = item.value;
+          select.onchange = () => {
+            item.value = select.value;
+            changed();
+          };
+          label.append(select);
+          card.append(label);
+          evidence(item, card);
+          return card;
+        }
+        function render() {
+          const r = records[current.id];
+          $("nav").value = current.id;
+          $("role").value = r.role;
+          $("skills").replaceChildren();
+          for (const [id, title, ...anchors] of config.skills) {
+            const choices = [
+              ...anchors.map((a, i) => [String(i), i + " · " + a]),
+              ["NA", "NA · нет возможности проявить навык"],
+              ["ND", "ND · недостаточно данных"],
+            ];
+            $("skills").append(formItem(r.skills[id], title, choices, anchors));
+          }
+          const choices = config.outcomes.map(([id, n, description]) => [
+            id,
+            n + " — " + description,
+          ]);
+          $("outcome").replaceChildren(
+            formItem(
+              r.outcome,
+              "Позиция сторон по основному предложению",
+              choices,
+            ),
+          );
+          $("audio").src = "../../media/" + current.id + ".wav";
+          progress();
+        }
+        function save(status) {
+          if (status === "final")
+            for (const c of config.calls) {
+              const p = issues(c);
+              if (p.length) {
+                if (current.id !== c.id) {
+                  current = c;
+                  render();
+                }
+                $("msg").textContent = c.id + " · " + p.slice(0, 4).join("\n");
+                return;
+              }
+            }
+          const data = {
+            ...token,
+            status,
+            exported_at: new Date().toISOString(),
+            records,
+          };
+          const blob = new Blob([JSON.stringify(data, null, 2)], {
+            type: "application/json",
+          });
+          const url = URL.createObjectURL(blob);
+          const a = el("a");
+          a.href = url;
+          a.download =
+            config.expert +
+            "_" +
+            status +
+            "_" +
+            data.exported_at.replace(/[:.]/g, "-") +
+            ".json";
+          a.click();
+          setTimeout(() => URL.revokeObjectURL(url), 2000);
+          dirty = false;
+          $("msg").textContent =
+            "Файл подготовлен. Проверьте сохранение в папке загрузок.";
+        }
+        function keys(obj, expected) {
+          return (
+            obj !== null &&
+            typeof obj === "object" &&
+            !Array.isArray(obj) &&
+            Object.keys(obj).sort().join("|") === [...expected].sort().join("|")
+          );
+        }
+        function validItem(item, allowed) {
+          return (
+            keys(item, ["value", "start", "end", "note"]) &&
+            Object.values(item).every(
+              (v) => typeof v === "string" && v.length <= 1000,
+            ) &&
+            ["", ...allowed].includes(item.value)
+          );
+        }
+        function importDraft(data) {
+          if (
+            !data ||
+            data.status !== "draft" ||
+            Object.entries(token).some(([k, v]) => data[k] !== v) ||
+            !keys(
+              data.records,
+              config.calls.map((c) => c.id),
+            )
+          )
+            throw Error("Нужен собственный черновик той же версии.");
+          for (const r of Object.values(data.records)) {
+            if (
+              !keys(r, ["role", "skills", "outcome", "deal_evidence"]) ||
+              !["", "0", "1", "unclear"].includes(r.role) ||
+              r.deal_evidence !== "unavailable" ||
+              !keys(r.skills, skillIds) ||
+              !Object.values(r.skills).every((i) => validItem(i, ratings)) ||
+              !validItem(r.outcome, outcomes)
+            )
+              throw Error("Файл содержит неизвестные поля или оценки.");
+          }
+          if (
+            dirty &&
+            !confirm("Заменить несохранённые изменения в этой вкладке?")
+          )
+            return;
+          records = data.records;
+          dirty = false;
+          render();
+          $("msg").textContent = "Черновик восстановлен.";
+        }
+        $("identity").textContent =
+          "Эксперт " + config.expert + " · рубрика 1.0";
+        for (const c of config.calls)
+          $("nav").append(
+            option(
+              c.id,
+              c.id +
+                " · " +
+                Math.floor(c.duration / 60) +
+                " мин " +
+                Math.floor(c.duration % 60) +
+                " с",
+            ),
+          );
+        $("nav").onchange = (e) => {
+          current = config.calls.find((c) => c.id === e.target.value);
+          render();
+          $("msg").textContent = "";
+        };
+        $("role").onchange = (e) => {
+          records[current.id].role = e.target.value;
+          changed();
+        };
+        $("audio").onerror = () => {
+          $("msg").textContent =
+            "Не удалось открыть WAV. Проверьте, что форма и папка media находятся в исходных каталогах.";
+        };
+        $("draft").onclick = () => save("draft");
+        $("finish").onclick = () => save("final");
+        $("restore").onchange = async (e) => {
+          try {
+            const f = e.target.files[0];
+            if (!f) return;
+            if (f.size > 1000000) throw Error("Слишком большой файл бланка.");
+            importDraft(JSON.parse(await f.text()));
+          } catch (err) {
+            $("msg").textContent = "Ошибка импорта. " + err.message;
+          } finally {
+            e.target.value = "";
+          }
+        };
+        window.addEventListener("beforeunload", (event) => {
+          if (dirty) {
+            event.preventDefault();
+            event.returnValue = "";
+          }
+        });
+        render();
+      }
+    </script>
+  </body>
+</html>
