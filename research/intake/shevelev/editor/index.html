@@ -15,10 +15,55 @@
       </header>
       <h1>Роли и транскрипция</h1>
       <section class="toolbar">
-        <label>Запись<select id="call"></select></label>
+        <label>Запись<select id="call" disabled></select></label>
         <div id="origin"></div>
         <audio id="audio" controls preload="metadata"></audio>
       </section>
+      <section class="wavebox" aria-label="Шкала аудио">
+        <button id="loadWave">Показать звуковую волну</button>
+        <canvas
+          id="wave"
+          width="1000"
+          height="66"
+          tabindex="0"
+          aria-label="Звуковая волна. Щёлкните для перехода, стрелки перемещают на одну секунду"
+        ></canvas>
+        <div class="line">
+          <button id="prev">Предыдущая реплика</button
+          ><button id="next">Следующая реплика</button><span id="clock"></span>
+        </div>
+      </section>
+      <details class="qcbox">
+        <summary>Ручной контроль · <span id="qcState"></span></summary>
+        <div class="line">
+          <label
+            >Код проверяющего<input
+              id="reviewer"
+              maxlength="80"
+              placeholder="Например, QC01"
+          /></label>
+          <label>Действие<select id="qcStep"></select></label>
+        </div>
+        <div id="proof">
+          <label>Имя файла в папке evidence<input id="proofFile" /></label
+          ><label
+            >Состав копии либо получатели и разрешённые действия<input
+              id="scope"
+              maxlength="500"
+          /></label>
+        </div>
+        <label id="expertField" hidden
+          >Коды допущенных экспертов через пробел<input
+            id="expertCodes"
+            maxlength="500"
+        /></label>
+        <label class="inline"
+          ><input type="checkbox" id="attest" />Я лично подтверждаю это действие
+          для текущей версии.</label
+        >
+        <button id="commitQC">Записать подтверждение</button>
+        <ol id="qcLog"></ol>
+      </details>
       <div class="columns">
         <aside>
           <label>Монтажный интервал<select id="part"></select></label>
@@ -58,7 +103,8 @@
       </div>
       <footer>
         <button id="save" class="primary">Сохранить версию</button
-        ><button id="export">Скачать JSON</button><span id="version"></span>
+        ><button id="export">Скачать JSON</button><span id="version"></span
+        ><button hidden id="rescueExport">Скачать аварийный черновик</button>
       </footer>
     </main>
   </body>

@@ -46,10 +46,153 @@ function roleSelect(value, onchange) {
 function status(text) {
   $("status").textContent = text;
 }
+const flags = {
+  unclear: "Неразборчиво",
+  overlap: "Наложение",
+  edit: "Монтаж",
+  pii: "Персональные данные",
+};
+let viewMode = null;
+let steps = {},
+  progress = {},
+  selected = 0,
+  peaks = null,
+  timer = null,
+  saving = null,
+  generation = 0,
+  recoverable = null;
+let storageId = crypto.randomUUID();
+try {
+  storageId = sessionStorage.getItem("DialogLab-QC-tab") || storageId;
+  sessionStorage.setItem("DialogLab-QC-tab", storageId);
+} catch {}
+function cachePrefix() {
+  return "DialogLab-QC:" + source.analysis_sha256 + ":";
+}
+function cacheKey() {
+  return cachePrefix() + storageId;
+}
+function keepDraft() {
+  try {
+    localStorage.setItem(
+      cacheKey(),
+      JSON.stringify({
+        revision: draft.revision,
+        parts: draft.parts,
+        at: Date.now(),
+        id: source.id,
+      }),
+    );
+    return true;
+  } catch {
+    return false;
+  }
+}
 function changed() {
   dirty = true;
-  status("Есть несохранённые изменения");
+  generation++;
+  clearTimeout(timer);
+  status(
+    keepDraft()
+      ? "Черновик сохранён в этом браузере"
+      : "Хранилище браузера недоступно. Сохраните версию перед выходом.",
+  );
+  timer = setTimeout(() => persist(true), 1600);
 }
+function download(name, obj) {
+  const a = el("a"),
+    url = URL.createObjectURL(
+      new Blob([JSON.stringify(obj, null, 2)], { type: "application/json" }),
+    );
+  a.href = url;
+  a.download = name;
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(url), 2000);
+}
+function state() {
+  return (
+    draft.events.filter((x) => x.revision === draft.revision).at(-1)?.step ||
+    "pending"
+  );
+}
+function refreshProgress() {
+  progress[source.id] = { revision: draft.revision, step: state() };
+  for (const opt of $("call").options) {
+    const v = progress[opt.value];
+    opt.textContent =
+      opt.value +
+      " · " +
+      steps[v.step] +
+      (v.revision ? " · v" + v.revision : "");
+  }
+  $("qcState").textContent = steps[state()];
+  const seq = Object.keys(steps),
+    next = seq[seq.indexOf(state()) + 1];
+  $("qcStep").replaceChildren();
+  if (next) $("qcStep").append(option(next, steps[next]));
+  if (state() !== "pending")
+    $("qcStep").append(option("pending", "Переоткрыть для исправлений"));
+  $("qcStep").onchange = () => {
+    $("expertField").hidden = $("qcStep").value !== "expert";
+    $("proof").hidden = !["deidentified", "expert"].includes($("qcStep").value);
+  };
+  $("qcStep").onchange();
+  $("qcLog").replaceChildren(
+    ...draft.events.map((e) =>
+      el(
+        "li",
+        new Date(e.at).toLocaleString("ru-RU") +
+          " · v" +
+          e.revision +
+          " · " +
+          e.reviewer +
+          " · " +
+          steps[e.step],
+      ),
+    ),
+  );
+  $("version").textContent =
+    "Версия " +
+    draft.revision +
+    (draft.saved
+      ? " · " + new Date(draft.saved).toLocaleString("ru-RU")
+      : " · исходный черновик ASR");
+}
+function recover() {
+  recoverable = null;
+  $("rescueExport").hidden = true;
+  let keys;
+  try {
+    keys = Object.keys(localStorage).filter((k) => k.startsWith(cachePrefix()));
+  } catch {
+    return;
+  }
+  const entries = keys
+    .flatMap((k) => {
+      try {
+        return [{ key: k, value: JSON.parse(localStorage.getItem(k)) }];
+      } catch {
+        return [];
+      }
+    })
+    .sort((a, b) => b.value.at - a.value.at);
+  if (!entries.length) return;
+  const item = entries[0];
+  if (
+    item.value.revision === draft.revision &&
+    state() === "pending" &&
+    confirm("Восстановить несохранённый черновик этой записи?")
+  ) {
+    draft.parts = item.value.parts;
+    changed();
+  } else {
+    recoverable = item.value;
+    $("rescueExport").hidden = false;
+    status("Сохранена аварийная копия. Её можно скачать отдельно.");
+  }
+}
+$("rescueExport").onclick = () =>
+  download(source.id + "-recovery.json", recoverable);
 const seconds = (ms) => (ms / 1000).toFixed(3);
 function play(a, b) {
   stopAt = b;
@@ -59,6 +202,7 @@ function play(a, b) {
     .catch((e) => status(e.message));
 }
 $("audio").ontimeupdate = () => {
+  if (source) track();
   if (stopAt !== null && $("audio").currentTime * 1000 >= stopAt) {
     $("audio").pause();
     stopAt = null;
@@ -86,13 +230,14 @@ function render() {
   const p = source.parts[active],
     d = draft.parts[active];
   $("part").value = String(active);
-  $("mode").value = d.mode;
+  const mode = viewMode || d.mode;
+  $("mode").value = mode;
   $("mode").disabled = p.excluded;
   $("roles").replaceChildren();
   $("clusters").replaceChildren();
   $("original").replaceChildren();
   $("turns").replaceChildren();
-  const clusters = p.clusters[d.mode];
+  const clusters = p.clusters[mode];
   if (!clusters.length)
     $("roles").append(
       el(
@@ -102,12 +247,13 @@ function render() {
           : "Интервалы речи не выделены.",
       ),
     );
-  for (const [id, value] of Object.entries(d.cluster_roles[d.mode])) {
+  for (const [id, value] of Object.entries(d.cluster_roles[mode])) {
     $("roles").append(
       label(
         "Кластер " + id,
         roleSelect(value, (v) => {
-          d.cluster_roles[d.mode][id] = v;
+          d.cluster_roles[mode][id] = v;
+          render();
         }),
       ),
     );
@@ -132,6 +278,10 @@ function render() {
   d.turns.forEach((row, i) => {
     const card = el("article");
     card.className = "turn";
+    card.addEventListener("focusin", () => {
+      selected = i;
+      highlight();
+    });
     const line = el("div");
     line.className = "line";
     const text = el("textarea");
@@ -151,9 +301,13 @@ function render() {
             .map((c) => c.cluster),
         ),
       ];
+      hint.className = voices.length > 1 ? "warn" : "";
       hint.textContent =
         voices.length && validTime(row, p)
-          ? "Кластеры на интервале реплики: " + voices.join(", ")
+          ? (voices.length > 1 ? "Возможны несколько голосов: " : "Кластер: ") +
+            voices
+              .map((id) => id + " (" + roles[d.cluster_roles[mode][id]] + ")")
+              .join(", ")
           : "";
     };
     showClusters();
@@ -186,6 +340,7 @@ function render() {
             end: row.end,
             role: "unknown",
             text: row.text.slice(split).trimStart(),
+            flags: [...(row.flags || [])],
           };
         row.end = t;
         row.text = row.text.slice(0, split).trimEnd();
@@ -201,15 +356,42 @@ function render() {
         }
       }),
     );
-    card.append(line, hint, text, ops);
+    const marks = el("div");
+    marks.className = "flagset";
+    for (const [code, title] of Object.entries(flags)) {
+      const box = el("input");
+      box.type = "checkbox";
+      box.checked = (row.flags || []).includes(code);
+      box.onchange = () => {
+        row.flags = box.checked
+          ? [...(row.flags || []), code]
+          : (row.flags || []).filter((f) => f !== code);
+        changed();
+      };
+      marks.append(label(title, box));
+    }
+    const quick = el("div");
+    quick.className = "quick";
+    for (const id of ["seller", "client"]) {
+      quick.append(
+        button(roles[id], () => {
+          row.role = id;
+          changed();
+          render();
+        }),
+      );
+    }
+    card.append(line, hint, text, quick, marks, ops);
     $("turns").append(card);
   });
-  $("version").textContent =
-    "Версия " +
-    draft.revision +
-    (draft.saved
-      ? " · " + new Date(draft.saved).toLocaleString("ru-RU")
-      : " · исходный черновик ASR");
+  const locked = state() !== "pending";
+  for (const e of document.querySelectorAll(
+    "#turns textarea,#turns input,#turns select,#turns button,#roles select,#add",
+  ))
+    e.disabled = locked && e.textContent !== "Послушать";
+  $("save").disabled = locked;
+  refreshProgress();
+  highlight();
 }
 function validTime(row, p) {
   return (
@@ -236,22 +418,23 @@ async function request(path, params) {
 function freeze(on) {
   busy = on;
   document.querySelector("main").inert = on;
+  $("call").disabled = on;
 }
 async function openCall(id) {
   if (busy) return;
-  if (
-    dirty &&
-    !confirm("Открыть другую запись и отбросить несохранённые правки?")
-  ) {
-    $("call").value = source.id;
-    return;
-  }
   freeze(true);
   try {
+    if (dirty && !(await persist(false))) {
+      $("call").value = source.id;
+      return;
+    }
     const data = await request("/api/call/" + encodeURIComponent(id));
     source = data.source;
     draft = data.draft;
     active = 0;
+    selected = 0;
+    peaks = null;
+    viewMode = null;
     dirty = false;
     stopAt = null;
     $("audio").src = "/audio/" + encodeURIComponent(id);
@@ -273,8 +456,10 @@ async function openCall(id) {
         ),
       ),
     );
-    render();
     status("Готово к прослушиванию");
+    recover();
+    render();
+    drawWave();
   } catch (e) {
     if (source) $("call").value = source.id;
     status(e.message);
@@ -285,14 +470,20 @@ async function openCall(id) {
 $("call").onchange = (e) => openCall(e.target.value);
 $("part").onchange = (e) => {
   active = Number(e.target.value);
+  selected = 0;
+  viewMode = null;
   $("audio").pause();
   stopAt = null;
   $("audio").currentTime = source.parts[active].start / 1000;
   render();
 };
 $("mode").onchange = (e) => {
-  draft.parts[active].mode = e.target.value;
-  changed();
+  if (state() !== "pending") {
+    viewMode = e.target.value;
+  } else {
+    draft.parts[active].mode = e.target.value;
+    changed();
+  }
   render();
 };
 $("add").onclick = () => {
@@ -311,61 +502,242 @@ $("add").onclick = () => {
   render();
   $("turns").lastElementChild.querySelector("textarea").focus();
 };
-$("save").onclick = async () => {
+async function persist(auto) {
+  clearTimeout(timer);
+  if (saving) {
+    await saving;
+    if (auto) return !dirty;
+  }
+  if (!dirty) return true;
+  if (invalidPart() >= 0) {
+    recoverable = {
+      id: source.id,
+      revision: draft.revision,
+      parts: draft.parts,
+    };
+    $("rescueExport").hidden = false;
+    status("Исправьте границы реплики или скачайте аварийный черновик.");
+    return false;
+  }
+  const gen = generation,
+    key = cacheKey();
+  saving = (async () => {
+    try {
+      const result = await request("/api/call/" + source.id, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          "X-Editor-Token": token,
+        },
+        body: JSON.stringify({
+          analysis_sha256: source.analysis_sha256,
+          revision: draft.revision,
+          parts: draft.parts,
+        }),
+      });
+      Object.assign(draft, result);
+      if (gen === generation) {
+        dirty = false;
+        try {
+          localStorage.removeItem(key);
+        } catch {}
+        recoverable = null;
+        $("rescueExport").hidden = true;
+        status("Версия сохранена локально");
+      } else {
+        keepDraft();
+        clearTimeout(timer);
+        timer = setTimeout(() => persist(true), 1600);
+      }
+      refreshProgress();
+      return !dirty;
+    } catch (e) {
+      status(e.message);
+      recoverable = {
+        revision: draft.revision,
+        parts: draft.parts,
+        id: source.id,
+      };
+      $("rescueExport").hidden = false;
+      return false;
+    }
+  })();
+  try {
+    return await saving;
+  } finally {
+    saving = null;
+  }
+}
+$("save").onclick = () => persist(false);
+$("export").onclick = async () => {
+  if (!source || !(await persist(false))) return;
+  try {
+    download(
+      source.id + "-private.json",
+      await request("/api/export/" + source.id),
+    );
+  } catch (e) {
+    status(e.message);
+  }
+};
+$("commitQC").onclick = async () => {
   if (!source || busy) return;
-  const bad = invalidPart();
-  if (bad >= 0) {
-    active = bad;
-    render();
-    status("Исправьте границы реплик выбранного интервала.");
+  const confirmed = $("attest").checked,
+    reviewer = $("reviewer").value.trim();
+  if (!confirmed || !reviewer) {
+    status("Укажите код проверяющего и подтвердите действие.");
     return;
   }
-  if (!dirty) {
-    status("Изменений для сохранения нет.");
-    return;
-  }
+  if (!(await persist(false))) return;
   freeze(true);
   try {
-    const result = await request("/api/call/" + encodeURIComponent(source.id), {
+    draft = await request("/api/qc/" + source.id, {
       method: "POST",
       headers: { "Content-Type": "application/json", "X-Editor-Token": token },
       body: JSON.stringify({
         analysis_sha256: source.analysis_sha256,
         revision: draft.revision,
-        parts: draft.parts,
+        from: state(),
+        step: $("qcStep").value,
+        reviewer,
+        confirmed,
+        file: $("proofFile").value.trim(),
+        scope: $("scope").value.trim(),
+        authorized_experts: $("expertCodes")
+          .value.trim()
+          .split(/[ ,]+/)
+          .filter(Boolean),
       }),
     });
-    Object.assign(draft, result);
-    dirty = false;
+    viewMode = null;
+    $("attest").checked = false;
+    $("proofFile").value = "";
+    $("scope").value = "";
+    $("expertCodes").value = "";
     render();
-    status("Версия сохранена локально");
+    status("Подтверждение записано в историю");
   } catch (e) {
     status(e.message);
   } finally {
     freeze(false);
   }
 };
-$("export").onclick = () => {
+function highlight() {
   if (!source) return;
-  const result = {
-    format: "DialogLab-manual-1",
-    call_id: source.id,
-    case_group: source.group,
-    source_sha256: source.sha256,
-    analysis_sha256: source.analysis_sha256,
-    base_revision: draft.revision,
-    unsaved_changes: dirty,
-    time_unit: "ms_from_clip_start",
-    parts: draft.parts,
-  };
-  const link = el("a");
-  const url = URL.createObjectURL(
-    new Blob([JSON.stringify(result, null, 2)], { type: "application/json" }),
+  const ms = $("audio").currentTime * 1000;
+  document.querySelectorAll(".turn").forEach((el, i) => {
+    const r = draft.parts[active].turns[i];
+    el.classList.toggle("playing", r.start <= ms && ms < r.end);
+    el.classList.toggle("selected", i === selected);
+  });
+}
+function track() {
+  const ms = $("audio").currentTime * 1000;
+  if (!$("audio").paused && ms >= source.parts[active].end) {
+    const next = source.parts.findIndex((p) => p.start <= ms && ms < p.end);
+    if (next !== -1 && active !== next) {
+      active = next;
+      selected = 0;
+      viewMode = null;
+      render();
+    }
+  }
+  highlight();
+  drawWave();
+  $("clock").textContent = $("audio").currentTime.toFixed(2) + " с";
+}
+function go(delta) {
+  if (!source) return;
+  const locations = draft.parts.flatMap((p, j) =>
+    p.turns.map((t, i) => ({ i, j, t })),
   );
-  link.href = url;
-  link.download = source.id + "-private.json";
-  link.click();
-  setTimeout(() => URL.revokeObjectURL(url), 2000);
+  if (!locations.length) return;
+  const at = locations.findIndex((x) => x.i === selected && x.j === active);
+  const x = locations[Math.max(0, Math.min(locations.length - 1, at + delta))];
+  if (active !== x.j) viewMode = null;
+  active = x.j;
+  selected = x.i;
+  stopAt = null;
+  $("audio").currentTime = x.t.start / 1000;
+  render();
+  document
+    .querySelectorAll(".turn")
+    [selected]?.scrollIntoView({ block: "nearest" });
+}
+$("next").onclick = () => go(1);
+$("prev").onclick = () => go(-1);
+function drawWave() {
+  const c = $("wave"),
+    g = c.getContext("2d");
+  g.clearRect(0, 0, c.width, c.height);
+  const mid = c.height / 2;
+  g.fillStyle = "#266b5d";
+  if (peaks)
+    for (let i = 0; i < peaks.length; i++) {
+      let h = Math.max(1, peaks[i] * mid);
+      g.fillRect(i, mid - h, 1, 2 * h);
+    }
+  if (source) {
+    const end = source.parts.at(-1).end;
+    g.fillStyle = "#a94321";
+    g.fillRect((c.width * $("audio").currentTime * 1000) / end, 0, 2, c.height);
+  }
+}
+$("loadWave").onclick = async () => {
+  if (!source) return;
+  const id = source.id;
+  let ctx;
+  try {
+    ctx = new AudioContext();
+    const r = await fetch("/audio/" + id);
+    if (!r.ok) throw Error("Ошибка чтения FLAC");
+    const a = await ctx.decodeAudioData(await r.arrayBuffer());
+    if (source.id !== id) return;
+    const wave = new Float32Array($("wave").width);
+    for (let ch = 0; ch < a.numberOfChannels; ch++) {
+      const v = a.getChannelData(ch);
+      for (let i = 0; i < v.length; i++) {
+        const k = Math.floor((i * wave.length) / v.length);
+        wave[k] = Math.max(wave[k], Math.abs(v[i]));
+      }
+    }
+    peaks = wave;
+    drawWave();
+    status("Звуковая волна готова");
+  } catch (e) {
+    status("Не удалось построить волну: " + e.message);
+  } finally {
+    if (ctx) await ctx.close();
+  }
+};
+function seek(ms) {
+  if (!source) return;
+  const last = source.parts.at(-1).end;
+  ms = Math.max(0, Math.min(last - 1, ms));
+  const j = source.parts.findIndex((p) => p.start <= ms && ms < p.end);
+  if (j >= 0 && j !== active) {
+    active = j;
+    selected = 0;
+    viewMode = null;
+    render();
+  }
+  stopAt = null;
+  $("audio").currentTime = ms / 1000;
+  track();
+}
+$("wave").onclick = (e) => {
+  if (source) {
+    const r = e.target.getBoundingClientRect();
+    seek(((e.clientX - r.left) / r.width) * source.parts.at(-1).end);
+  }
+};
+$("wave").onkeydown = (e) => {
+  if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
+    e.preventDefault();
+    seek(
+      $("audio").currentTime * 1000 + (e.key === "ArrowRight" ? 1000 : -1000),
+    );
+  }
 };
 window.onbeforeunload = (e) => {
   if (dirty) {
@@ -377,6 +749,8 @@ window.onbeforeunload = (e) => {
   try {
     const index = await request("/api/index");
     token = index.token;
+    steps = index.steps;
+    progress = index.progress;
     $("call").append(...index.calls.map((id) => option(id, id)));
     await openCall(index.calls[0]);
   } catch (e) {
