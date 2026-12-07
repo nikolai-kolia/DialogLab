@@ -1,0 +1,103 @@
+{
+  "verified_date": "2026-12-07",
+  "batch": "733becf48a94cd75661a1073",
+  "archive_bytes": 272849833,
+  "archive_sha256": "6671e668172dfd6efc32248221cd34480f93049d2e4d7ce104eb04606d143825",
+  "split_manifest_sha256": "c3a107b6881d06dd5ceb22df09b2b113be927544440360af6df8853f4ae37451",
+  "assembler_sha256": "f1c0f19e5be88a9254edd03bef2bc67d1cf230603c75a6a0e4b5923044381996",
+  "parts": [
+    {
+      "part": 1,
+      "wrapper_bytes": 28010368,
+      "wrapper_sha256": "a899eb3f62f658682199c28d67c357feb9ba9d09992ac9f5c748f2796c93394a",
+      "wrapper_hash_in_split_manifest": false,
+      "payload_bytes": 28000000,
+      "payload_sha256": "70a9c851c19ab33379bb433810c33c5f14d128f756e823af48556256d957df9c"
+    },
+    {
+      "part": 2,
+      "wrapper_bytes": 28000122,
+      "wrapper_sha256": "d2209ebdb70a72bd13b5c533b84c1e10586da9264690ac176dae6a181287ac6f",
+      "wrapper_hash_in_split_manifest": true,
+      "payload_bytes": 28000000,
+      "payload_sha256": "2969a81c70aa03b2e7989d2aebe658bba8fa1484222238f8711700a42051792a"
+    },
+    {
+      "part": 3,
+      "wrapper_bytes": 28000122,
+      "wrapper_sha256": "4d1525f65d42c744c6fa5a4e3b19958ff207af452490c6c8b2bfb0f852816675",
+      "wrapper_hash_in_split_manifest": true,
+      "payload_bytes": 28000000,
+      "payload_sha256": "c37e73e2cc7b10fe09366b58d32ccaff95343da9b9d4f79befdc755f93fb9162"
+    },
+    {
+      "part": 4,
+      "wrapper_bytes": 28000122,
+      "wrapper_sha256": "d5a82d594127e6baf54dbff93c9f41a859f55afd978a589dc4b6b0ba19d35117",
+      "wrapper_hash_in_split_manifest": true,
+      "payload_bytes": 28000000,
+      "payload_sha256": "9c4f25793ce57a61a42cc50ed2855af1ab6a6f7fb7e301a5646d0b4cfd0557b9"
+    },
+    {
+      "part": 5,
+      "wrapper_bytes": 28000122,
+      "wrapper_sha256": "adab685e64aa9bc5e58353d3d6d23d0c96b21bf85efc33b4d59a13bcaf0cd976",
+      "wrapper_hash_in_split_manifest": true,
+      "payload_bytes": 28000000,
+      "payload_sha256": "448be6071dd567649ae03a84783e6a6c885b9827d7d79523160d66d9800d2db1"
+    },
+    {
+      "part": 6,
+      "wrapper_bytes": 28000122,
+      "wrapper_sha256": "4e1b3b145d4d1f159d802fe544e6fa416d7ab78ee147444a2e5c655068c777c6",
+      "wrapper_hash_in_split_manifest": true,
+      "payload_bytes": 28000000,
+      "payload_sha256": "addafdbcb0fc18dabb8be641e367ce39a9c6741a41122f5f1def2f2a36bdf620"
+    },
+    {
+      "part": 7,
+      "wrapper_bytes": 28000122,
+      "wrapper_sha256": "e8d53d36e804eabeeccb55ba97f3834e3f9cb9131cd181b5f6a98028ca531dc0",
+      "wrapper_hash_in_split_manifest": true,
+      "payload_bytes": 28000000,
+      "payload_sha256": "96921a1eec62e0d7b1a315eff632070fee810ad84ed486837036949ce09e20a8"
+    },
+    {
+      "part": 8,
+      "wrapper_bytes": 28000122,
+      "wrapper_sha256": "4eae612e0f175bb2152a13d14b83a61d2f97de1ba8a86f872929610baef5935b",
+      "wrapper_hash_in_split_manifest": true,
+      "payload_bytes": 28000000,
+      "payload_sha256": "4c21e4aca94b3f8d56b2af7b37f83bc0ceee7cf3c9707ea6ff1a16bfb7d38737"
+    },
+    {
+      "part": 9,
+      "wrapper_bytes": 28000122,
+      "wrapper_sha256": "d4981220a1bbecb4f12876e767edfd5e82f430aa344e88b6417d57f979fc8493",
+      "wrapper_hash_in_split_manifest": true,
+      "payload_bytes": 28000000,
+      "payload_sha256": "fea5b84bf83a2032e42eb11733d02ef1f6043b666521309d1e958938aba143d9"
+    },
+    {
+      "part": 10,
+      "wrapper_bytes": 20849955,
+      "wrapper_sha256": "79ec84d2403da426e17b6faccf91f8db896f79b18809e7d1e085a17cb8c92916",
+      "wrapper_hash_in_split_manifest": true,
+      "payload_bytes": 20849833,
+      "payload_sha256": "9b626a049fb103e630ca8f349302ff5736b4e97052c9a6aaa495d6bbde531a40"
+    }
+  ],
+  "matching_service_files": [
+    "HANDOFF_TO_DIALOGLAB.md",
+    "catalog_coverage.csv",
+    "edit_map.csv",
+    "manifest.csv",
+    "manifest.json"
+  ],
+  "audio_counts": {
+    "calls": 47,
+    "context": 1
+  },
+  "intake_receipt_sha256": "733becf48a94cd75661a10733f4db0cfcb1a4e377cc99cc903d853186fe07093",
+  "complete_verified_files": 48
+}

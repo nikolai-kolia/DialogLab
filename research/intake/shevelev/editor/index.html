@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DialogLab · Роли и транскрипция</title>
+    <link rel="stylesheet" href="/editor.css" />
+    <script defer src="/editor.js"></script>
+  </head>
+  <body>
+    <main>
+      <header>
+        <span>DialogLab</span
+        ><span id="status" role="status" aria-live="polite">Загрузка…</span>
+      </header>
+      <h1>Роли и транскрипция</h1>
+      <section class="toolbar">
+        <label>Запись<select id="call"></select></label>
+        <div id="origin"></div>
+        <audio id="audio" controls preload="metadata"></audio>
+      </section>
+      <div class="columns">
+        <aside>
+          <label>Монтажный интервал<select id="part"></select></label>
+          <h2>Говорящие</h2>
+          <label
+            >Режим диаризации<select id="mode">
+              <option value="auto">Автоматический</option>
+              <option value="two">Два кластера</option>
+            </select></label
+          >
+          <div id="roles"></div>
+          <details>
+            <summary>Послушать интервалы кластеров</summary>
+            <div id="clusters"></div>
+          </details>
+          <p>
+            Роли кластеров действуют в пределах выбранного интервала и режима.
+            Роль каждой реплики указывайте после прослушивания.
+          </p>
+        </aside>
+        <section>
+          <div class="section-title">
+            <h2>Реплики</h2>
+            <button id="add">Добавить реплику</button>
+          </div>
+          <p>
+            Начало и конец указаны в секундах от начала файла. Для разделения
+            поставьте плеер на границу реплик, а курсор в тексте — на границу
+            слов.
+          </p>
+          <details>
+            <summary>Исходный текст ASR</summary>
+            <div id="original"></div>
+          </details>
+          <div id="turns"></div>
+        </section>
+      </div>
+      <footer>
+        <button id="save" class="primary">Сохранить версию</button
+        ><button id="export">Скачать JSON</button><span id="version"></span>
+      </footer>
+    </main>
+  </body>
+</html>

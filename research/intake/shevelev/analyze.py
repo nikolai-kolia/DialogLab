@@ -2,6 +2,7 @@
 
 import argparse
 import csv
+from concurrent.futures import ProcessPoolExecutor
 import json
 from pathlib import Path
 import re
@@ -33,17 +34,19 @@ def analysis_dir(batch):
     return ROOT / "data/interim/shevelev" / batch.name / "analysis"
 
 
-def diarizer():
+def diarizer(num_clusters=-1, shift_ratio=0.1):
     cfg = sherpa_onnx.OfflineSpeakerDiarizationConfig(
         segmentation=sherpa_onnx.OfflineSpeakerSegmentationModelConfig(
             pyannote=sherpa_onnx.OfflineSpeakerSegmentationPyannoteModelConfig(
-                model=str(RESOURCES / "reverb-v1.onnx"), window_shift_ratio=0.1
+                model=str(RESOURCES / "reverb-v1.onnx"), window_shift_ratio=shift_ratio
             )
         ),
         embedding=sherpa_onnx.SpeakerEmbeddingExtractorConfig(
             model=str(RESOURCES / "wespeaker_en_voxceleb_resnet34.onnx"), num_threads=1
         ),
-        clustering=sherpa_onnx.FastClusteringConfig(num_clusters=-1, threshold=0.5),
+        clustering=sherpa_onnx.FastClusteringConfig(
+            num_clusters=num_clusters, threshold=0.5
+        ),
         min_duration_on=0.3,
         min_duration_off=0.5,
     )
@@ -132,13 +135,15 @@ def measure_segment(signal, scope, diar):
     }
 
 
-def analyze(batch, model, select=None):
+def analyze(batch, model, select=None, compare=False, resume=False):
     receipt, rows, edits = load_batch(batch)
     for directory, hashes in [(model, ASR_HASH), (RESOURCES, DIAR_HASH)]:
         for name, h in hashes.items():
             require(sha(directory / name) == h, "Checksum " + name)
     asr = make_recognizer(model)
-    diar = diarizer()
+    shift_ratio = 0.5 if compare else 0.1
+    diar = diarizer(shift_ratio=shift_ratio)
+    two = diarizer(2, shift_ratio) if compare else None
     out = analysis_dir(batch)
     out.mkdir(parents=True, exist_ok=True)
     basefile = ROOT / "research/features/feature_dictionary.csv"
@@ -152,16 +157,30 @@ def analyze(batch, model, select=None):
             ["ffmpeg", "-version"], text=True
         ).splitlines()[0],
         "adapter_sha256": sha(Path(__file__)),
+        "window_shift_ratio": shift_ratio,
+        "clustering_modes": [-1, 2] if compare else [-1],
+        "asr_adapter_sha256": sha(ROOT / "research/data/inspect_infobay.py"),
         "asr_model": ASR_HASH,
         "diar_models": DIAR_HASH,
         "base_dictionary_sha256": sha(basefile),
     }
     call_ids = select or receipt["checked_ids"]
     require(set(call_ids) <= set(receipt["checked_ids"]), "Файл отсутствует в поставке")
+    receipt_hash = sha(batch / "receipt.json")
     for cid in call_ids:
         row = rows[cid]
         path = batch / row["path"]
         require(sha(path) == row["sha256"], "Изменён исходный FLAC")
+        target = out / (cid + ".json")
+        if resume and target.is_file():
+            previous = json.loads(target.read_bytes())
+            if (
+                previous["call_id"] == cid
+                and previous["source_sha256"] == row["sha256"]
+                and previous["input_receipt"] == receipt_hash
+                and previous["versions"] == versions
+            ):
+                continue
         parts = []
         for seg in edits[cid]:
             tracks = decode_interval(path, seg)
@@ -180,6 +199,10 @@ def analyze(batch, model, select=None):
                 "asr_windows": windows,
                 **measure_segment(signal, row["scope"], diar),
             }
+            if compare:
+                part["two_clusters"] = measure_segment(signal, row["scope"], two)[
+                    "anonymous_clusters"
+                ]
             parts.append(part)
         base = dict.fromkeys(keys)
         base["duration_s"] = row["duration_s"]
@@ -187,7 +210,7 @@ def analyze(batch, model, select=None):
             "call_id": cid,
             "case_group": row["case_group"],
             "source_sha256": row["sha256"],
-            "input_receipt": sha(batch / "receipt.json"),
+            "input_receipt": receipt_hash,
             "versions": versions,
             "channel_layout": "published_stereo_mix",
             "speaker_roles": None,
@@ -203,7 +226,7 @@ def analyze(batch, model, select=None):
         with NamedTemporaryFile("w", encoding="utf-8", dir=out, delete=False) as f:
             json.dump(payload, f, ensure_ascii=False, allow_nan=False)
             f.write("\n")
-        Path(f.name).replace(out / (cid + ".json"))
+        Path(f.name).replace(target)
         print(cid, row["duration_s"], len(parts), "segments", flush=True)
 
 
@@ -212,5 +235,42 @@ if __name__ == "__main__":
     p.add_argument("--batch", type=Path, required=True)
     p.add_argument("--asr-model", type=Path, required=True)
     p.add_argument("--only", nargs="+")
+    p.add_argument(
+        "--compare-clusters",
+        action="store_true",
+        help="На тех же интервалах повторить диаризацию с K=2",
+    )
+    p.add_argument(
+        "--resume",
+        action="store_true",
+        help="Пропустить файлы с совпадающими входами и версией",
+    )
+    p.add_argument("--workers", type=int, default=1)
     a = p.parse_args()
-    analyze(a.batch, a.asr_model, a.only)
+    if not 1 <= a.workers <= 4:
+        p.error("Допустимо 1–4 процесса")
+    if a.workers == 1:
+        analyze(a.batch, a.asr_model, a.only, a.compare_clusters, a.resume)
+    else:
+        receipt, rows, _ = load_batch(a.batch)
+        ids = a.only or receipt["checked_ids"]
+        require(
+            set(ids) <= set(receipt["checked_ids"]) and len(ids) == len(set(ids)),
+            "Неверный список файлов",
+        )
+        groups = [[] for _ in range(a.workers)]
+        loads = [0.0] * a.workers
+        for cid in sorted(ids, key=lambda i: rows[i]["duration_s"], reverse=True):
+            i = loads.index(min(loads))
+            groups[i].append(cid)
+            loads[i] += rows[cid]["duration_s"]
+        with ProcessPoolExecutor(max_workers=a.workers) as pool:
+            jobs = [
+                pool.submit(
+                    analyze, a.batch, a.asr_model, g, a.compare_clusters, a.resume
+                )
+                for g in groups
+                if g
+            ]
+            for job in jobs:
+                job.result()
