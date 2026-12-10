@@ -24,9 +24,11 @@ MODES = ("auto", "two")
 MAX_BODY = 2_000_000
 
 
-def load_source(batch, receipt_hash, row, edits):
+def load_source(batch, receipt_hash, row, edits, *, analysis_dir=None):
     cid = row["call_id"]
-    path = ROOT / "data/interim/shevelev" / batch.name / "analysis" / (cid + ".json")
+    if analysis_dir is None:
+        analysis_dir = ROOT / "data/interim/shevelev" / batch.name / "analysis"
+    path = analysis_dir / (cid + ".json")
     analysis = json.loads(path.read_bytes())
     require(
         analysis["call_id"] == cid
