@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; media-src data: blob:; base-uri 'none'; form-action 'none'">
+<title>DialogLab · Сверка на слух</title><style>/*CSS*/</style>
+</head><body>
+<header><strong>DialogLab</strong><span>Техническая проверка</span><button id="backup">Сохранить работу</button><button id="import">Открыть копию</button><input id="upload" type="file" accept=".json" hidden></header>
+<main>
+<div class="intro"><h1>Сверка на слух</h1><div id="state" role="status"></div></div>
+<section class="layout">
+<aside>
+<label>Разговор<select id="calls"></select></label>
+<div id="filter"></div>
+<div class="summary" id="count"></div>
+<div id="queue"></div>
+</aside>
+<div id="desk">
+<section class="player">
+<div class="row"><strong id="moment"></strong><small id="meta"></small></div>
+<audio id="sound" controls preload="metadata"></audio>
+<div class="row actions"><button id="play" class="main">Слушать место</button><button id="full">Всё окно</button><button id="slower">0,8×</button><button id="prev" title="Предыдущее окно">←</button><button id="next">Далее →</button></div>
+</section>
+<div id="tags"></div>
+<div class="old"><div class="row"><h2>Прежний ASR</h2><small id="diar"></small></div><p id="previous"></p></div>
+<div class="row"><h2>Проход Astra</h2><button id="editMode">Исправить</button></div>
+<div id="info">Время ≈ в секундах от начала FLAC. Оранжевый — слова прежнего ASR, зелёный — нового прохода, для которых не нашлось пары. Буквы обозначают голоса. Роли предварительные.</div>
+<div id="rows"></div>
+<div class="foot"><button id="skip">Отложить</button><button id="done" class="main">Прослушано · далее</button><button id="qc">JSON для QC</button></div>
+<details><summary>Как устроена проверка</summary><p>Нажимайте на жёлтые метки времени, чтобы услышать спорные фрагменты. Прослушайте отмеченное место, затем при необходимости всё окно. Сверяйте обе версии по звуку. Если граница пересекает два окна, одна и та же реплика видна в обоих. «Все» открывает исходный порядок. В режиме «Исправить» меняйте текст, голос, роль, границы и флаги. Позиция и цветовые различия рассчитаны для исходной версии Astra.</p>
+<p>«Прослушано» отмечает только продвижение по очереди. Подтверждения QC остаются за человеком. Резервный JSON содержит все шесть записей и правки. Скачайте его перед выходом. Чтобы подхватить эти правки в Windows, положите копию под именем <b>review.json</b> в папку Astra и запустите Astra.bat.</p>
+<p>Встроенная копия для прослушивания — FLAC, моно 16 кГц. Исходный звук доступен в редакторе Windows. U — неустановленный источник или звуковое событие. В FMO голос C обозначает комментарий поверх звонка, личность говорящего не установлена. Записи и выгрузки храните в закрытой папке.</p></details>
+</div></section>
+</main>
+<script type="application/json" id="inputs">/*DATA*/</script>
+<script>/*JS*/</script></body></html>
