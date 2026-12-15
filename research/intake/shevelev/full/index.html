@@ -1,0 +1,25 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; media-src 'self' blob: file:; base-uri 'none'; form-action 'none'">
+<title>DialogLab · Сверка на слух</title><style>/*CSS*/</style></head>
+<body><header><b>DialogLab</b><span>Техническая разметка</span><button id="ib">Дорожки IB</button><input id="wav" type="file" accept=".wav" multiple hidden><button id="load">Открыть копию</button><input id="file" type="file" accept=".json" hidden><button id="save" class="main">Сохранить работу</button></header>
+<main><div class="row"><h1>Сверка на слух</h1><a href="reference.html" target="_blank" rel="noopener">Без подсказок ↗</a></div>
+<div class="row"><div id="tabs"></div><span id="status" role="status"></span></div>
+<div class="layout"><aside>
+<label>Разговор<select id="calls"></select></label>
+<div id="progress"></div><progress id="bar"></progress><div id="queue"></div>
+</aside>
+<section id="desk"><section class="player">
+<div class="row"><strong id="moment"></strong><small id="meta"></small></div>
+<audio id="sound" controls preload="metadata"></audio><div class="actions">
+<button class="main" id="play">▶ Фрагмент</button><button id="slow">0,8×</button><button id="flow">Подряд</button><button id="channel" hidden></button><button id="prev">←</button><button id="next">Далее →</button></div>
+<div id="mediaStatus" role="status"></div>
+</section>
+<div id="tags"></div><section class="reason"><strong id="question"></strong><p id="basis"></p></section>
+<div class="row"><h2>Предложение по звуку</h2><button id="edit">Исправить</button></div>
+<small>Границы приблизительны. Время в секундах от начала файла. Нажмите на интервал, чтобы его прослушать.</small>
+<div id="turns"></div>
+<details id="variants"><summary>Варианты A, B и прежний ASR</summary><div id="versions"></div></details>
+<div class="foot"><button class="main" id="keep">Принять</button><button id="unsure">Неясно</button><button id="undo">Отменить правку</button><span id="mark"></span></div>
+<small>Рабочий черновик. Для переноса сохраните review.json. Подтверждения QC выполняются отдельно.</small>
+</section></div></main>
+<script type="application/json" id="data">/*JSON*/</script><script>/*JS*/</script></body></html>

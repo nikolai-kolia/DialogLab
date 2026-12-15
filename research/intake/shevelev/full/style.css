@@ -1,0 +1,313 @@
+:root {
+  font:
+    16px/1.48 "Segoe UI",
+    Arial,
+    sans-serif;
+  color: #142e38;
+  background: #f4f6f5;
+  --green: #116152;
+  --edge: #cedad6;
+  --dim: #4d6767;
+}
+* {
+  box-sizing: border-box;
+}
+body,
+h1,
+h2,
+p {
+  margin: 0;
+}
+main,
+header {
+  max-width: 1290px;
+  margin: auto;
+  padding: 16px 3%;
+}
+header,
+.row,
+.foot,
+.actions,
+#tabs,
+#tags,
+.labels {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+header {
+  border-bottom: 1px solid var(--edge);
+}
+header b {
+  font-size: 21px;
+  color: var(--green);
+  letter-spacing: -0.7px;
+}
+header span {
+  flex: 1;
+  margin-left: 10px;
+}
+.row {
+  justify-content: space-between;
+}
+a {
+  color: var(--green);
+}
+h1 {
+  font-size: clamp(25px, 3vw, 34px);
+  letter-spacing: -1px;
+}
+h2 {
+  font-size: 19px;
+  margin: 12px 0;
+}
+button,
+select,
+input,
+textarea {
+  font: inherit;
+  color: inherit;
+  background: white;
+  padding: 7px 10px;
+  min-width: 0;
+  border: 1px solid #afbfbb;
+  border-radius: 8px;
+}
+button {
+  font-size: 14px;
+  font-weight: 600;
+  min-height: 37px;
+  cursor: pointer;
+}
+button:hover:enabled {
+  background: #e5efeb;
+}
+button.main,
+button.main:hover,
+button[aria-pressed="true"] {
+  background: var(--green);
+  color: white;
+  border-color: var(--green);
+}
+button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+:focus-visible {
+  outline: 3px solid #3997bf;
+  outline-offset: 1px;
+}
+#tabs {
+  margin: 14px 0;
+}
+.layout {
+  display: grid;
+  grid-template-columns: 320px minmax(0, 1fr);
+  gap: 22px;
+  align-items: start;
+}
+aside,
+article,
+.player,
+details,
+.reason,
+.paper {
+  background: white;
+  border: 1px solid var(--edge);
+  border-radius: 12px;
+  padding: 15px;
+}
+aside {
+  display: flex;
+  flex-direction: column;
+  position: sticky;
+  top: 10px;
+  gap: 10px;
+  max-height: calc(100vh - 26px);
+}
+aside label {
+  font-size: 14px;
+  font-weight: 600;
+}
+#calls,
+#queue button,
+progress,
+audio,
+textarea {
+  width: 100%;
+}
+progress {
+  height: 7px;
+  accent-color: var(--green);
+}
+#calls {
+  font-size: 15px;
+  font-weight: 500;
+  display: block;
+  margin-top: 5px;
+}
+#queue {
+  overflow: auto;
+  min-height: 80px;
+  scrollbar-width: thin;
+}
+#queue button {
+  text-align: left;
+  display: block;
+  border: 0;
+  border-top: 1px solid var(--edge);
+  border-radius: 0;
+  padding: 10px 8px;
+}
+#queue button.on {
+  background: #e6f4eb;
+  border-left: 4px solid var(--green);
+}
+#queue small {
+  display: block;
+}
+small,
+#progress,
+#status,
+#mark,
+#mediaStatus {
+  font-size: 14px;
+  color: var(--dim);
+  font-weight: 400;
+}
+#status.bad,
+#mediaStatus {
+  color: #953425;
+}
+.player {
+  position: sticky;
+  top: 0;
+  box-shadow: 0 6px 12px #16383909;
+  z-index: 2;
+}
+audio {
+  height: 43px;
+  margin: 9px 0 6px;
+}
+#prev {
+  margin-left: auto;
+}
+#tags,
+details {
+  margin: 12px 0;
+}
+#tags span,
+.speaker {
+  padding: 4px 8px;
+  border-radius: 6px;
+  color: #24574e;
+  background: #dcece5;
+  font-size: 14px;
+  font-weight: 600;
+}
+#tags .warn {
+  background: #ffedcf;
+  color: #76410b;
+}
+.reason {
+  background: #fffaf0;
+  border-color: #e8d7b6;
+}
+article {
+  margin: 9px 0;
+}
+article.playing {
+  border-color: var(--green);
+  box-shadow: inset 4px 0 var(--green);
+}
+article .row {
+  justify-content: flex-start;
+}
+article input[type="number"] {
+  max-width: 106px;
+}
+article select {
+  max-width: 100%;
+}
+article p,
+details p,
+.reason p {
+  margin: 7px 0 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+details p {
+  font-size: 15px;
+  line-height: 1.55;
+}
+summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+textarea {
+  min-height: 72px;
+  margin: 9px 0;
+}
+.labels {
+  font-size: 14px;
+}
+.foot {
+  position: sticky;
+  bottom: 0;
+  background: #f4f6f5;
+  padding: 12px 0;
+}
+#desk {
+  min-width: 0;
+}
+.paper {
+  margin: 15px auto;
+  max-width: 820px;
+}
+.paper #calls {
+  width: auto;
+}
+#answers {
+  min-height: 180px;
+}
+@media (max-width: 850px) {
+  .layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+  aside {
+    position: static;
+    max-height: 325px;
+  }
+  header span {
+    display: none;
+  }
+  header b {
+    width: 100%;
+  }
+  #queue {
+    max-height: 140px;
+  }
+  .player {
+    padding: 10px;
+  }
+  .actions {
+    gap: 4px;
+  }
+  button {
+    padding: 6px;
+  }
+  #prev {
+    margin-left: 0;
+  }
+  .foot {
+    position: static;
+  }
+  #tabs {
+    gap: 5px;
+  }
+  .paper {
+    margin: 10px;
+  }
+}

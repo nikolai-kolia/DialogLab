@@ -1,0 +1,10 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; media-src 'self' blob: file:; base-uri 'none'; form-action 'none'">
+<title>DialogLab · Независимое прослушивание</title><style>/*CSS*/</style></head>
+<body><main><section class="paper">
+<div class="row"><b>DialogLab</b><button id="ib">Дорожки IB</button><input id="wav" type="file" accept=".wav" multiple hidden><button class="main" id="save">Сохранить эталон</button></div>
+<h1>Без подсказок</h1><p>Записывайте речь дословно. Укажите начало и конец в секундах, букву голоса, роль и текст. Каждый голос на отдельной строке. Отметьте повторы, обрывы, наложения и неразборчивые места. Не восстанавливайте заглушённое.</p>
+<h2>Фрагмент</h2><div class="row"><select id="calls"></select><b id="moment"></b></div><audio id="sound" controls></audio><div class="actions"><button id="play" class="main">▶ Фрагмент</button><button id="channel" hidden></button><button id="prev">←</button><button id="next">Далее →</button></div>
+<textarea id="answers" placeholder="Начало, конец, голос, роль, дословная речь"></textarea>
+<div id="status" role="status"></div><small>Работайте в отдельном профиле. До сдачи не открывайте основной интерфейс. Не вводите личные данные проверяющего.</small></section></main>
+<script type="application/json" id="data">/*JSON*/</script><script>/*JS*/</script></body></html>
