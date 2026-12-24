@@ -1,0 +1,554 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; media-src blob: data: file:; base-uri 'none'; form-action 'none'"
+    />
+    <title>DialogLab · Сверка владельца</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: #f4f4ef;
+        color: #183636;
+        font:
+          16px/1.5 system-ui,
+          sans-serif;
+      }
+      main,
+      header {
+        max-width: 1080px;
+        margin: auto;
+        padding: 20px 4%;
+      }
+      header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-size: 0.92rem;
+        border-bottom: 1px solid #c8d2cf;
+      }
+      header b {
+        font-size: 1.28rem;
+        letter-spacing: -0.05em;
+      }
+      h1 {
+        font-size: clamp(1.65rem, 4vw, 2.4rem);
+        letter-spacing: -0.04em;
+        margin: 0.2rem 0;
+      }
+      h2 {
+        font-size: 1.15rem;
+        margin: 0;
+      }
+      p {
+        margin: 0.5em 0 1em;
+      }
+      small,
+      .sub {
+        font-size: 0.87rem;
+        color: #436363;
+      }
+      button,
+      .label,
+      select {
+        font: inherit;
+        border: 1px solid #bfd0ca;
+        background: white;
+        color: #163f3d;
+        cursor: pointer;
+        border-radius: 10px;
+        padding: 0.56em 0.86em;
+      }
+      button:hover,
+      .label:hover {
+        border-color: #126257;
+      }
+      button:disabled {
+        opacity: 0.55;
+        cursor: default;
+      }
+      button.active,
+      .primary {
+        background: #11584f;
+        color: white;
+        border-color: #11584f;
+      }
+      nav,
+      .line {
+        display: flex;
+        gap: 8px;
+        align-items: center;
+        flex-wrap: wrap;
+      }
+      nav {
+        margin: 22px 0 12px;
+        font-size: 0.92rem;
+      }
+      .panel {
+        display: grid;
+        grid-template-columns: minmax(210px, 32%) 1fr;
+        border: 1px solid #d5deda;
+        border-radius: 16px;
+        overflow: hidden;
+        background: white;
+      }
+      #list {
+        border-right: 1px solid #d5deda;
+        max-height: 490px;
+        overflow: auto;
+        padding: 8px;
+        background: #fafbf8;
+      }
+      #list button {
+        width: 100%;
+        text-align: left;
+        border: 0;
+        border-radius: 8px;
+        display: grid;
+        gap: 4px;
+        padding: 13px;
+        margin: 2px 0;
+        background: transparent;
+      }
+      #list .selected {
+        background: #d9f0e9;
+        box-shadow: inset 4px 0 #146454;
+      }
+      article {
+        padding: 24px;
+        min-width: 0;
+      }
+      article > p {
+        min-height: 3em;
+      }
+      #position {
+        margin-left: auto;
+      }
+      audio {
+        width: 100%;
+        margin: 12px 0 5px;
+      }
+      #track {
+        height: 20px;
+        background: #dee6e4;
+        border-radius: 5px;
+        position: relative;
+        overflow: hidden;
+        margin-top: 18px;
+      }
+      #track i {
+        position: absolute;
+        height: 100%;
+        background: #c6773c;
+      }
+      #track b {
+        position: absolute;
+        height: 100%;
+        width: 2px;
+        background: #143533;
+      }
+      #message {
+        font-size: 0.9rem;
+        min-height: 3em;
+        margin: 10px 0;
+        color: #754213;
+      }
+      input[type="file"] {
+        width: 100%;
+        max-width: 100%;
+        font-size: 1rem;
+      }
+      details {
+        margin-top: 14px;
+        border: 1px solid #d5deda;
+        padding: 14px 18px;
+        border-radius: 12px;
+        background: white;
+      }
+      summary {
+        cursor: pointer;
+        font-weight: 600;
+      }
+      .time {
+        font-variant-numeric: tabular-nums;
+      }
+      a {
+        color: #0e584f;
+      }
+      #origin {
+        margin-top: 14px;
+      }
+      #hint {
+        font-size: 0.94rem;
+      }
+      #local {
+        font-size: 0.92rem;
+      }
+      @media (max-width: 700px) {
+        .panel {
+          display: flex;
+          flex-direction: column;
+        }
+        #list {
+          display: flex;
+          max-height: 136px;
+          overflow-x: auto;
+          border: 0;
+          border-bottom: 1px solid #d5deda;
+        }
+        #list button {
+          min-width: 172px;
+        }
+        article {
+          padding: 16px;
+        }
+        nav {
+          font-size: 0.86rem;
+        }
+        header {
+          font-size: 0.78rem;
+        }
+        h1 {
+          line-height: 1.16;
+        }
+        nav button {
+          padding: 0.51em;
+        }
+        #position {
+          margin: 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header><b>DialogLab</b><span>S2 · Только для владельца</span></header>
+    <main>
+      <h1>Проверка фрагментов</h1>
+      <p>
+        Все 9 ответов учтены. Начните с трёх масок. Прослушайте речь до и после
+        тишины. Вопросы Quick9 повторно заполнять не нужно.
+      </p>
+      <p class="sub" id="numbers"></p>
+      <nav id="tabs" aria-label="Разделы"></nav>
+      <section class="panel">
+        <div id="list" aria-label="Интервалы"></div>
+        <article>
+          <div class="line">
+            <small id="id"></small><small id="position"></small>
+          </div>
+          <h2 id="title"></h2>
+          <p id="hint"></p>
+          <div class="line">
+            <button class="active" id="candidate">Копия</button
+            ><button id="original">Исходная речь</button
+            ><span class="time" id="clock"></span>
+          </div>
+          <div id="track" aria-hidden="true"></div>
+          <div class="line sub">
+            <span class="time" id="left"></span
+            ><span style="margin: auto">Цветом отмечена тишина</span
+            ><span class="time" id="right"></span>
+          </div>
+          <audio id="player" controls preload="metadata"></audio>
+          <div id="message" role="status"></div>
+          <div class="line">
+            <button id="prev" aria-label="Предыдущий фрагмент">Назад</button
+            ><button class="primary" id="play">С контекстом</button
+            ><button id="next">Далее</button>
+          </div>
+        </article>
+      </section>
+      <details id="origin">
+        <summary>Подключить исходную речь или полные копии</summary>
+        <p>
+          В первых трёх разделах уже есть звук копий. Для сравнения выберите
+          файлы T00.flac … T46.flac из папки audio прежней полной выдачи. Для
+          остальных разделов извлеките архивы копий рядом с отчётом по
+          инструкции ниже либо выберите файлы T00.wav … T46.wav.
+        </p>
+        <input
+          id="files"
+          type="file"
+          accept=".wav,.flac"
+          multiple
+          aria-label="Выбрать локальные файлы"
+        />
+        <p id="local" role="status">
+          Браузер сверяет SHA-256 выбранных файлов на устройстве. После закрытия
+          вкладки потребуется выбрать их снова.
+        </p>
+      </details>
+      <details>
+        <summary>Что проверять и как сохранить решение</summary>
+        <p>
+          Границы приблизительные. В разделе «Неопределённость» можно оставить
+          пропуск, если звук не позволяет сделать вывод. В разделе «Роли»
+          проверьте дополнительные голоса, не меняя роли всего кластера. В
+          четырёх записях заглушено больше половины времени. Проверяйте,
+          сохранился ли смысл. Голос может идентифицировать человека и после
+          маскирования.
+        </p>
+        <p>
+          Для полной версии положите малый комплект и четыре ZIP копий в
+          отдельную личную папку. Извлеките Owner-Review.zip и только
+          Owner-01.zip рядом друг с другом. Запустите Assemble.bat. Открывайте
+          Owner/Report.html. Файлы WAV окажутся в Owner/audio.
+        </p>
+        <p>
+          Здесь нет кнопки допуска. Правки и семь подтверждений остаются в
+          Windows QC. В отдельную чистую установку S2-QC извлеките только
+          Owner-Review.zip и один раз запустите OwnerQC.bat. Дальше используйте
+          launcher.bat, backup.bat и return.bat. Подробности в Owner/WINDOWS.md.
+          При необходимости изменить маску запишите код и интервал для следующей
+          сборки. Не передавайте этот комплект экспертам.
+        </p>
+      </details>
+      <p class="sub">
+        Просмотр без сохранения. Показаны абсолютные времена в записи.
+        Публикация, экспертная выдача и обучение закрыты.
+      </p>
+    </main>
+    <script>
+      const data = __OWNER_DATA__;
+      const el = (id) => document.getElementById(id);
+      const player = el("player"),
+        files = new Map();
+      const labels = {
+        priority: "Края масок",
+        limits: "Неопределённость",
+        roles: "Роли",
+        masks: "Все маски",
+        controls: "Контроль",
+        calls: "Все записи",
+      };
+      const hints = {
+        priority:
+          "Оцените оба края. Для сравнения подключите прежнюю копию FLAC во вкладке ниже.",
+        roles:
+          "Проверьте, кому принадлежит голос. Оставьте роль неизвестной, если по фрагменту её нельзя определить.",
+        controls:
+          "Контрольный фрагмент из предыдущей выборки. Проверьте речь и монтаж в контексте.",
+        masks:
+          "Проверьте, не остались ли слышимыми личные данные за пределами тишины и не потерян ли смысл.",
+        calls:
+          "Полный разговор. Оцените риск узнавания по голосу и пригодность копии.",
+      };
+      const limits = {
+        Q02: "Речь под комментарием исключена из измерений. Разделить её надёжно не удалось.",
+        Q03: "Сумма под наложением и валюта требуют осторожности. Сверьте слышимость второго значения.",
+        Q04: "Проверьте, где обрывается вопрос. Не дополняйте его по смыслу.",
+        Q05: "Уточнение после короткого отклика осталось неразборчивым. Не переносите в него соседнее число.",
+        Q06: "Сверьте, различимо ли действие. Само упоминание дня не подтверждает договорённость.",
+      };
+      const fmt = (ms) =>
+        Math.floor(ms / 60000) +
+        ":" +
+        String(Math.floor(ms / 1000) % 60).padStart(2, "0") +
+        "." +
+        String(Math.floor(ms / 10) % 100).padStart(2, "0");
+      const stats = data.stats;
+      el("numbers").textContent =
+        stats.calls +
+        " записей   ·   " +
+        stats.totals.masks +
+        " маски   ·   " +
+        ((stats.totals.muted_ms / stats.totals.seconds_ms) * 100)
+          .toFixed(1)
+          .replace(".", ",") +
+        "% длительности скрыто   ·   0 допусков";
+      let items = [],
+        current = 0,
+        mode = "priority",
+        source = "wav",
+        offset = 0,
+        link = null,
+        serial = 0;
+      function button(label, fn) {
+        let b = document.createElement("button");
+        b.type = "button";
+        b.textContent = label;
+        b.onclick = fn;
+        return b;
+      }
+      function view(name, index = 0) {
+        mode = name;
+        items = data.queue.filter((it) => it.kind === mode);
+        el("tabs").replaceChildren(
+          ...Object.entries(labels).map(([k, v]) => {
+            let b = button(
+              v + " · " + data.queue.filter((it) => it.kind === k).length,
+              () => view(k),
+            );
+            if (k === mode) b.className = "active";
+            return b;
+          }),
+        );
+        el("list").replaceChildren(
+          ...items.map((it, i) => {
+            const b = button(it.title + " · " + it.code, () => select(i));
+            const s = document.createElement("small");
+            s.className = "time";
+            s.textContent = fmt(it.a) + " – " + fmt(it.b);
+            b.append(s);
+            return b;
+          }),
+        );
+        select(index >= 0 && index < items.length ? index : 0);
+      }
+      function select(i) {
+        current = i;
+        let it = items[i],
+          r = data.records[it.code];
+        Array.from(el("list").children).forEach((b, j) =>
+          b.classList.toggle("selected", j === i),
+        );
+        let node = el("list").children[i],
+          box = el("list");
+        if (box.scrollWidth > box.clientWidth)
+          box.scrollLeft = node.offsetLeft - box.firstElementChild.offsetLeft;
+        else if (
+          node.offsetTop - box.firstElementChild.offsetTop < box.scrollTop ||
+          node.offsetTop - box.firstElementChild.offsetTop + node.offsetHeight >
+            box.scrollTop + box.clientHeight
+        )
+          box.scrollTop = node.offsetTop - box.firstElementChild.offsetTop;
+        el("id").textContent = it.code + " · " + r.id;
+        el("title").textContent =
+          it.title + "   " + fmt(it.a) + " – " + fmt(it.b);
+        el("hint").textContent = limits[it.title] || hints[mode];
+        el("position").textContent = i + 1 + " / " + items.length;
+        el("prev").disabled = !i;
+        el("next").disabled = i === items.length - 1;
+        el("left").textContent = fmt(it.left);
+        el("right").textContent = fmt(it.right);
+        el("track").replaceChildren(
+          ...it.masks.map(([a, b]) => {
+            let bar = document.createElement("i");
+            bar.style.left = ((a - it.left) * 100) / (it.right - it.left) + "%";
+            bar.style.width = ((b - a) * 100) / (it.right - it.left) + "%";
+            return bar;
+          }),
+          document.createElement("b"),
+        );
+        connect("wav");
+      }
+      function connect(which) {
+        const it = items[current],
+          key = it.code + "." + which,
+          id = ++serial;
+        source = which;
+        player.pause();
+        player.onloadedmetadata = null;
+        player.onerror = null;
+        player.removeAttribute("src");
+        player.load();
+        if (link) URL.revokeObjectURL(link);
+        link = null;
+        offset = 0;
+        el("candidate").classList.toggle("active", which === "wav");
+        el("original").classList.toggle("active", which === "flac");
+        el("play").disabled = true;
+        el("clock").textContent = fmt(it.left);
+        const missing = () => {
+          el("message").textContent = "Подключите " + key + " в разделе ниже.";
+          el("origin").open = true;
+          el("play").disabled = true;
+        };
+        let url, caption;
+        if (files.has(key)) {
+          url = link = URL.createObjectURL(files.get(key));
+          caption =
+            "Сумма файла проверена. " +
+            (which === "wav"
+              ? "Копия для проверки."
+              : "Исходное звучание из dl-full-1.");
+        } else if (which === "flac") {
+          missing();
+          return;
+        } else if (it.preview) {
+          offset = it.left;
+          url = "data:audio/wav;base64," + it.preview;
+          caption = "Встроенный фрагмент копии. Вне тишины речь сохранена.";
+        } else {
+          url = "audio/" + key;
+          caption = "Полная локальная копия. Сверяйте её через Assemble.bat.";
+        }
+        player.onerror = () => {
+          if (id === serial) missing();
+        };
+        player.onloadedmetadata = () => {
+          if (id !== serial) return;
+          player.currentTime = (it.left - offset) / 1000;
+          el("play").disabled = false;
+          el("message").textContent = caption;
+        };
+        el("message").textContent = "Открываем запись…";
+        player.src = url;
+      }
+      el("files").onchange = async (e) => {
+        let accepted = 0,
+          failed = 0;
+        for (const f of e.target.files) {
+          const [code, type] = f.name.split(".");
+          if (
+            !data.records[code] ||
+            !["wav", "flac"].includes(type) ||
+            f.name !== code + "." + type ||
+            f.size > 30000000
+          ) {
+            failed++;
+            continue;
+          }
+          const hash = Array.from(
+            new Uint8Array(
+              await crypto.subtle.digest("SHA-256", await f.arrayBuffer()),
+            ),
+          )
+            .map((n) => n.toString(16).padStart(2, "0"))
+            .join("");
+          if (hash === data.records[code][type]) {
+            files.set(f.name, f);
+            accepted++;
+          } else failed++;
+        }
+        el("local").textContent =
+          "Принято " +
+          accepted +
+          " · Отклонено " +
+          failed +
+          " · Доступно " +
+          files.size;
+        connect(source);
+      };
+      el("prev").onclick = () => select(current - 1);
+      el("next").onclick = () => select(current + 1);
+      el("original").onclick = () => connect("flac");
+      el("candidate").onclick = () => connect("wav");
+      el("play").onclick = () => {
+        player.currentTime = (items[current].left - offset) / 1000;
+        player.play().catch(() => {
+          el("message").textContent =
+            "Запустите звук встроенной кнопкой плеера.";
+        });
+      };
+      player.ontimeupdate = () => {
+        const t = player.currentTime * 1000 + offset,
+          it = items[current];
+        el("clock").textContent = fmt(t);
+        el("track").lastElementChild.style.left =
+          Math.max(
+            0,
+            Math.min(100, ((t - it.left) * 100) / (it.right - it.left)),
+          ) + "%";
+        if (t >= it.right && !player.paused) player.pause();
+      };
+      view("priority");
+    </script>
+  </body>
+</html>
