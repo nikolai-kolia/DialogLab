@@ -1,0 +1,721 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; media-src blob: data:; base-uri 'none'; form-action 'none'"
+    />
+    <title>DialogLab · Проверка краёв масок</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      :root {
+        --ink: #172e37;
+        --accent: #0e6056;
+        --muted: #49626b;
+        --border: #d6e0de;
+        --paper: #f5f7f5;
+      }
+      body {
+        margin: 0;
+        background: var(--paper);
+        font:
+          16px/1.48 system-ui,
+          sans-serif;
+        color: var(--ink);
+        font-variant-numeric: tabular-nums;
+      }
+      main,
+      header {
+        width: min(980px, 94%);
+        margin: auto;
+      }
+      header,
+      .row {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      header {
+        padding: 18px 0;
+        border-bottom: 1px solid var(--border);
+        justify-content: space-between;
+      }
+      header b {
+        font-size: 1.2rem;
+        letter-spacing: -0.04em;
+      }
+      header span,
+      small,
+      .fine {
+        font-size: 0.89rem;
+        color: var(--muted);
+      }
+      main {
+        padding: 22px 0 38px;
+      }
+      h1 {
+        font-size: clamp(1.7rem, 4vw, 2.4rem);
+        line-height: 1.14;
+        letter-spacing: -0.045em;
+        margin: 0 0 10px;
+      }
+      h2 {
+        font-size: 1.15rem;
+        letter-spacing: -0.02em;
+        margin: 0;
+      }
+      p {
+        margin: 0.45rem 0 1rem;
+      }
+      button,
+      select {
+        cursor: pointer;
+        background: white;
+        font: inherit;
+        color: var(--ink);
+        padding: 0.55rem 0.85rem;
+        border: 1px solid #b5c8c6;
+        border-radius: 10px;
+        max-width: 100%;
+      }
+      button:not(:disabled):hover {
+        border-color: var(--accent);
+        box-shadow: 0 1px 3px #0f39361a;
+      }
+      button:disabled {
+        opacity: 0.55;
+        cursor: default;
+      }
+      .primary,
+      button[aria-pressed="true"] {
+        background: var(--accent);
+        color: white;
+        border-color: var(--accent);
+      }
+      #picks {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 10px;
+        margin: 18px 0 12px;
+      }
+      #picks button {
+        display: grid;
+        gap: 3px;
+        text-align: left;
+      }
+      #picks span {
+        font-size: 0.86rem;
+      }
+      article,
+      details {
+        padding: 20px;
+        background: white;
+        border: 1px solid var(--border);
+        border-radius: 16px;
+      }
+      #selects {
+        margin-bottom: 16px;
+      }
+      #selects select {
+        font-size: 0.94rem;
+      }
+      #mask {
+        color: #8e4518;
+        font-weight: 650;
+        font-size: 0.95rem;
+        background: #fff2df;
+        padding: 5px 10px;
+        border-radius: 7px;
+        display: inline-block;
+      }
+      #pair {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+        margin: 14px 0;
+      }
+      .side {
+        background: #f2f7f6;
+        border: 1px solid #deebe8;
+        border-radius: 12px;
+        padding: 14px;
+        min-width: 0;
+      }
+      .side.playing {
+        box-shadow: 0 0 0 2px var(--accent);
+      }
+      .side .go {
+        font-weight: 600;
+        white-space: nowrap;
+      }
+      canvas {
+        display: block;
+        width: 100%;
+        height: 62px;
+        margin: 6px 0;
+      }
+      .side p {
+        font-size: 0.9rem;
+        margin: 6px 0;
+      }
+      .time {
+        font-size: 0.9rem;
+      }
+      #controls {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+      audio {
+        min-width: 180px;
+        width: 100%;
+        flex: 1;
+      }
+      #status {
+        margin-top: 8px;
+        min-height: 1.5em;
+        color: var(--accent);
+        font-weight: 550;
+      }
+      #tip {
+        margin: 12px 0 0;
+        border-top: 1px solid var(--border);
+        padding-top: 10px;
+      }
+      details {
+        margin-top: 12px;
+        padding: 15px 20px;
+      }
+      summary {
+        font-weight: 600;
+        cursor: pointer;
+      }
+      #files {
+        max-width: 100%;
+        margin-bottom: 6px;
+      }
+      #notice {
+        color: #8e4518;
+      }
+      .table {
+        overflow: auto;
+        max-height: 430px;
+      }
+      table {
+        border-collapse: collapse;
+        font-size: 0.88rem;
+        width: 100%;
+        white-space: nowrap;
+      }
+      td,
+      th {
+        padding: 8px;
+        border-bottom: 1px solid var(--border);
+        text-align: right;
+      }
+      th {
+        position: sticky;
+        top: 0;
+        background: white;
+        z-index: 1;
+      }
+      td:first-child,
+      th:first-child {
+        text-align: left;
+      }
+      td button {
+        font-size: 0.9rem;
+        padding: 4px 10px;
+        color: var(--accent);
+      }
+      tr.alert {
+        background: #fff6e8;
+      }
+      @media (max-width: 680px) {
+        article,
+        details {
+          padding: 12px;
+        }
+        #picks {
+          gap: 5px;
+        }
+        #picks button {
+          padding: 10px 6px;
+          font-size: 0.86rem;
+        }
+        #picks span {
+          font-size: 0.74rem;
+        }
+        #pair {
+          grid-template-columns: 1fr;
+          gap: 8px;
+        }
+        .side {
+          padding: 9px;
+        }
+        canvas {
+          height: 36px;
+          margin: 3px 0;
+        }
+        .side p {
+          margin: 2px 0;
+        }
+        .row {
+          gap: 6px;
+        }
+        #controls {
+          flex-direction: column;
+          align-items: stretch;
+        }
+        audio {
+          flex: none;
+        }
+        header {
+          padding: 10px 0;
+        }
+        main {
+          padding-top: 15px;
+        }
+        p {
+          font-size: 0.95rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header><b>DialogLab</b><span>S2 · Только для владельца</span></header>
+    <main>
+      <h1>Проверка краёв масок</h1>
+      <p>
+        Послушайте обе стороны по очереди или по отдельности. Плеер пропускает
+        закрытый интервал. Время указано от начала записи.
+      </p>
+      <div id="picks" aria-label="Приоритетные участки"></div>
+      <article>
+        <div class="row" id="selects">
+          <select id="file" aria-label="Разговор"></select>
+          <select id="which" aria-label="Номер маски"></select>
+        </div>
+        <div class="row">
+          <h2 id="heading"></h2>
+          <span id="mask"></span>
+        </div>
+        <div id="pair">
+          <div class="side" id="before">
+            <div class="row">
+              <button class="go">▶ До</button><span class="time"></span>
+            </div>
+            <canvas height="112" width="820" aria-hidden="true"></canvas>
+            <p class="text"></p>
+            <small></small>
+          </div>
+          <div class="side" id="after">
+            <div class="row">
+              <button class="go">▶ После</button><span class="time"></span>
+            </div>
+            <canvas height="112" width="820" aria-hidden="true"></canvas>
+            <p class="text"></p>
+            <small></small>
+          </div>
+        </div>
+        <div id="controls">
+          <button id="both" class="primary">▶ Обе стороны</button
+          ><audio id="player" controls preload="metadata"></audio>
+        </div>
+        <div id="status" role="status"></div>
+        <p id="tip"></p>
+        <div id="load" hidden>
+          <p>
+            Откройте копию из папки Owner/audio предыдущей выдачи. Проверка
+            SHA-256 выполняется в браузере. Исходные FLAC не нужны.
+          </p>
+          <input
+            id="files"
+            type="file"
+            accept=".wav"
+            aria-label="Подключить проверенную копию"
+          />
+          <p id="notice" role="status"></p>
+        </div>
+      </article>
+      <details id="risk">
+        <summary>Риски по всем 47 записям</summary>
+        <p>
+          Подсвечены четыре записи, где закрыто больше половины времени. Нажмите
+          код для проверки краёв. Встроены T00, T01, T07, T33, T34, T35 и T40.
+          Для других записей нужна уже выданная копия WAV.
+        </p>
+        <label
+          >Сортировка
+          <select id="sort">
+            <option value="muted_pct">Доля тишины масок</option>
+            <option value="longest_ms">Самая длинная маска</option>
+            <option value="weak_pct">Недостаточный контекст</option>
+          </select></label
+        >
+        <div class="table">
+          <table>
+            <thead>
+              <tr>
+                <th>Код</th>
+                <th>Масок</th>
+                <th>Скрыто</th>
+                <th>Макс., с</th>
+                <th>Слабых краёв</th>
+                <th>Нет интервала</th>
+              </tr>
+            </thead>
+            <tbody id="rows"></tbody>
+          </table>
+        </div>
+        <p class="fine">
+          Слабым считается край без интервала, сигнала, опоры на размеченную
+          речь или целой реплики, с недостаточной энергией либо короче секунды.
+          Это ориентир для проверки. У пяти записей без масок края не
+          определены.
+        </p>
+      </details>
+      <details>
+        <summary>Как проверить копии для двух первых звонков</summary>
+        <p>
+          Прослушайте T00.wav и T01.wav из отдельного комплекта целиком. Сверьте
+          риск узнавания, достаточность контекста и обе стороны каждой маски.
+          Между кусками звучания есть пропуск. По нему нельзя судить о паузе или
+          перебивании.
+        </p>
+        <p>
+          Если нужна другая граница, запишите код, сторону и время. Изменённую
+          копию придётся снова проверить. Все подтверждения остаются в Windows
+          QC. Этот отчёт ничего не записывает. Не отправляйте его экспертам.
+        </p>
+        <p>
+          Шкала формы волны нормирована отдельно для каждого фрагмента.
+          Амплитуда самой записи сохранена. RMS показан в дБ относительно полной
+          шкалы PCM16. Ненулевой сигнал может оказаться фоном.
+        </p>
+      </details>
+      <p class="fine">
+        Исходная выдача owner-derived-1 · Закрытые копии без допуска · Без
+        сетевых запросов
+      </p>
+    </main>
+    <script>
+      const D = __DATA__;
+      const $ = (id) => document.getElementById(id);
+      const player = $("player"),
+        card = $("file"),
+        select = $("which"),
+        names = ["before", "after"];
+      const stopText = {
+        file_start: "Начало файла",
+        file_end: "Конец файла",
+        edit: "Граница монтажа",
+        next_mask: "Далее другая маска",
+        previous_mask: "Ранее другая маска",
+      };
+      const stateText = {
+        context: "Есть размеченная реплика",
+        no_interval: "Доступного участка нет",
+        all_zero: "Все отсчёты нулевые",
+        low_signal: "Мало сигнала для вывода",
+        no_voice_anchor: "Речь по разметке не подтверждена",
+        short: "Очень короткий фрагмент",
+        partial_turn: "Только часть реплики",
+      };
+      const tips = {
+        Q07: "До маски собеседница уточняет время. После неё продавец возвращается к плану визита. Проверьте, остался ли понятен переход.",
+        Q08: "Слева два голоса перекрываются. Проверьте тихий ответ перед маской. Справа слышно завершение разговора. До конца файла осталось 2,58 с.",
+        Q09: "Слева обсуждают работу пекарен. Справа продавец говорит о доставке. Через 2,05 с начинается следующая маска. Последние 550 мс старого превью сюда не вошли.",
+      };
+      const time = (t) =>
+        Math.floor(t / 60000) +
+        ":" +
+        String(Math.floor(t / 1000) % 60).padStart(2, "0") +
+        "." +
+        String(t % 1000).padStart(3, "0");
+      const sec = (t) => (t / 1000).toFixed(2).replace(".", ",");
+      const interval = (p) => p.map(time).join(" – ");
+      const option = (label, value) => new Option(label, value);
+      let code,
+        index,
+        edge,
+        active = null,
+        auto = false,
+        urls = {},
+        current = null,
+        loaded = null,
+        token = 0;
+
+      function reset() {
+        ++token;
+        auto = false;
+        active = null;
+        player.pause();
+        player.removeAttribute("src");
+        player.load();
+        for (const url of Object.values(urls)) URL.revokeObjectURL(url);
+        urls = {};
+        $("status").textContent = "";
+        for (const k of names) $(k).classList.remove("playing");
+      }
+      function getPCM(s) {
+        if (s.audio) {
+          const bytes = Uint8Array.from(atob(D.wave[s.audio]), (ch) =>
+            ch.charCodeAt(0),
+          );
+          return bytes.subarray(44);
+        }
+        if (loaded?.code === code)
+          return loaded.data.subarray(44 + s.span[0] * 32, 44 + s.span[1] * 32);
+        return null;
+      }
+      function makeURL(samples) {
+        const head = new Uint8Array(44),
+          v = new DataView(head.buffer);
+        const str = (i, t) => head.set(new TextEncoder().encode(t), i);
+        str(0, "RIFF");
+        v.setUint32(4, 36 + samples.length, true);
+        str(8, "WAVEfmt ");
+        v.setUint32(16, 16, true);
+        v.setUint16(20, 1, true);
+        v.setUint16(22, 1, true);
+        v.setUint32(24, 16000, true);
+        v.setUint32(28, 32000, true);
+        v.setUint16(32, 2, true);
+        v.setUint16(34, 16, true);
+        str(36, "data");
+        v.setUint32(40, samples.length, true);
+        return URL.createObjectURL(
+          new Blob([head, samples], { type: "audio/wav" }),
+        );
+      }
+      function draw(box, bytes) {
+        const canvas = box.querySelector("canvas"),
+          ctx = canvas.getContext("2d");
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        if (!bytes) return;
+        const samples = new Int16Array(
+          bytes.buffer,
+          bytes.byteOffset,
+          bytes.byteLength / 2,
+        );
+        let peak = 1;
+        for (const v of samples) peak = Math.max(peak, Math.abs(v));
+        ctx.fillStyle = "#28786a";
+        for (let j = 0; j < 205; j++) {
+          let mx = 0;
+          for (
+            let k = Math.floor((j * samples.length) / 205);
+            k < Math.floor(((j + 1) * samples.length) / 205);
+            k++
+          )
+            mx = Math.max(mx, Math.abs(samples[k]));
+          let height = Math.max(1, (mx / peak) * 104);
+          ctx.fillRect(4 * j, 56 - height / 2, 3, height);
+        }
+      }
+      function show(k) {
+        const box = $(k),
+          s = edge?.[k];
+        const bytes = s && s.nonzero ? getPCM(s) : null;
+        if (bytes && bytes.length === s.ms * 32) urls[k] = makeURL(bytes);
+        draw(box, bytes);
+        box.querySelector("button").disabled = !urls[k];
+        box.querySelector(".time").textContent = s?.ms
+          ? interval(s.span)
+          : "Нет фрагмента";
+        box.querySelector("p").textContent = s
+          ? [
+              stateText[s.state],
+              ...(s.available[k === "before" ? 0 : 1] ===
+              s.span[k === "before" ? 0 : 1]
+                ? [stopText[s.stop]]
+                : []),
+            ].join(" · ")
+          : "";
+        box.querySelector("small").textContent =
+          s && s.nonzero
+            ? sec(s.ms) +
+              " с · " +
+              s.rms_dbfs.toFixed(1).replace(".", ",") +
+              " дБFS · Часть " +
+              s.part
+            : "";
+      }
+      function choose(c, i) {
+        reset();
+        code = c;
+        card.value = c;
+        index = i;
+        const collection = D.visits[c].edges;
+        select.replaceChildren(
+          ...collection.map((e, j) =>
+            option(
+              "Маска " +
+                (j + 1) +
+                " из " +
+                collection.length +
+                " · " +
+                time(e.mask[0]),
+              j,
+            ),
+          ),
+        );
+        select.disabled = !collection.length;
+        select.value = i;
+        edge = collection[i];
+        current = D.priority.find((x) => x.code === c && x.idx === i);
+        Array.from($("picks").children).forEach((el, j) =>
+          el.setAttribute("aria-pressed", D.priority[j] === current),
+        );
+        $("heading").textContent =
+          (current ? current.card + " · " : "") +
+          code +
+          (edge ? "   " + interval(edge.mask) : "");
+        $("mask").textContent = edge
+          ? "Пропуск " + sec(edge.mask[1] - edge.mask[0]) + " с"
+          : "Масок нет";
+        names.forEach(show);
+        $("both").disabled = !(urls.before && urls.after);
+        $("load").hidden =
+          !edge || !names.some((k) => edge[k].nonzero && !urls[k]);
+        $("files").value = "";
+        $("notice").textContent = "";
+        $("tip").textContent = !edge
+          ? "Отсутствие масок не исключает риск узнавания."
+          : current
+            ? tips[current.card]
+            : "Проверьте края на слышимые сведения и обрывы. Наличие голоса само по себе может позволить узнавание.";
+        const first = urls.before ? "before" : urls.after ? "after" : null;
+        if (first) attach(first);
+        else
+          $("status").textContent = $("load").hidden
+            ? "Воспроизводимых участков нет."
+            : "Нужна проверенная копия " + code + ".wav";
+      }
+      function attach(k) {
+        active = k;
+        player.src = urls[k];
+        $("status").textContent =
+          (k === "before" ? "До маски" : "После маски") +
+          " · " +
+          interval(edge[k].span);
+      }
+      async function play(k, jump = false) {
+        if (!urls[k]) return;
+        const n = ++token;
+        auto = jump;
+        player.pause();
+        attach(k);
+        try {
+          await player.play();
+        } catch {
+          if (n === token) {
+            auto = false;
+            $("status").textContent =
+              "Запустите выбранный фрагмент кнопкой плеера.";
+          }
+        }
+      }
+      player.onplay = () => {
+        for (const k of names) $(k).classList.toggle("playing", k === active);
+      };
+      player.onpause = () =>
+        names.forEach((k) => $(k).classList.remove("playing"));
+      player.onended = () => {
+        if (player.ended && auto && active === "before") play("after");
+        else auto = false;
+      };
+      player.ontimeupdate = () => {
+        if (active && edge)
+          $("status").textContent =
+            (active === "before" ? "До маски" : "После маски") +
+            " · Время в записи " +
+            time(edge[active].span[0] + Math.round(player.currentTime * 1000)) +
+            (player.muted || player.volume === 0 ? " · Звук выключен" : "");
+      };
+      player.onvolumechange = () => player.ontimeupdate();
+      for (const k of names)
+        $(k).querySelector("button").onclick = () => play(k);
+      $("both").onclick = () => play("before", true);
+      card.onchange = () => choose(card.value, 0);
+      select.onchange = () => choose(code, Number(select.value));
+      $("files").onchange = async (e) => {
+        const f = e.target.files[0],
+          n = token,
+          c = code;
+        if (!f) return;
+        try {
+          if (f.name !== c + ".wav" || f.size > 30000000) throw Error();
+          const data = new Uint8Array(await f.arrayBuffer());
+          const hash = Array.from(
+            new Uint8Array(await crypto.subtle.digest("SHA-256", data)),
+          )
+            .map((v) => v.toString(16).padStart(2, "0"))
+            .join("");
+          if (hash !== D.visits[c].sha) throw Error();
+          if (n === token) {
+            loaded = { code: c, data };
+            choose(c, index);
+          }
+        } catch {
+          if (n === token)
+            $("notice").textContent =
+              "Файл не принят. Проверьте имя и SHA-256 копии " + c + ".wav.";
+        }
+      };
+      function table() {
+        const sort = $("sort").value;
+        $("rows").replaceChildren(
+          ...D.risk
+            .slice()
+            .sort((a, b) => (b[sort] ?? -1) - (a[sort] ?? -1))
+            .map((r) => {
+              const tr = document.createElement("tr");
+              if (r.muted_pct > 50) tr.className = "alert";
+              const go = document.createElement("button");
+              go.textContent = r.code;
+              go.onclick = () => {
+                choose(r.code, 0);
+                $("picks").scrollIntoView();
+              };
+              tr.insertCell().append(go);
+              for (const t of [
+                r.mask_count,
+                r.muted_pct.toFixed(2).replace(".", ",") + "%",
+                sec(r.longest_ms),
+                r.sides ? r.weak_sides + " / " + r.sides : "—",
+                r.sides ? r.no_interval : "—",
+              ])
+                tr.insertCell().textContent = t;
+              return tr;
+            }),
+        );
+      }
+      $("sort").onchange = table;
+      table();
+      card.replaceChildren(
+        ...Object.keys(D.visits)
+          .sort()
+          .map((c) => option(c, c)),
+      );
+      for (const q of D.priority) {
+        const b = document.createElement("button"),
+          title = document.createElement("b"),
+          note = document.createElement("span");
+        title.textContent = q.card + " · " + q.code;
+        note.textContent = sec(q.mask_ms) + " с скрыто";
+        b.append(title, note);
+        b.onclick = () => choose(q.code, q.idx);
+        $("picks").append(b);
+      }
+      choose(D.priority[0].code, D.priority[0].idx);
+    </script>
+  </body>
+</html>
