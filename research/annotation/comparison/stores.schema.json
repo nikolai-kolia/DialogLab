@@ -1,0 +1,1948 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "skill": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "value",
+            "note",
+            "evidence_ms"
+          ],
+          "properties": {
+            "value": {
+              "enum": [
+                "0",
+                "1",
+                "2",
+                "3"
+              ]
+            },
+            "note": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 1000,
+              "pattern": "\\S"
+            },
+            "evidence_ms": {
+              "type": "array",
+              "prefixItems": [
+                {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                {
+                  "type": "integer",
+                  "minimum": 1
+                }
+              ],
+              "minItems": 2,
+              "maxItems": 2
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "value",
+            "note",
+            "evidence_ms"
+          ],
+          "properties": {
+            "value": {
+              "enum": [
+                "NA",
+                "ND"
+              ]
+            },
+            "note": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 1000,
+              "pattern": "\\S"
+            },
+            "evidence_ms": {
+              "anyOf": [
+                {
+                  "type": "null"
+                },
+                {
+                  "type": "array",
+                  "prefixItems": [
+                    {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  ],
+                  "minItems": 2,
+                  "maxItems": 2
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "outcome": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "value",
+            "note",
+            "evidence_ms"
+          ],
+          "properties": {
+            "value": {
+              "enum": [
+                "O1",
+                "O2",
+                "O3",
+                "O4",
+                "O5",
+                "O6"
+              ]
+            },
+            "note": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 1000,
+              "pattern": "\\S"
+            },
+            "evidence_ms": {
+              "type": "array",
+              "prefixItems": [
+                {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                {
+                  "type": "integer",
+                  "minimum": 1
+                }
+              ],
+              "minItems": 2,
+              "maxItems": 2
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "value",
+            "note",
+            "evidence_ms"
+          ],
+          "properties": {
+            "value": {
+              "enum": [
+                "ND"
+              ]
+            },
+            "note": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 1000,
+              "pattern": "\\S"
+            },
+            "evidence_ms": {
+              "anyOf": [
+                {
+                  "type": "null"
+                },
+                {
+                  "type": "array",
+                  "prefixItems": [
+                    {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  ],
+                  "minItems": 2,
+                  "maxItems": 2
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "response": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "role",
+        "skills",
+        "outcome",
+        "deal_evidence"
+      ],
+      "properties": {
+        "role": {
+          "enum": [
+            "first",
+            "other",
+            "unclear"
+          ]
+        },
+        "skills": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "K1",
+            "K2",
+            "K3",
+            "K4",
+            "K5",
+            "K6",
+            "K7",
+            "K8"
+          ],
+          "properties": {
+            "K1": {
+              "$ref": "#/$defs/skill"
+            },
+            "K2": {
+              "$ref": "#/$defs/skill"
+            },
+            "K3": {
+              "$ref": "#/$defs/skill"
+            },
+            "K4": {
+              "$ref": "#/$defs/skill"
+            },
+            "K5": {
+              "$ref": "#/$defs/skill"
+            },
+            "K6": {
+              "$ref": "#/$defs/skill"
+            },
+            "K7": {
+              "$ref": "#/$defs/skill"
+            },
+            "K8": {
+              "$ref": "#/$defs/skill"
+            }
+          }
+        },
+        "outcome": {
+          "$ref": "#/$defs/outcome"
+        },
+        "deal_evidence": {
+          "const": "unavailable"
+        }
+      },
+      "if": {
+        "properties": {
+          "role": {
+            "const": "unclear"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "skills": {
+            "properties": {
+              "K1": {
+                "properties": {
+                  "value": {
+                    "const": "ND"
+                  }
+                }
+              },
+              "K2": {
+                "properties": {
+                  "value": {
+                    "const": "ND"
+                  }
+                }
+              },
+              "K3": {
+                "properties": {
+                  "value": {
+                    "const": "ND"
+                  }
+                }
+              },
+              "K4": {
+                "properties": {
+                  "value": {
+                    "const": "ND"
+                  }
+                }
+              },
+              "K5": {
+                "properties": {
+                  "value": {
+                    "const": "ND"
+                  }
+                }
+              },
+              "K6": {
+                "properties": {
+                  "value": {
+                    "const": "ND"
+                  }
+                }
+              },
+              "K7": {
+                "properties": {
+                  "value": {
+                    "const": "ND"
+                  }
+                }
+              },
+              "K8": {
+                "properties": {
+                  "value": {
+                    "const": "ND"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "targetK": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "category",
+            "observed",
+            "value"
+          ],
+          "properties": {
+            "category": {
+              "const": "0"
+            },
+            "observed": {
+              "const": true
+            },
+            "value": {
+              "const": 0
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "category",
+            "observed",
+            "value"
+          ],
+          "properties": {
+            "category": {
+              "const": "1"
+            },
+            "observed": {
+              "const": true
+            },
+            "value": {
+              "const": 1
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "category",
+            "observed",
+            "value"
+          ],
+          "properties": {
+            "category": {
+              "const": "2"
+            },
+            "observed": {
+              "const": true
+            },
+            "value": {
+              "const": 2
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "category",
+            "observed",
+            "value"
+          ],
+          "properties": {
+            "category": {
+              "const": "3"
+            },
+            "observed": {
+              "const": true
+            },
+            "value": {
+              "const": 3
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "category",
+            "observed",
+            "value"
+          ],
+          "properties": {
+            "category": {
+              "enum": [
+                "NA",
+                "ND",
+                "unresolved"
+              ]
+            },
+            "observed": {
+              "const": false
+            },
+            "value": {
+              "type": "null"
+            }
+          }
+        }
+      ]
+    },
+    "targetOutcome": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "category",
+            "observed",
+            "value"
+          ],
+          "properties": {
+            "category": {
+              "const": "O1"
+            },
+            "observed": {
+              "const": true
+            },
+            "value": {
+              "const": "O1"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "category",
+            "observed",
+            "value"
+          ],
+          "properties": {
+            "category": {
+              "const": "O2"
+            },
+            "observed": {
+              "const": true
+            },
+            "value": {
+              "const": "O2"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "category",
+            "observed",
+            "value"
+          ],
+          "properties": {
+            "category": {
+              "const": "O3"
+            },
+            "observed": {
+              "const": true
+            },
+            "value": {
+              "const": "O3"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "category",
+            "observed",
+            "value"
+          ],
+          "properties": {
+            "category": {
+              "const": "O4"
+            },
+            "observed": {
+              "const": true
+            },
+            "value": {
+              "const": "O4"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "category",
+            "observed",
+            "value"
+          ],
+          "properties": {
+            "category": {
+              "const": "O5"
+            },
+            "observed": {
+              "const": true
+            },
+            "value": {
+              "const": "O5"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "category",
+            "observed",
+            "value"
+          ],
+          "properties": {
+            "category": {
+              "const": "O6"
+            },
+            "observed": {
+              "const": true
+            },
+            "value": {
+              "const": "O6"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "category",
+            "observed",
+            "value"
+          ],
+          "properties": {
+            "category": {
+              "enum": [
+                "ND",
+                "unresolved"
+              ]
+            },
+            "observed": {
+              "const": false
+            },
+            "value": {
+              "type": "null"
+            }
+          }
+        }
+      ]
+    },
+    "freeze": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "kind",
+        "rows"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": "S2-blind-comparison-1"
+        },
+        "kind": {
+          "const": "freeze"
+        },
+        "rows": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "input_id",
+              "manifest_sha256",
+              "media_sha256",
+              "analysis_sha256",
+              "qc_revision",
+              "qc_version",
+              "rubric_version",
+              "rubric_sha256",
+              "duration_ms",
+              "group_alias",
+              "contact",
+              "source_cohort",
+              "dependency_group",
+              "frozen_at",
+              "protocol_sha256",
+              "sample_sha256",
+              "scope",
+              "access_evidence_sha256",
+              "policy",
+              "assignment_sha256",
+              "plan"
+            ],
+            "properties": {
+              "input_id": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9_-]{1,64}$",
+                "maxLength": 64
+              },
+              "manifest_sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$",
+                "maxLength": 64
+              },
+              "media_sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$",
+                "maxLength": 64
+              },
+              "analysis_sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$",
+                "maxLength": 64
+              },
+              "qc_revision": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "qc_version": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9_-]{1,64}$",
+                "maxLength": 64
+              },
+              "rubric_version": {
+                "const": "1.1"
+              },
+              "rubric_sha256": {
+                "const": "b784a3fe72f363b1ab5604811c8002e5c5950a6cd8f7b99235a6278c1ef2b5fc"
+              },
+              "duration_ms": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "group_alias": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9_-]{1,64}$",
+                "maxLength": 64
+              },
+              "contact": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "source_cohort": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9_-]{1,64}$",
+                "maxLength": 64
+              },
+              "dependency_group": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9_-]{1,64}$",
+                "maxLength": 64
+              },
+              "frozen_at": {
+                "type": "string",
+                "format": "date-time",
+                "pattern": "Z$"
+              },
+              "protocol_sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$",
+                "maxLength": 64
+              },
+              "sample_sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$",
+                "maxLength": 64
+              },
+              "scope": {
+                "enum": [
+                  "calibration",
+                  "comparison"
+                ]
+              },
+              "access_evidence_sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$",
+                "maxLength": 64
+              },
+              "policy": {
+                "const": "S2-expert-web-1"
+              },
+              "assignment_sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$",
+                "maxLength": 64
+              },
+              "plan": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "model",
+                  "model_version",
+                  "parameters_sha256",
+                  "instruction_version",
+                  "instruction_sha256",
+                  "modality",
+                  "payload_sha256",
+                  "prior_exposure"
+                ],
+                "properties": {
+                  "model": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 1000,
+                    "pattern": "\\S"
+                  },
+                  "model_version": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 1000,
+                    "pattern": "\\S"
+                  },
+                  "parameters_sha256": {
+                    "type": "string",
+                    "pattern": "^[0-9a-f]{64}$",
+                    "maxLength": 64
+                  },
+                  "instruction_version": {
+                    "type": "string",
+                    "pattern": "^[a-zA-Z0-9_-]{1,64}$",
+                    "maxLength": 64
+                  },
+                  "instruction_sha256": {
+                    "type": "string",
+                    "pattern": "^[0-9a-f]{64}$",
+                    "maxLength": 64
+                  },
+                  "modality": {
+                    "enum": [
+                      "audio",
+                      "text"
+                    ]
+                  },
+                  "payload_sha256": {
+                    "type": "string",
+                    "pattern": "^[0-9a-f]{64}$",
+                    "maxLength": 64
+                  },
+                  "prior_exposure": {
+                    "enum": [
+                      "documented",
+                      "unknown",
+                      "none_known"
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          "minItems": 0,
+          "uniqueItems": false
+        }
+      }
+    },
+    "observability": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "kind",
+        "rows"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": "S2-blind-comparison-1"
+        },
+        "kind": {
+          "const": "observability"
+        },
+        "rows": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "input_id",
+              "manifest_sha256",
+              "media_sha256",
+              "analysis_sha256",
+              "qc_revision",
+              "qc_version",
+              "rubric_version",
+              "rubric_sha256",
+              "duration_ms",
+              "recorded_at",
+              "fields",
+              "audit_sha256"
+            ],
+            "properties": {
+              "input_id": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9_-]{1,64}$",
+                "maxLength": 64
+              },
+              "manifest_sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$",
+                "maxLength": 64
+              },
+              "media_sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$",
+                "maxLength": 64
+              },
+              "analysis_sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$",
+                "maxLength": 64
+              },
+              "qc_revision": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "qc_version": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9_-]{1,64}$",
+                "maxLength": 64
+              },
+              "rubric_version": {
+                "const": "1.1"
+              },
+              "rubric_sha256": {
+                "const": "b784a3fe72f363b1ab5604811c8002e5c5950a6cd8f7b99235a6278c1ef2b5fc"
+              },
+              "duration_ms": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "recorded_at": {
+                "type": "string",
+                "format": "date-time",
+                "pattern": "Z$"
+              },
+              "fields": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "K1",
+                  "K2",
+                  "K3",
+                  "K4",
+                  "K5",
+                  "K6",
+                  "K7",
+                  "K8",
+                  "finish"
+                ],
+                "properties": {
+                  "K1": {
+                    "enum": [
+                      "E",
+                      "P",
+                      "L",
+                      "U",
+                      "N",
+                      "X"
+                    ]
+                  },
+                  "K2": {
+                    "enum": [
+                      "E",
+                      "P",
+                      "L",
+                      "U",
+                      "N",
+                      "X"
+                    ]
+                  },
+                  "K3": {
+                    "enum": [
+                      "E",
+                      "P",
+                      "L",
+                      "U",
+                      "N",
+                      "X"
+                    ]
+                  },
+                  "K4": {
+                    "enum": [
+                      "E",
+                      "P",
+                      "L",
+                      "U",
+                      "N",
+                      "X"
+                    ]
+                  },
+                  "K5": {
+                    "enum": [
+                      "E",
+                      "P",
+                      "L",
+                      "U",
+                      "N",
+                      "X"
+                    ]
+                  },
+                  "K6": {
+                    "enum": [
+                      "E",
+                      "P",
+                      "L",
+                      "U",
+                      "N",
+                      "X"
+                    ]
+                  },
+                  "K7": {
+                    "enum": [
+                      "E",
+                      "P",
+                      "L",
+                      "U",
+                      "N",
+                      "X"
+                    ]
+                  },
+                  "K8": {
+                    "enum": [
+                      "E",
+                      "P",
+                      "L",
+                      "U",
+                      "N",
+                      "X"
+                    ]
+                  },
+                  "finish": {
+                    "enum": [
+                      "E",
+                      "P",
+                      "L",
+                      "U",
+                      "N",
+                      "X"
+                    ]
+                  }
+                }
+              },
+              "audit_sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$",
+                "maxLength": 64
+              }
+            }
+          },
+          "minItems": 0,
+          "uniqueItems": false
+        }
+      }
+    },
+    "prediction": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "kind",
+        "rows"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": "S2-blind-comparison-1"
+        },
+        "kind": {
+          "const": "prediction"
+        },
+        "rows": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "input_id",
+              "manifest_sha256",
+              "media_sha256",
+              "analysis_sha256",
+              "qc_revision",
+              "qc_version",
+              "rubric_version",
+              "rubric_sha256",
+              "duration_ms",
+              "run_id",
+              "model_spec",
+              "created_at",
+              "raw_prediction_sha256",
+              "reply"
+            ],
+            "properties": {
+              "input_id": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9_-]{1,64}$",
+                "maxLength": 64
+              },
+              "manifest_sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$",
+                "maxLength": 64
+              },
+              "media_sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$",
+                "maxLength": 64
+              },
+              "analysis_sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$",
+                "maxLength": 64
+              },
+              "qc_revision": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "qc_version": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9_-]{1,64}$",
+                "maxLength": 64
+              },
+              "rubric_version": {
+                "const": "1.1"
+              },
+              "rubric_sha256": {
+                "const": "b784a3fe72f363b1ab5604811c8002e5c5950a6cd8f7b99235a6278c1ef2b5fc"
+              },
+              "duration_ms": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "run_id": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9_-]{1,64}$",
+                "maxLength": 64
+              },
+              "model_spec": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "model",
+                  "model_version",
+                  "parameters_sha256",
+                  "instruction_version",
+                  "instruction_sha256",
+                  "modality",
+                  "payload_sha256",
+                  "prior_exposure"
+                ],
+                "properties": {
+                  "model": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 1000,
+                    "pattern": "\\S"
+                  },
+                  "model_version": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 1000,
+                    "pattern": "\\S"
+                  },
+                  "parameters_sha256": {
+                    "type": "string",
+                    "pattern": "^[0-9a-f]{64}$",
+                    "maxLength": 64
+                  },
+                  "instruction_version": {
+                    "type": "string",
+                    "pattern": "^[a-zA-Z0-9_-]{1,64}$",
+                    "maxLength": 64
+                  },
+                  "instruction_sha256": {
+                    "type": "string",
+                    "pattern": "^[0-9a-f]{64}$",
+                    "maxLength": 64
+                  },
+                  "modality": {
+                    "enum": [
+                      "audio",
+                      "text"
+                    ]
+                  },
+                  "payload_sha256": {
+                    "type": "string",
+                    "pattern": "^[0-9a-f]{64}$",
+                    "maxLength": 64
+                  },
+                  "prior_exposure": {
+                    "enum": [
+                      "documented",
+                      "unknown",
+                      "none_known"
+                    ]
+                  }
+                }
+              },
+              "created_at": {
+                "type": "string",
+                "format": "date-time",
+                "pattern": "Z$"
+              },
+              "raw_prediction_sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$",
+                "maxLength": 64
+              },
+              "reply": {
+                "$ref": "#/$defs/response"
+              }
+            }
+          },
+          "minItems": 0,
+          "uniqueItems": false
+        }
+      }
+    },
+    "primary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "kind",
+        "rows"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": "S2-blind-comparison-1"
+        },
+        "kind": {
+          "const": "primary"
+        },
+        "rows": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "input_id",
+              "manifest_sha256",
+              "media_sha256",
+              "analysis_sha256",
+              "qc_revision",
+              "qc_version",
+              "rubric_version",
+              "rubric_sha256",
+              "duration_ms",
+              "expert_id",
+              "form_version",
+              "assignment_sha256",
+              "independent",
+              "raw_form_sha256",
+              "submitted_at",
+              "reply"
+            ],
+            "properties": {
+              "input_id": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9_-]{1,64}$",
+                "maxLength": 64
+              },
+              "manifest_sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$",
+                "maxLength": 64
+              },
+              "media_sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$",
+                "maxLength": 64
+              },
+              "analysis_sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$",
+                "maxLength": 64
+              },
+              "qc_revision": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "qc_version": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9_-]{1,64}$",
+                "maxLength": 64
+              },
+              "rubric_version": {
+                "const": "1.1"
+              },
+              "rubric_sha256": {
+                "const": "b784a3fe72f363b1ab5604811c8002e5c5950a6cd8f7b99235a6278c1ef2b5fc"
+              },
+              "duration_ms": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "expert_id": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9_-]{1,64}$",
+                "maxLength": 64
+              },
+              "form_version": {
+                "const": "S2-review-1.1"
+              },
+              "assignment_sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$",
+                "maxLength": 64
+              },
+              "independent": {
+                "const": true
+              },
+              "raw_form_sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$",
+                "maxLength": 64
+              },
+              "submitted_at": {
+                "type": "string",
+                "format": "date-time",
+                "pattern": "Z$"
+              },
+              "reply": {
+                "$ref": "#/$defs/response"
+              }
+            }
+          },
+          "minItems": 0,
+          "uniqueItems": false
+        }
+      }
+    },
+    "resolution": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "kind",
+        "rows"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": "S2-blind-comparison-1"
+        },
+        "kind": {
+          "const": "resolution"
+        },
+        "rows": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "input_id",
+              "manifest_sha256",
+              "media_sha256",
+              "analysis_sha256",
+              "qc_revision",
+              "qc_version",
+              "rubric_version",
+              "rubric_sha256",
+              "duration_ms",
+              "role",
+              "policy",
+              "decision_sha256",
+              "reviewer_id",
+              "decided_at",
+              "method",
+              "primary_sha256",
+              "blind_to_predictions",
+              "categories",
+              "reasons_sha256",
+              "intervals_sha256"
+            ],
+            "properties": {
+              "input_id": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9_-]{1,64}$",
+                "maxLength": 64
+              },
+              "manifest_sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$",
+                "maxLength": 64
+              },
+              "media_sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$",
+                "maxLength": 64
+              },
+              "analysis_sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$",
+                "maxLength": 64
+              },
+              "qc_revision": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "qc_version": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9_-]{1,64}$",
+                "maxLength": 64
+              },
+              "rubric_version": {
+                "const": "1.1"
+              },
+              "rubric_sha256": {
+                "const": "b784a3fe72f363b1ab5604811c8002e5c5950a6cd8f7b99235a6278c1ef2b5fc"
+              },
+              "duration_ms": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "role": {
+                "enum": [
+                  "first",
+                  "other",
+                  "unclear",
+                  "unresolved"
+                ]
+              },
+              "policy": {
+                "const": "S2-expert-web-1"
+              },
+              "decision_sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$",
+                "maxLength": 64
+              },
+              "reviewer_id": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9_-]{1,64}$",
+                "maxLength": 64
+              },
+              "decided_at": {
+                "type": "string",
+                "format": "date-time",
+                "pattern": "Z$"
+              },
+              "method": {
+                "enum": [
+                  "consensus",
+                  "arbitration"
+                ]
+              },
+              "primary_sha256": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[0-9a-f]{64}$",
+                  "maxLength": 64
+                },
+                "minItems": 2,
+                "uniqueItems": true
+              },
+              "blind_to_predictions": {
+                "const": true
+              },
+              "categories": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "K1",
+                  "K2",
+                  "K3",
+                  "K4",
+                  "K5",
+                  "K6",
+                  "K7",
+                  "K8",
+                  "outcome"
+                ],
+                "properties": {
+                  "K1": {
+                    "enum": [
+                      "0",
+                      "1",
+                      "2",
+                      "3",
+                      "NA",
+                      "ND",
+                      "unresolved"
+                    ]
+                  },
+                  "K2": {
+                    "enum": [
+                      "0",
+                      "1",
+                      "2",
+                      "3",
+                      "NA",
+                      "ND",
+                      "unresolved"
+                    ]
+                  },
+                  "K3": {
+                    "enum": [
+                      "0",
+                      "1",
+                      "2",
+                      "3",
+                      "NA",
+                      "ND",
+                      "unresolved"
+                    ]
+                  },
+                  "K4": {
+                    "enum": [
+                      "0",
+                      "1",
+                      "2",
+                      "3",
+                      "NA",
+                      "ND",
+                      "unresolved"
+                    ]
+                  },
+                  "K5": {
+                    "enum": [
+                      "0",
+                      "1",
+                      "2",
+                      "3",
+                      "NA",
+                      "ND",
+                      "unresolved"
+                    ]
+                  },
+                  "K6": {
+                    "enum": [
+                      "0",
+                      "1",
+                      "2",
+                      "3",
+                      "NA",
+                      "ND",
+                      "unresolved"
+                    ]
+                  },
+                  "K7": {
+                    "enum": [
+                      "0",
+                      "1",
+                      "2",
+                      "3",
+                      "NA",
+                      "ND",
+                      "unresolved"
+                    ]
+                  },
+                  "K8": {
+                    "enum": [
+                      "0",
+                      "1",
+                      "2",
+                      "3",
+                      "NA",
+                      "ND",
+                      "unresolved"
+                    ]
+                  },
+                  "outcome": {
+                    "enum": [
+                      "O1",
+                      "O2",
+                      "O3",
+                      "O4",
+                      "O5",
+                      "O6",
+                      "ND",
+                      "unresolved"
+                    ]
+                  }
+                }
+              },
+              "reasons_sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$",
+                "maxLength": 64
+              },
+              "intervals_sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$",
+                "maxLength": 64
+              }
+            },
+            "if": {
+              "properties": {
+                "role": {
+                  "enum": [
+                    "unclear",
+                    "unresolved"
+                  ]
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "categories": {
+                  "properties": {
+                    "K1": {
+                      "enum": [
+                        "ND",
+                        "unresolved"
+                      ]
+                    },
+                    "K2": {
+                      "enum": [
+                        "ND",
+                        "unresolved"
+                      ]
+                    },
+                    "K3": {
+                      "enum": [
+                        "ND",
+                        "unresolved"
+                      ]
+                    },
+                    "K4": {
+                      "enum": [
+                        "ND",
+                        "unresolved"
+                      ]
+                    },
+                    "K5": {
+                      "enum": [
+                        "ND",
+                        "unresolved"
+                      ]
+                    },
+                    "K6": {
+                      "enum": [
+                        "ND",
+                        "unresolved"
+                      ]
+                    },
+                    "K7": {
+                      "enum": [
+                        "ND",
+                        "unresolved"
+                      ]
+                    },
+                    "K8": {
+                      "enum": [
+                        "ND",
+                        "unresolved"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "minItems": 0,
+          "uniqueItems": false
+        }
+      }
+    },
+    "target": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "kind",
+        "rows"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": "S2-blind-comparison-1"
+        },
+        "kind": {
+          "const": "target"
+        },
+        "rows": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "input_id",
+              "manifest_sha256",
+              "media_sha256",
+              "analysis_sha256",
+              "qc_revision",
+              "qc_version",
+              "rubric_version",
+              "rubric_sha256",
+              "duration_ms",
+              "role",
+              "policy",
+              "decision_sha256",
+              "primary_sha256",
+              "exported_at",
+              "values"
+            ],
+            "properties": {
+              "input_id": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9_-]{1,64}$",
+                "maxLength": 64
+              },
+              "manifest_sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$",
+                "maxLength": 64
+              },
+              "media_sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$",
+                "maxLength": 64
+              },
+              "analysis_sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$",
+                "maxLength": 64
+              },
+              "qc_revision": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "qc_version": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9_-]{1,64}$",
+                "maxLength": 64
+              },
+              "rubric_version": {
+                "const": "1.1"
+              },
+              "rubric_sha256": {
+                "const": "b784a3fe72f363b1ab5604811c8002e5c5950a6cd8f7b99235a6278c1ef2b5fc"
+              },
+              "duration_ms": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "role": {
+                "enum": [
+                  "first",
+                  "other",
+                  "unclear",
+                  "unresolved"
+                ]
+              },
+              "policy": {
+                "const": "S2-expert-web-1"
+              },
+              "decision_sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$",
+                "maxLength": 64
+              },
+              "primary_sha256": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[0-9a-f]{64}$",
+                  "maxLength": 64
+                },
+                "minItems": 2,
+                "uniqueItems": true
+              },
+              "exported_at": {
+                "type": "string",
+                "format": "date-time",
+                "pattern": "Z$"
+              },
+              "values": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "K1",
+                  "K2",
+                  "K3",
+                  "K4",
+                  "K5",
+                  "K6",
+                  "K7",
+                  "K8",
+                  "outcome"
+                ],
+                "properties": {
+                  "K1": {
+                    "$ref": "#/$defs/targetK"
+                  },
+                  "K2": {
+                    "$ref": "#/$defs/targetK"
+                  },
+                  "K3": {
+                    "$ref": "#/$defs/targetK"
+                  },
+                  "K4": {
+                    "$ref": "#/$defs/targetK"
+                  },
+                  "K5": {
+                    "$ref": "#/$defs/targetK"
+                  },
+                  "K6": {
+                    "$ref": "#/$defs/targetK"
+                  },
+                  "K7": {
+                    "$ref": "#/$defs/targetK"
+                  },
+                  "K8": {
+                    "$ref": "#/$defs/targetK"
+                  },
+                  "outcome": {
+                    "$ref": "#/$defs/targetOutcome"
+                  }
+                }
+              }
+            },
+            "if": {
+              "properties": {
+                "role": {
+                  "enum": [
+                    "unclear",
+                    "unresolved"
+                  ]
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "values": {
+                  "properties": {
+                    "K1": {
+                      "properties": {
+                        "category": {
+                          "enum": [
+                            "ND",
+                            "unresolved"
+                          ]
+                        }
+                      }
+                    },
+                    "K2": {
+                      "properties": {
+                        "category": {
+                          "enum": [
+                            "ND",
+                            "unresolved"
+                          ]
+                        }
+                      }
+                    },
+                    "K3": {
+                      "properties": {
+                        "category": {
+                          "enum": [
+                            "ND",
+                            "unresolved"
+                          ]
+                        }
+                      }
+                    },
+                    "K4": {
+                      "properties": {
+                        "category": {
+                          "enum": [
+                            "ND",
+                            "unresolved"
+                          ]
+                        }
+                      }
+                    },
+                    "K5": {
+                      "properties": {
+                        "category": {
+                          "enum": [
+                            "ND",
+                            "unresolved"
+                          ]
+                        }
+                      }
+                    },
+                    "K6": {
+                      "properties": {
+                        "category": {
+                          "enum": [
+                            "ND",
+                            "unresolved"
+                          ]
+                        }
+                      }
+                    },
+                    "K7": {
+                      "properties": {
+                        "category": {
+                          "enum": [
+                            "ND",
+                            "unresolved"
+                          ]
+                        }
+                      }
+                    },
+                    "K8": {
+                      "properties": {
+                        "category": {
+                          "enum": [
+                            "ND",
+                            "unresolved"
+                          ]
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "minItems": 0,
+          "uniqueItems": false
+        }
+      }
+    },
+    "timing": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "kind",
+        "rows"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": "S2-blind-comparison-1"
+        },
+        "kind": {
+          "const": "timing"
+        },
+        "rows": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "slot",
+              "input_id",
+              "started_at",
+              "stopped_at",
+              "initial_ms",
+              "replay_ms",
+              "form_ms",
+              "other_active_ms",
+              "break_ms",
+              "briefing_ms",
+              "valid_first_pass"
+            ],
+            "properties": {
+              "slot": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9_-]{1,64}$",
+                "maxLength": 64
+              },
+              "input_id": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9_-]{1,64}$",
+                "maxLength": 64
+              },
+              "started_at": {
+                "type": "string",
+                "format": "date-time",
+                "pattern": "Z$"
+              },
+              "stopped_at": {
+                "type": "string",
+                "format": "date-time",
+                "pattern": "Z$"
+              },
+              "initial_ms": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "replay_ms": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "form_ms": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "other_active_ms": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "break_ms": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "briefing_ms": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "valid_first_pass": {
+                "type": "boolean"
+              }
+            }
+          },
+          "minItems": 0,
+          "uniqueItems": false
+        }
+      }
+    }
+  },
+  "oneOf": [
+    {
+      "$ref": "#/$defs/freeze"
+    },
+    {
+      "$ref": "#/$defs/observability"
+    },
+    {
+      "$ref": "#/$defs/prediction"
+    },
+    {
+      "$ref": "#/$defs/primary"
+    },
+    {
+      "$ref": "#/$defs/resolution"
+    },
+    {
+      "$ref": "#/$defs/target"
+    },
+    {
+      "$ref": "#/$defs/timing"
+    }
+  ]
+}

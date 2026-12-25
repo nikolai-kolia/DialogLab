@@ -1,0 +1,6407 @@
+{
+  "base": "32384ba513058b8d8a899811224ce49b56f79dc1",
+  "counts": {
+    "accepted_cz": 0,
+    "assignments": 0,
+    "human_reviews": 0,
+    "labels": 0,
+    "new_audio": 0,
+    "permissions_created": 0,
+    "predictions": 0,
+    "released": 0
+  },
+  "cz": {
+    "all": {
+      "duration_s": 1990,
+      "n": 29,
+      "projects": 27,
+      "urls": 21
+    },
+    "audio_received": 0,
+    "by_scope": {
+      "B2B": {
+        "duration_s": 1763,
+        "n": 25,
+        "projects": 23,
+        "urls": 18
+      },
+      "B2C": {
+        "duration_s": 156,
+        "n": 3,
+        "projects": 3,
+        "urls": 3
+      },
+      "recruitment": {
+        "duration_s": 71,
+        "n": 1,
+        "projects": 1,
+        "urls": 1
+      }
+    },
+    "historic": {
+      "request": {
+        "duration_s": 1440,
+        "n": 20,
+        "projects": 20,
+        "urls": 17
+      },
+      "reserve": {
+        "duration_s": 550,
+        "n": 9,
+        "projects": 7,
+        "urls": 7
+      }
+    },
+    "uncertainty": [
+      {
+        "duration_s": 786,
+        "n": 12,
+        "projects": 10,
+        "urls": 10
+      },
+      {
+        "duration_s": 786,
+        "n": 11,
+        "projects": 11,
+        "urls": 11
+      },
+      {
+        "duration_s": 418,
+        "n": 6,
+        "projects": 6,
+        "urls": 6
+      }
+    ]
+  },
+  "extension": {
+    "6": {
+      "E": 22,
+      "audio_ms": 186830,
+      "count": 6,
+      "diversity": {
+        "E56": 0,
+        "E_free": 10,
+        "cells": 2,
+        "layer_K": 6,
+        "profiles": 4,
+        "sector_K": 8,
+        "sectors": 5
+      },
+      "episodes": 6,
+      "feasible": 3,
+      "fields": {
+        "K1": 4,
+        "K2": 1,
+        "K3": 6,
+        "K4": 2,
+        "K5": 0,
+        "K6": 0,
+        "K7": 6,
+        "K8": 3,
+        "finish": 3
+      },
+      "sell": 2
+    },
+    "7": {
+      "E": 27,
+      "audio_ms": 299450,
+      "count": 7,
+      "diversity": {
+        "E56": 1,
+        "E_free": 13,
+        "cells": 3,
+        "layer_K": 8,
+        "profiles": 5,
+        "sector_K": 10,
+        "sectors": 5
+      },
+      "episodes": 7,
+      "feasible": 3,
+      "fields": {
+        "K1": 4,
+        "K2": 2,
+        "K3": 7,
+        "K4": 3,
+        "K5": 0,
+        "K6": 1,
+        "K7": 7,
+        "K8": 3,
+        "finish": 3
+      },
+      "sell": 3
+    }
+  },
+  "features": [
+    {
+      "IB": 5,
+      "SH": 0,
+      "feature": "seller_tokens"
+    },
+    {
+      "IB": 5,
+      "SH": 0,
+      "feature": "seller_ttr"
+    },
+    {
+      "IB": 5,
+      "SH": 0,
+      "feature": "seller_filler_per100"
+    },
+    {
+      "IB": 5,
+      "SH": 0,
+      "feature": "seller_question_per100"
+    },
+    {
+      "IB": 5,
+      "SH": 0,
+      "feature": "seller_words_per_active_min"
+    },
+    {
+      "IB": 5,
+      "SH": 0,
+      "feature": "seller_vector_coverage"
+    },
+    {
+      "IB": 5,
+      "SH": 0,
+      "feature": "seller_active_fraction"
+    },
+    {
+      "IB": 5,
+      "SH": 0,
+      "feature": "seller_rms_dbfs"
+    },
+    {
+      "IB": 5,
+      "SH": 0,
+      "feature": "seller_rms_iqr_db"
+    },
+    {
+      "IB": 5,
+      "SH": 0,
+      "feature": "seller_f0_hz"
+    },
+    {
+      "IB": 5,
+      "SH": 0,
+      "feature": "seller_f0_frames"
+    },
+    {
+      "IB": 5,
+      "SH": 0,
+      "feature": "client_tokens"
+    },
+    {
+      "IB": 5,
+      "SH": 0,
+      "feature": "client_ttr"
+    },
+    {
+      "IB": 5,
+      "SH": 0,
+      "feature": "client_filler_per100"
+    },
+    {
+      "IB": 5,
+      "SH": 0,
+      "feature": "client_question_per100"
+    },
+    {
+      "IB": 5,
+      "SH": 0,
+      "feature": "client_words_per_active_min"
+    },
+    {
+      "IB": 5,
+      "SH": 0,
+      "feature": "client_vector_coverage"
+    },
+    {
+      "IB": 5,
+      "SH": 0,
+      "feature": "client_active_fraction"
+    },
+    {
+      "IB": 5,
+      "SH": 0,
+      "feature": "client_rms_dbfs"
+    },
+    {
+      "IB": 5,
+      "SH": 0,
+      "feature": "client_rms_iqr_db"
+    },
+    {
+      "IB": 5,
+      "SH": 0,
+      "feature": "client_f0_hz"
+    },
+    {
+      "IB": 5,
+      "SH": 0,
+      "feature": "client_f0_frames"
+    },
+    {
+      "IB": 5,
+      "SH": 47,
+      "feature": "duration_s"
+    },
+    {
+      "IB": 5,
+      "SH": 0,
+      "feature": "overlap_fraction"
+    },
+    {
+      "IB": 5,
+      "SH": 0,
+      "feature": "silence_fraction"
+    },
+    {
+      "IB": 5,
+      "SH": 0,
+      "feature": "seller_activity_share"
+    },
+    {
+      "IB": 5,
+      "SH": 0,
+      "feature": "switches_per_min"
+    },
+    {
+      "IB": 5,
+      "SH": 0,
+      "feature": "topic_cosine"
+    },
+    {
+      "IB": 5,
+      "SH": 0,
+      "feature": "local_topic_cosine"
+    },
+    {
+      "IB": 5,
+      "SH": 0,
+      "feature": "local_topic_pairs"
+    },
+    {
+      "IB": 0,
+      "SH": 0,
+      "feature": "response_latency"
+    },
+    {
+      "IB": 0,
+      "SH": 0,
+      "feature": "need_answer_match"
+    },
+    {
+      "IB": 0,
+      "SH": 0,
+      "feature": "offer_fact_support"
+    },
+    {
+      "IB": 0,
+      "SH": 0,
+      "feature": "expressed_stance"
+    }
+  ],
+  "groups": {
+    "all": {
+      "campaign_unknown": 36,
+      "campaigns": 1,
+      "client_unknown": 47,
+      "components": 10,
+      "directions": {
+        "unknown": 5,
+        "входящий": 15,
+        "исходящий": 23,
+        "исходящий от менеджера": 2,
+        "обратный звонок": 1,
+        "обратный звонок по заявке": 1
+      },
+      "duration_ms": 4207810,
+      "episodes": 42,
+      "explicit": 8,
+      "forms": {
+        "brief": 2,
+        "consult": 16,
+        "followup": 1,
+        "fragment": 5,
+        "routing": 9,
+        "sale": 12,
+        "service": 2
+      },
+      "industry_n": 16,
+      "layers": {
+        "probe": 16,
+        "reserve": 9,
+        "sell": 22
+      },
+      "masked": 42,
+      "masks": 164,
+      "max_ms": 348950,
+      "median_ms": 60650,
+      "min_ms": 8560,
+      "multipart": 5,
+      "muted_ms": 981060,
+      "n": 47,
+      "open_ms": 3221350,
+      "open_seller_turns": 615,
+      "parts_count": 57,
+      "positions": {
+        "clear": 43,
+        "service": 2,
+        "source_only": 1,
+        "unknown": 1
+      },
+      "possible": 4,
+      "profile_count": 37,
+      "publications": 11,
+      "scopes": {
+        "excerpt": 6,
+        "excerpt_speed": 2,
+        "published": 39
+      },
+      "seller_rows": 43,
+      "seller_turns": 946,
+      "seller_unknown": 25,
+      "sellers": 1,
+      "shape": [
+        {
+          "F": 16,
+          "L": 4,
+          "P": 20,
+          "U": 5,
+          "X": 2
+        },
+        {
+          "F": 21,
+          "L": 1,
+          "P": 23,
+          "X": 2
+        },
+        {
+          "F": 23,
+          "L": 6,
+          "P": 14,
+          "U": 2,
+          "X": 2
+        }
+      ],
+      "speeds": 3,
+      "strict_ms": 2112890,
+      "timing_ms": 3094120,
+      "voices": {
+        "2": 35,
+        "3": 10,
+        "4": 2
+      }
+    },
+    "aspects": {
+      "campaign_unknown": 11,
+      "campaigns": 1,
+      "client_unknown": 16,
+      "components": 6,
+      "directions": {
+        "входящий": 5,
+        "исходящий": 10,
+        "обратный звонок": 1
+      },
+      "duration_ms": 1190680,
+      "episodes": 15,
+      "explicit": 5,
+      "forms": {
+        "brief": 2,
+        "consult": 4,
+        "routing": 8,
+        "sale": 2
+      },
+      "industry_n": 6,
+      "layers": {
+        "probe": 6,
+        "sell": 10
+      },
+      "masked": 14,
+      "masks": 55,
+      "max_ms": 283720,
+      "median_ms": 43965.0,
+      "min_ms": 19150,
+      "multipart": 0,
+      "muted_ms": 337280,
+      "n": 16,
+      "open_ms": 848000,
+      "open_seller_turns": 152,
+      "parts_count": 16,
+      "positions": {
+        "clear": 16
+      },
+      "possible": 1,
+      "profile_count": 14,
+      "publications": 7,
+      "scopes": {
+        "excerpt": 1,
+        "published": 15
+      },
+      "seller_rows": 16,
+      "seller_turns": 265,
+      "seller_unknown": 6,
+      "sellers": 1,
+      "shape": [
+        {
+          "F": 7,
+          "L": 2,
+          "P": 7
+        },
+        {
+          "F": 3,
+          "P": 13
+        },
+        {
+          "F": 6,
+          "L": 6,
+          "P": 4
+        }
+      ],
+      "speeds": 0,
+      "strict_ms": 704970,
+      "timing_ms": 848000,
+      "voices": {
+        "2": 12,
+        "3": 4
+      }
+    },
+    "aspects_probe": {
+      "campaign_unknown": 6,
+      "campaigns": 0,
+      "client_unknown": 6,
+      "components": 5,
+      "directions": {
+        "входящий": 5,
+        "обратный звонок": 1
+      },
+      "duration_ms": 582660,
+      "episodes": 6,
+      "explicit": 5,
+      "forms": {
+        "brief": 2,
+        "consult": 4
+      },
+      "industry_n": 4,
+      "layers": {
+        "probe": 6
+      },
+      "masked": 5,
+      "masks": 22,
+      "max_ms": 283720,
+      "median_ms": 40200.0,
+      "min_ms": 19150,
+      "multipart": 0,
+      "muted_ms": 114630,
+      "n": 6,
+      "open_ms": 462630,
+      "open_seller_turns": 78,
+      "parts_count": 6,
+      "positions": {
+        "clear": 6
+      },
+      "possible": 1,
+      "profile_count": 6,
+      "publications": 5,
+      "scopes": {
+        "published": 6
+      },
+      "seller_rows": 6,
+      "seller_turns": 122,
+      "seller_unknown": 6,
+      "sellers": 0,
+      "shape": [
+        {
+          "F": 3,
+          "P": 3
+        },
+        {
+          "F": 2,
+          "P": 4
+        },
+        {
+          "F": 2,
+          "L": 1,
+          "P": 3
+        }
+      ],
+      "speeds": 0,
+      "strict_ms": 430250,
+      "timing_ms": 462630,
+      "voices": {
+        "2": 5,
+        "3": 1
+      }
+    },
+    "aspects_sell": {
+      "campaign_unknown": 5,
+      "campaigns": 1,
+      "client_unknown": 10,
+      "components": 1,
+      "directions": {
+        "исходящий": 10
+      },
+      "duration_ms": 608020,
+      "episodes": 9,
+      "explicit": 1,
+      "forms": {
+        "routing": 8,
+        "sale": 2
+      },
+      "industry_n": 2,
+      "layers": {
+        "sell": 10
+      },
+      "masked": 9,
+      "masks": 33,
+      "max_ms": 160300,
+      "median_ms": 48865.0,
+      "min_ms": 21190,
+      "multipart": 0,
+      "muted_ms": 222650,
+      "n": 10,
+      "open_ms": 385370,
+      "open_seller_turns": 74,
+      "parts_count": 10,
+      "positions": {
+        "clear": 10
+      },
+      "possible": 1,
+      "profile_count": 8,
+      "publications": 2,
+      "scopes": {
+        "excerpt": 1,
+        "published": 9
+      },
+      "seller_rows": 10,
+      "seller_turns": 143,
+      "seller_unknown": 0,
+      "sellers": 1,
+      "shape": [
+        {
+          "F": 4,
+          "L": 2,
+          "P": 4
+        },
+        {
+          "F": 1,
+          "P": 9
+        },
+        {
+          "F": 4,
+          "L": 5,
+          "P": 1
+        }
+      ],
+      "speeds": 0,
+      "strict_ms": 274720,
+      "timing_ms": 385370,
+      "voices": {
+        "2": 7,
+        "3": 3
+      }
+    },
+    "calibration": {
+      "campaign_unknown": 0,
+      "campaigns": 1,
+      "client_unknown": 2,
+      "components": 1,
+      "directions": {
+        "исходящий": 2
+      },
+      "duration_ms": 204140,
+      "episodes": 2,
+      "explicit": 1,
+      "forms": {
+        "sale": 2
+      },
+      "industry_n": 1,
+      "layers": {
+        "sell": 2
+      },
+      "masked": 2,
+      "masks": 3,
+      "max_ms": 157610,
+      "median_ms": 102070.0,
+      "min_ms": 46530,
+      "multipart": 0,
+      "muted_ms": 29890,
+      "n": 2,
+      "open_ms": 174250,
+      "open_seller_turns": 44,
+      "parts_count": 2,
+      "positions": {
+        "clear": 2
+      },
+      "possible": 1,
+      "profile_count": 2,
+      "publications": 1,
+      "scopes": {
+        "published": 2
+      },
+      "seller_rows": 2,
+      "seller_turns": 54,
+      "seller_unknown": 0,
+      "sellers": 1,
+      "shape": [
+        {
+          "F": 2
+        },
+        {
+          "F": 2
+        },
+        {
+          "F": 1,
+          "P": 1
+        }
+      ],
+      "speeds": 0,
+      "strict_ms": 138170,
+      "timing_ms": 174250,
+      "voices": {
+        "2": 2
+      }
+    },
+    "combined": {
+      "campaign_unknown": 25,
+      "campaigns": 1,
+      "client_unknown": 36,
+      "components": 7,
+      "directions": {
+        "входящий": 15,
+        "исходящий": 20,
+        "обратный звонок": 1
+      },
+      "duration_ms": 3697630,
+      "episodes": 33,
+      "explicit": 5,
+      "forms": {
+        "brief": 2,
+        "consult": 14,
+        "routing": 8,
+        "sale": 12
+      },
+      "industry_n": 10,
+      "layers": {
+        "probe": 16,
+        "sell": 20
+      },
+      "masked": 34,
+      "masks": 144,
+      "max_ms": 348950,
+      "median_ms": 63200.0,
+      "min_ms": 19150,
+      "multipart": 2,
+      "muted_ms": 869090,
+      "n": 36,
+      "open_ms": 2823140,
+      "open_seller_turns": 546,
+      "parts_count": 38,
+      "positions": {
+        "clear": 36
+      },
+      "possible": 1,
+      "profile_count": 27,
+      "publications": 8,
+      "scopes": {
+        "excerpt": 1,
+        "published": 35
+      },
+      "seller_rows": 36,
+      "seller_turns": 845,
+      "seller_unknown": 16,
+      "sellers": 1,
+      "shape": [
+        {
+          "F": 15,
+          "L": 2,
+          "P": 19
+        },
+        {
+          "F": 19,
+          "P": 17
+        },
+        {
+          "F": 20,
+          "L": 6,
+          "P": 10
+        }
+      ],
+      "speeds": 0,
+      "strict_ms": 1884450,
+      "timing_ms": 2823140,
+      "voices": {
+        "2": 26,
+        "3": 9,
+        "4": 1
+      }
+    },
+    "contact": {
+      "campaign_unknown": 14,
+      "campaigns": 1,
+      "client_unknown": 20,
+      "components": 6,
+      "directions": {
+        "входящий": 10,
+        "исходящий": 10
+      },
+      "duration_ms": 2506950,
+      "episodes": 20,
+      "explicit": 4,
+      "forms": {
+        "consult": 10,
+        "sale": 10
+      },
+      "industry_n": 9,
+      "layers": {
+        "probe": 10,
+        "sell": 10
+      },
+      "masked": 20,
+      "masks": 89,
+      "max_ms": 348950,
+      "median_ms": 103695.0,
+      "min_ms": 37020,
+      "multipart": 2,
+      "muted_ms": 531810,
+      "n": 20,
+      "open_ms": 1975140,
+      "open_seller_turns": 394,
+      "parts_count": 22,
+      "positions": {
+        "clear": 20
+      },
+      "possible": 1,
+      "profile_count": 14,
+      "publications": 7,
+      "scopes": {
+        "published": 20
+      },
+      "seller_rows": 20,
+      "seller_turns": 580,
+      "seller_unknown": 10,
+      "sellers": 1,
+      "shape": [
+        {
+          "F": 8,
+          "P": 12
+        },
+        {
+          "F": 16,
+          "P": 4
+        },
+        {
+          "F": 14,
+          "P": 6
+        }
+      ],
+      "speeds": 0,
+      "strict_ms": 1179480,
+      "timing_ms": 1975140,
+      "voices": {
+        "2": 14,
+        "3": 5,
+        "4": 1
+      }
+    },
+    "contact_probe": {
+      "campaign_unknown": 10,
+      "campaigns": 0,
+      "client_unknown": 10,
+      "components": 5,
+      "directions": {
+        "входящий": 10
+      },
+      "duration_ms": 838410,
+      "episodes": 10,
+      "explicit": 4,
+      "forms": {
+        "consult": 10
+      },
+      "industry_n": 6,
+      "layers": {
+        "probe": 10
+      },
+      "masked": 10,
+      "masks": 36,
+      "max_ms": 251750,
+      "median_ms": 58255.0,
+      "min_ms": 37020,
+      "multipart": 2,
+      "muted_ms": 153300,
+      "n": 10,
+      "open_ms": 685110,
+      "open_seller_turns": 134,
+      "parts_count": 12,
+      "positions": {
+        "clear": 10
+      },
+      "possible": 1,
+      "profile_count": 7,
+      "publications": 5,
+      "scopes": {
+        "published": 10
+      },
+      "seller_rows": 10,
+      "seller_turns": 188,
+      "seller_unknown": 10,
+      "sellers": 0,
+      "shape": [
+        {
+          "F": 4,
+          "P": 6
+        },
+        {
+          "F": 9,
+          "P": 1
+        },
+        {
+          "F": 8,
+          "P": 2
+        }
+      ],
+      "speeds": 0,
+      "strict_ms": 576420,
+      "timing_ms": 685110,
+      "voices": {
+        "2": 7,
+        "3": 3
+      }
+    },
+    "contact_sell": {
+      "campaign_unknown": 4,
+      "campaigns": 1,
+      "client_unknown": 10,
+      "components": 1,
+      "directions": {
+        "исходящий": 10
+      },
+      "duration_ms": 1668540,
+      "episodes": 10,
+      "explicit": 1,
+      "forms": {
+        "sale": 10
+      },
+      "industry_n": 3,
+      "layers": {
+        "sell": 10
+      },
+      "masked": 10,
+      "masks": 53,
+      "max_ms": 348950,
+      "median_ms": 156590.0,
+      "min_ms": 46530,
+      "multipart": 0,
+      "muted_ms": 378510,
+      "n": 10,
+      "open_ms": 1290030,
+      "open_seller_turns": 260,
+      "parts_count": 10,
+      "positions": {
+        "clear": 10
+      },
+      "possible": 1,
+      "profile_count": 8,
+      "publications": 2,
+      "scopes": {
+        "published": 10
+      },
+      "seller_rows": 10,
+      "seller_turns": 392,
+      "seller_unknown": 0,
+      "sellers": 1,
+      "shape": [
+        {
+          "F": 4,
+          "P": 6
+        },
+        {
+          "F": 7,
+          "P": 3
+        },
+        {
+          "F": 6,
+          "P": 4
+        }
+      ],
+      "speeds": 0,
+      "strict_ms": 603060,
+      "timing_ms": 1290030,
+      "voices": {
+        "2": 7,
+        "3": 2,
+        "4": 1
+      }
+    },
+    "core": {
+      "campaign_unknown": 27,
+      "campaigns": 1,
+      "client_unknown": 38,
+      "components": 7,
+      "directions": {
+        "входящий": 15,
+        "исходящий": 22,
+        "обратный звонок": 1
+      },
+      "duration_ms": 3721040,
+      "episodes": 33,
+      "explicit": 5,
+      "forms": {
+        "brief": 2,
+        "consult": 14,
+        "routing": 8,
+        "sale": 12,
+        "service": 2
+      },
+      "industry_n": 10,
+      "layers": {
+        "probe": 16,
+        "sell": 22
+      },
+      "masked": 36,
+      "masks": 148,
+      "max_ms": 348950,
+      "median_ms": 60820.0,
+      "min_ms": 8560,
+      "multipart": 2,
+      "muted_ms": 883560,
+      "n": 38,
+      "open_ms": 2832080,
+      "open_seller_turns": 546,
+      "parts_count": 40,
+      "positions": {
+        "clear": 36,
+        "service": 2
+      },
+      "possible": 1,
+      "profile_count": 28,
+      "publications": 8,
+      "scopes": {
+        "excerpt": 2,
+        "published": 36
+      },
+      "seller_rows": 36,
+      "seller_turns": 845,
+      "seller_unknown": 16,
+      "sellers": 1,
+      "shape": [
+        {
+          "F": 15,
+          "L": 2,
+          "P": 19,
+          "X": 2
+        },
+        {
+          "F": 19,
+          "P": 17,
+          "X": 2
+        },
+        {
+          "F": 20,
+          "L": 6,
+          "P": 10,
+          "X": 2
+        }
+      ],
+      "speeds": 0,
+      "strict_ms": 1884450,
+      "timing_ms": 2832080,
+      "voices": {
+        "2": 28,
+        "3": 9,
+        "4": 1
+      }
+    },
+    "extra": {
+      "campaign_unknown": 10,
+      "campaigns": 1,
+      "client_unknown": 15,
+      "components": 6,
+      "directions": {
+        "входящий": 5,
+        "исходящий": 10
+      },
+      "duration_ms": 906960,
+      "episodes": 14,
+      "explicit": 5,
+      "forms": {
+        "brief": 2,
+        "consult": 3,
+        "routing": 8,
+        "sale": 2
+      },
+      "industry_n": 6,
+      "layers": {
+        "probe": 5,
+        "sell": 10
+      },
+      "masked": 13,
+      "masks": 47,
+      "max_ms": 166840,
+      "median_ms": 42480,
+      "min_ms": 19150,
+      "multipart": 0,
+      "muted_ms": 296750,
+      "n": 15,
+      "open_ms": 610210,
+      "open_seller_turns": 109,
+      "parts_count": 15,
+      "positions": {
+        "clear": 15
+      },
+      "possible": 1,
+      "profile_count": 13,
+      "publications": 7,
+      "scopes": {
+        "excerpt": 1,
+        "published": 14
+      },
+      "seller_rows": 15,
+      "seller_turns": 207,
+      "seller_unknown": 5,
+      "sellers": 1,
+      "shape": [
+        {
+          "F": 7,
+          "L": 2,
+          "P": 6
+        },
+        {
+          "F": 2,
+          "P": 13
+        },
+        {
+          "F": 6,
+          "L": 6,
+          "P": 3
+        }
+      ],
+      "speeds": 0,
+      "strict_ms": 494860,
+      "timing_ms": 610210,
+      "voices": {
+        "2": 11,
+        "3": 4
+      }
+    },
+    "other": {
+      "campaign_unknown": 13,
+      "campaigns": 1,
+      "client_unknown": 16,
+      "components": 6,
+      "directions": {
+        "входящий": 9,
+        "исходящий": 7
+      },
+      "duration_ms": 2153310,
+      "episodes": 16,
+      "explicit": 4,
+      "forms": {
+        "consult": 9,
+        "sale": 7
+      },
+      "industry_n": 8,
+      "layers": {
+        "probe": 9,
+        "sell": 7
+      },
+      "masked": 16,
+      "masks": 81,
+      "max_ms": 348950,
+      "median_ms": 126320.0,
+      "min_ms": 37020,
+      "multipart": 2,
+      "muted_ms": 471990,
+      "n": 16,
+      "open_ms": 1681320,
+      "open_seller_turns": 329,
+      "parts_count": 18,
+      "positions": {
+        "clear": 16
+      },
+      "possible": 1,
+      "profile_count": 11,
+      "publications": 7,
+      "scopes": {
+        "published": 16
+      },
+      "seller_rows": 16,
+      "seller_turns": 494,
+      "seller_unknown": 9,
+      "sellers": 1,
+      "shape": [
+        {
+          "F": 5,
+          "P": 11
+        },
+        {
+          "F": 13,
+          "P": 3
+        },
+        {
+          "F": 11,
+          "P": 5
+        }
+      ],
+      "speeds": 0,
+      "strict_ms": 927390,
+      "timing_ms": 1681320,
+      "voices": {
+        "2": 12,
+        "3": 3,
+        "4": 1
+      }
+    },
+    "other_probe": {
+      "campaign_unknown": 9,
+      "campaigns": 0,
+      "client_unknown": 9,
+      "components": 5,
+      "directions": {
+        "входящий": 9
+      },
+      "duration_ms": 782890,
+      "episodes": 9,
+      "explicit": 4,
+      "forms": {
+        "consult": 9
+      },
+      "industry_n": 5,
+      "layers": {
+        "probe": 9
+      },
+      "masked": 9,
+      "masks": 34,
+      "max_ms": 251750,
+      "median_ms": 60990,
+      "min_ms": 37020,
+      "multipart": 2,
+      "muted_ms": 148140,
+      "n": 9,
+      "open_ms": 634750,
+      "open_seller_turns": 125,
+      "parts_count": 11,
+      "positions": {
+        "clear": 9
+      },
+      "possible": 1,
+      "profile_count": 7,
+      "publications": 5,
+      "scopes": {
+        "published": 9
+      },
+      "seller_rows": 9,
+      "seller_turns": 178,
+      "seller_unknown": 9,
+      "sellers": 0,
+      "shape": [
+        {
+          "F": 3,
+          "P": 6
+        },
+        {
+          "F": 8,
+          "P": 1
+        },
+        {
+          "F": 7,
+          "P": 2
+        }
+      ],
+      "speeds": 0,
+      "strict_ms": 527730,
+      "timing_ms": 634750,
+      "voices": {
+        "2": 7,
+        "3": 2
+      }
+    },
+    "other_sell": {
+      "campaign_unknown": 4,
+      "campaigns": 1,
+      "client_unknown": 7,
+      "components": 1,
+      "directions": {
+        "исходящий": 7
+      },
+      "duration_ms": 1370420,
+      "episodes": 7,
+      "explicit": 1,
+      "forms": {
+        "sale": 7
+      },
+      "industry_n": 3,
+      "layers": {
+        "sell": 7
+      },
+      "masked": 7,
+      "masks": 47,
+      "max_ms": 348950,
+      "median_ms": 160310,
+      "min_ms": 113410,
+      "multipart": 0,
+      "muted_ms": 323850,
+      "n": 7,
+      "open_ms": 1046570,
+      "open_seller_turns": 204,
+      "parts_count": 7,
+      "positions": {
+        "clear": 7
+      },
+      "possible": 1,
+      "profile_count": 5,
+      "publications": 2,
+      "scopes": {
+        "published": 7
+      },
+      "seller_rows": 7,
+      "seller_turns": 316,
+      "seller_unknown": 0,
+      "sellers": 1,
+      "shape": [
+        {
+          "F": 2,
+          "P": 5
+        },
+        {
+          "F": 5,
+          "P": 2
+        },
+        {
+          "F": 4,
+          "P": 3
+        }
+      ],
+      "speeds": 0,
+      "strict_ms": 399660,
+      "timing_ms": 1046570,
+      "voices": {
+        "2": 5,
+        "3": 1,
+        "4": 1
+      }
+    },
+    "pilot": {
+      "campaign_unknown": 13,
+      "campaigns": 1,
+      "client_unknown": 18,
+      "components": 6,
+      "directions": {
+        "входящий": 9,
+        "исходящий": 9
+      },
+      "duration_ms": 2357450,
+      "episodes": 18,
+      "explicit": 4,
+      "forms": {
+        "consult": 9,
+        "sale": 9
+      },
+      "industry_n": 8,
+      "layers": {
+        "probe": 9,
+        "sell": 9
+      },
+      "masked": 18,
+      "masks": 84,
+      "max_ms": 348950,
+      "median_ms": 126320.0,
+      "min_ms": 37020,
+      "multipart": 2,
+      "muted_ms": 501880,
+      "n": 18,
+      "open_ms": 1855570,
+      "open_seller_turns": 373,
+      "parts_count": 20,
+      "positions": {
+        "clear": 18
+      },
+      "possible": 1,
+      "profile_count": 13,
+      "publications": 7,
+      "scopes": {
+        "published": 18
+      },
+      "seller_rows": 18,
+      "seller_turns": 548,
+      "seller_unknown": 9,
+      "sellers": 1,
+      "shape": [
+        {
+          "F": 7,
+          "P": 11
+        },
+        {
+          "F": 15,
+          "P": 3
+        },
+        {
+          "F": 12,
+          "P": 6
+        }
+      ],
+      "speeds": 0,
+      "strict_ms": 1065560,
+      "timing_ms": 1855570,
+      "voices": {
+        "2": 14,
+        "3": 3,
+        "4": 1
+      }
+    },
+    "pilot_probe": {
+      "campaign_unknown": 9,
+      "campaigns": 0,
+      "client_unknown": 9,
+      "components": 5,
+      "directions": {
+        "входящий": 9
+      },
+      "duration_ms": 782890,
+      "episodes": 9,
+      "explicit": 4,
+      "forms": {
+        "consult": 9
+      },
+      "industry_n": 5,
+      "layers": {
+        "probe": 9
+      },
+      "masked": 9,
+      "masks": 34,
+      "max_ms": 251750,
+      "median_ms": 60990,
+      "min_ms": 37020,
+      "multipart": 2,
+      "muted_ms": 148140,
+      "n": 9,
+      "open_ms": 634750,
+      "open_seller_turns": 125,
+      "parts_count": 11,
+      "positions": {
+        "clear": 9
+      },
+      "possible": 1,
+      "profile_count": 7,
+      "publications": 5,
+      "scopes": {
+        "published": 9
+      },
+      "seller_rows": 9,
+      "seller_turns": 178,
+      "seller_unknown": 9,
+      "sellers": 0,
+      "shape": [
+        {
+          "F": 3,
+          "P": 6
+        },
+        {
+          "F": 8,
+          "P": 1
+        },
+        {
+          "F": 7,
+          "P": 2
+        }
+      ],
+      "speeds": 0,
+      "strict_ms": 527730,
+      "timing_ms": 634750,
+      "voices": {
+        "2": 7,
+        "3": 2
+      }
+    },
+    "pilot_sell": {
+      "campaign_unknown": 4,
+      "campaigns": 1,
+      "client_unknown": 9,
+      "components": 1,
+      "directions": {
+        "исходящий": 9
+      },
+      "duration_ms": 1574560,
+      "episodes": 9,
+      "explicit": 1,
+      "forms": {
+        "sale": 9
+      },
+      "industry_n": 3,
+      "layers": {
+        "sell": 9
+      },
+      "masked": 9,
+      "masks": 50,
+      "max_ms": 348950,
+      "median_ms": 157610,
+      "min_ms": 46530,
+      "multipart": 0,
+      "muted_ms": 353740,
+      "n": 9,
+      "open_ms": 1220820,
+      "open_seller_turns": 248,
+      "parts_count": 9,
+      "positions": {
+        "clear": 9
+      },
+      "possible": 1,
+      "profile_count": 7,
+      "publications": 2,
+      "scopes": {
+        "published": 9
+      },
+      "seller_rows": 9,
+      "seller_turns": 370,
+      "seller_unknown": 0,
+      "sellers": 1,
+      "shape": [
+        {
+          "F": 4,
+          "P": 5
+        },
+        {
+          "F": 7,
+          "P": 2
+        },
+        {
+          "F": 5,
+          "P": 4
+        }
+      ],
+      "speeds": 0,
+      "strict_ms": 537830,
+      "timing_ms": 1220820,
+      "voices": {
+        "2": 7,
+        "3": 1,
+        "4": 1
+      }
+    },
+    "probe": {
+      "campaign_unknown": 16,
+      "campaigns": 0,
+      "client_unknown": 16,
+      "components": 6,
+      "directions": {
+        "входящий": 15,
+        "обратный звонок": 1
+      },
+      "duration_ms": 1421070,
+      "episodes": 16,
+      "explicit": 5,
+      "forms": {
+        "brief": 2,
+        "consult": 14
+      },
+      "industry_n": 7,
+      "layers": {
+        "probe": 16
+      },
+      "masked": 15,
+      "masks": 58,
+      "max_ms": 283720,
+      "median_ms": 52520.0,
+      "min_ms": 19150,
+      "multipart": 2,
+      "muted_ms": 267930,
+      "n": 16,
+      "open_ms": 1147740,
+      "open_seller_turns": 212,
+      "parts_count": 18,
+      "positions": {
+        "clear": 16
+      },
+      "possible": 1,
+      "profile_count": 13,
+      "publications": 6,
+      "scopes": {
+        "published": 16
+      },
+      "seller_rows": 16,
+      "seller_turns": 310,
+      "seller_unknown": 16,
+      "sellers": 0,
+      "shape": [
+        {
+          "F": 7,
+          "P": 9
+        },
+        {
+          "F": 11,
+          "P": 5
+        },
+        {
+          "F": 10,
+          "L": 1,
+          "P": 5
+        }
+      ],
+      "speeds": 0,
+      "strict_ms": 1006670,
+      "timing_ms": 1147740,
+      "voices": {
+        "2": 12,
+        "3": 4
+      }
+    },
+    "reserve": {
+      "campaign_unknown": 9,
+      "campaigns": 0,
+      "client_unknown": 9,
+      "components": 4,
+      "directions": {
+        "unknown": 5,
+        "исходящий": 1,
+        "исходящий от менеджера": 2,
+        "обратный звонок по заявке": 1
+      },
+      "duration_ms": 486770,
+      "episodes": 9,
+      "explicit": 4,
+      "forms": {
+        "consult": 2,
+        "followup": 1,
+        "fragment": 5,
+        "routing": 1
+      },
+      "industry_n": 7,
+      "layers": {
+        "reserve": 9
+      },
+      "masked": 6,
+      "masks": 16,
+      "max_ms": 114270,
+      "median_ms": 54740,
+      "min_ms": 12560,
+      "multipart": 3,
+      "muted_ms": 97500,
+      "n": 9,
+      "open_ms": 389270,
+      "open_seller_turns": 69,
+      "parts_count": 17,
+      "positions": {
+        "clear": 7,
+        "source_only": 1,
+        "unknown": 1
+      },
+      "possible": 4,
+      "profile_count": 9,
+      "publications": 4,
+      "scopes": {
+        "excerpt": 4,
+        "excerpt_speed": 2,
+        "published": 3
+      },
+      "seller_rows": 7,
+      "seller_turns": 101,
+      "seller_unknown": 9,
+      "sellers": 0,
+      "shape": [
+        {
+          "F": 1,
+          "L": 2,
+          "P": 1,
+          "U": 5
+        },
+        {
+          "F": 2,
+          "L": 1,
+          "P": 6
+        },
+        {
+          "F": 3,
+          "P": 4,
+          "U": 2
+        }
+      ],
+      "speeds": 3,
+      "strict_ms": 228440,
+      "timing_ms": 262040,
+      "voices": {
+        "2": 7,
+        "3": 1,
+        "4": 1
+      }
+    },
+    "sell": {
+      "campaign_unknown": 11,
+      "campaigns": 1,
+      "client_unknown": 22,
+      "components": 1,
+      "directions": {
+        "исходящий": 22
+      },
+      "duration_ms": 2299970,
+      "episodes": 17,
+      "explicit": 1,
+      "forms": {
+        "routing": 8,
+        "sale": 12,
+        "service": 2
+      },
+      "industry_n": 3,
+      "layers": {
+        "sell": 22
+      },
+      "masked": 21,
+      "masks": 90,
+      "max_ms": 348950,
+      "median_ms": 79695.0,
+      "min_ms": 8560,
+      "multipart": 0,
+      "muted_ms": 615630,
+      "n": 22,
+      "open_ms": 1684340,
+      "open_seller_turns": 334,
+      "parts_count": 22,
+      "positions": {
+        "clear": 20,
+        "service": 2
+      },
+      "possible": 1,
+      "profile_count": 17,
+      "publications": 2,
+      "scopes": {
+        "excerpt": 2,
+        "published": 20
+      },
+      "seller_rows": 20,
+      "seller_turns": 535,
+      "seller_unknown": 0,
+      "sellers": 1,
+      "shape": [
+        {
+          "F": 8,
+          "L": 2,
+          "P": 10,
+          "X": 2
+        },
+        {
+          "F": 8,
+          "P": 12,
+          "X": 2
+        },
+        {
+          "F": 10,
+          "L": 5,
+          "P": 5,
+          "X": 2
+        }
+      ],
+      "speeds": 0,
+      "strict_ms": 877780,
+      "timing_ms": 1684340,
+      "voices": {
+        "2": 16,
+        "3": 5,
+        "4": 1
+      }
+    },
+    "service": {
+      "campaign_unknown": 2,
+      "campaigns": 0,
+      "client_unknown": 2,
+      "components": 1,
+      "directions": {
+        "исходящий": 2
+      },
+      "duration_ms": 23410,
+      "episodes": 1,
+      "explicit": 1,
+      "forms": {
+        "service": 2
+      },
+      "industry_n": 1,
+      "layers": {
+        "sell": 2
+      },
+      "masked": 2,
+      "masks": 4,
+      "max_ms": 14850,
+      "median_ms": 11705.0,
+      "min_ms": 8560,
+      "multipart": 0,
+      "muted_ms": 14470,
+      "n": 2,
+      "open_ms": 8940,
+      "open_seller_turns": null,
+      "parts_count": 2,
+      "positions": {
+        "service": 2
+      },
+      "possible": 1,
+      "profile_count": 1,
+      "publications": 1,
+      "scopes": {
+        "excerpt": 1,
+        "published": 1
+      },
+      "seller_rows": 0,
+      "seller_turns": null,
+      "seller_unknown": 0,
+      "sellers": 1,
+      "shape": [
+        {
+          "X": 2
+        },
+        {
+          "X": 2
+        },
+        {
+          "X": 2
+        }
+      ],
+      "speeds": 0,
+      "strict_ms": 0,
+      "timing_ms": 8940,
+      "voices": {
+        "2": 2
+      }
+    },
+    "short": {
+      "campaign_unknown": 9,
+      "campaigns": 1,
+      "client_unknown": 12,
+      "components": 6,
+      "directions": {
+        "входящий": 6,
+        "исходящий": 6
+      },
+      "duration_ms": 1548240,
+      "episodes": 12,
+      "explicit": 4,
+      "forms": {
+        "consult": 6,
+        "sale": 6
+      },
+      "industry_n": 8,
+      "layers": {
+        "probe": 6,
+        "sell": 6
+      },
+      "masked": 12,
+      "masks": 58,
+      "max_ms": 251750,
+      "median_ms": 129075.0,
+      "min_ms": 42670,
+      "multipart": 2,
+      "muted_ms": 324510,
+      "n": 12,
+      "open_ms": 1223730,
+      "open_seller_turns": 261,
+      "parts_count": 14,
+      "positions": {
+        "clear": 12
+      },
+      "possible": 1,
+      "profile_count": 10,
+      "publications": 7,
+      "scopes": {
+        "published": 12
+      },
+      "seller_rows": 12,
+      "seller_turns": 371,
+      "seller_unknown": 6,
+      "sellers": 1,
+      "shape": [
+        {
+          "F": 6,
+          "P": 6
+        },
+        {
+          "F": 10,
+          "P": 2
+        },
+        {
+          "F": 9,
+          "P": 3
+        }
+      ],
+      "speeds": 0,
+      "strict_ms": 757980,
+      "timing_ms": 1223730,
+      "voices": {
+        "2": 9,
+        "3": 2,
+        "4": 1
+      }
+    },
+    "usable": {
+      "campaign_unknown": 13,
+      "campaigns": 1,
+      "client_unknown": 19,
+      "components": 6,
+      "directions": {
+        "входящий": 9,
+        "исходящий": 10
+      },
+      "duration_ms": 2451430,
+      "episodes": 19,
+      "explicit": 4,
+      "forms": {
+        "consult": 9,
+        "sale": 10
+      },
+      "industry_n": 8,
+      "layers": {
+        "probe": 9,
+        "sell": 10
+      },
+      "masked": 19,
+      "masks": 87,
+      "max_ms": 348950,
+      "median_ms": 113410,
+      "min_ms": 37020,
+      "multipart": 2,
+      "muted_ms": 526650,
+      "n": 19,
+      "open_ms": 1924780,
+      "open_seller_turns": 385,
+      "parts_count": 21,
+      "positions": {
+        "clear": 19
+      },
+      "possible": 1,
+      "profile_count": 14,
+      "publications": 7,
+      "scopes": {
+        "published": 19
+      },
+      "seller_rows": 19,
+      "seller_turns": 570,
+      "seller_unknown": 9,
+      "sellers": 1,
+      "shape": [
+        {
+          "F": 7,
+          "P": 12
+        },
+        {
+          "F": 15,
+          "P": 4
+        },
+        {
+          "F": 13,
+          "P": 6
+        }
+      ],
+      "speeds": 0,
+      "strict_ms": 1130790,
+      "timing_ms": 1924780,
+      "voices": {
+        "2": 14,
+        "3": 4,
+        "4": 1
+      }
+    }
+  },
+  "growth": {
+    "top6_vs20": {
+      "E": 23,
+      "audio_ms": 224250,
+      "count": 6,
+      "diversity": {
+        "E56": 0,
+        "E_free": 11,
+        "cells": 3,
+        "layer_K": 6,
+        "profiles": 4,
+        "sector_K": 9,
+        "sectors": 5
+      },
+      "episodes": 6,
+      "fields": {
+        "K1": 5,
+        "K2": 1,
+        "K3": 6,
+        "K4": 2,
+        "K5": 0,
+        "K6": 0,
+        "K7": 6,
+        "K8": 3,
+        "finish": 3
+      },
+      "new_components": 1,
+      "new_episodes": 6,
+      "new_form_fields": 6,
+      "new_industries": 1,
+      "new_publications": 1,
+      "sell": 2
+    },
+    "vs18": {
+      "E": 61,
+      "audio_ms": 1190680,
+      "count": 16,
+      "diversity": {
+        "E56": 3,
+        "E_free": 29,
+        "cells": 5,
+        "layer_K": 11,
+        "profiles": 10,
+        "sector_K": 15,
+        "sectors": 6
+      },
+      "episodes": 15,
+      "fields": {
+        "K1": 8,
+        "K2": 7,
+        "K3": 16,
+        "K4": 5,
+        "K5": 1,
+        "K6": 2,
+        "K7": 16,
+        "K8": 6,
+        "finish": 5
+      },
+      "new_components": 1,
+      "new_episodes": 14,
+      "new_form_fields": 6,
+      "new_industries": 1,
+      "new_publications": 1,
+      "sell": 10
+    },
+    "vs20": {
+      "E": 61,
+      "audio_ms": 1190680,
+      "count": 16,
+      "diversity": {
+        "E56": 3,
+        "E_free": 29,
+        "cells": 5,
+        "layer_K": 11,
+        "profiles": 10,
+        "sector_K": 15,
+        "sectors": 6
+      },
+      "episodes": 15,
+      "fields": {
+        "K1": 8,
+        "K2": 7,
+        "K3": 16,
+        "K4": 5,
+        "K5": 1,
+        "K6": 2,
+        "K7": 16,
+        "K8": 6,
+        "finish": 5
+      },
+      "new_components": 1,
+      "new_episodes": 13,
+      "new_form_fields": 6,
+      "new_industries": 1,
+      "new_publications": 1,
+      "sell": 10
+    },
+    "vs20_without_hold": {
+      "E": 55,
+      "audio_ms": 906960,
+      "count": 15,
+      "diversity": {
+        "E56": 1,
+        "E_free": 25,
+        "cells": 5,
+        "layer_K": 9,
+        "profiles": 9,
+        "sector_K": 13,
+        "sectors": 6
+      },
+      "episodes": 14,
+      "fields": {
+        "K1": 8,
+        "K2": 6,
+        "K3": 15,
+        "K4": 4,
+        "K5": 0,
+        "K6": 1,
+        "K7": 15,
+        "K8": 6,
+        "finish": 5
+      },
+      "new_components": 1,
+      "new_episodes": 12,
+      "new_form_fields": 6,
+      "new_industries": 1,
+      "new_publications": 1,
+      "sell": 10
+    }
+  },
+  "observable": {
+    "all": {
+      "K": {
+        "E": 202,
+        "L": 10,
+        "N": 58,
+        "P": 82,
+        "U": 8,
+        "X": 16
+      },
+      "K_n": 376,
+      "fields": {
+        "K1": {
+          "E": 17,
+          "E_components": 6,
+          "E_episodes": 17,
+          "E_possible": 2,
+          "L": 4,
+          "N": 0,
+          "P": 19,
+          "U": 5,
+          "X": 2,
+          "n": 47
+        },
+        "K2": {
+          "E": 28,
+          "E_components": 7,
+          "E_episodes": 27,
+          "E_possible": 2,
+          "L": 0,
+          "N": 6,
+          "P": 11,
+          "U": 0,
+          "X": 2,
+          "n": 47
+        },
+        "K3": {
+          "E": 41,
+          "E_components": 10,
+          "E_episodes": 38,
+          "E_possible": 4,
+          "L": 0,
+          "N": 0,
+          "P": 4,
+          "U": 0,
+          "X": 2,
+          "n": 47
+        },
+        "K4": {
+          "E": 25,
+          "E_components": 8,
+          "E_episodes": 25,
+          "E_possible": 3,
+          "L": 1,
+          "N": 4,
+          "P": 14,
+          "U": 1,
+          "X": 2,
+          "n": 47
+        },
+        "K5": {
+          "E": 11,
+          "E_components": 4,
+          "E_episodes": 11,
+          "E_possible": 2,
+          "L": 1,
+          "N": 23,
+          "P": 10,
+          "U": 0,
+          "X": 2,
+          "n": 47
+        },
+        "K6": {
+          "E": 13,
+          "E_components": 5,
+          "E_episodes": 13,
+          "E_possible": 3,
+          "L": 0,
+          "N": 25,
+          "P": 7,
+          "U": 0,
+          "X": 2,
+          "n": 47
+        },
+        "K7": {
+          "E": 43,
+          "E_components": 10,
+          "E_episodes": 40,
+          "E_possible": 4,
+          "L": 0,
+          "N": 0,
+          "P": 2,
+          "U": 0,
+          "X": 2,
+          "n": 47
+        },
+        "K8": {
+          "E": 24,
+          "E_components": 9,
+          "E_episodes": 23,
+          "E_possible": 3,
+          "L": 4,
+          "N": 0,
+          "P": 15,
+          "U": 2,
+          "X": 2,
+          "n": 47
+        },
+        "finish": {
+          "E": 22,
+          "E_components": 9,
+          "E_episodes": 21,
+          "E_possible": 3,
+          "L": 9,
+          "N": 0,
+          "P": 10,
+          "U": 4,
+          "X": 2,
+          "n": 47
+        }
+      },
+      "n": 47
+    },
+    "aspects": {
+      "K": {
+        "E": 61,
+        "L": 5,
+        "N": 33,
+        "P": 28,
+        "U": 1,
+        "X": 0
+      },
+      "K_n": 128,
+      "fields": {
+        "K1": {
+          "E": 8,
+          "E_components": 4,
+          "E_episodes": 8,
+          "E_possible": 1,
+          "L": 2,
+          "N": 0,
+          "P": 6,
+          "U": 0,
+          "X": 0,
+          "n": 16
+        },
+        "K2": {
+          "E": 7,
+          "E_components": 2,
+          "E_episodes": 7,
+          "E_possible": 1,
+          "L": 0,
+          "N": 4,
+          "P": 5,
+          "U": 0,
+          "X": 0,
+          "n": 16
+        },
+        "K3": {
+          "E": 16,
+          "E_components": 6,
+          "E_episodes": 15,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 0,
+          "n": 16
+        },
+        "K4": {
+          "E": 5,
+          "E_components": 4,
+          "E_episodes": 5,
+          "E_possible": 1,
+          "L": 0,
+          "N": 4,
+          "P": 7,
+          "U": 0,
+          "X": 0,
+          "n": 16
+        },
+        "K5": {
+          "E": 1,
+          "E_components": 1,
+          "E_episodes": 1,
+          "E_possible": 1,
+          "L": 0,
+          "N": 12,
+          "P": 3,
+          "U": 0,
+          "X": 0,
+          "n": 16
+        },
+        "K6": {
+          "E": 2,
+          "E_components": 2,
+          "E_episodes": 2,
+          "E_possible": 1,
+          "L": 0,
+          "N": 13,
+          "P": 1,
+          "U": 0,
+          "X": 0,
+          "n": 16
+        },
+        "K7": {
+          "E": 16,
+          "E_components": 6,
+          "E_episodes": 15,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 0,
+          "n": 16
+        },
+        "K8": {
+          "E": 6,
+          "E_components": 3,
+          "E_episodes": 6,
+          "E_possible": 1,
+          "L": 3,
+          "N": 0,
+          "P": 6,
+          "U": 1,
+          "X": 0,
+          "n": 16
+        },
+        "finish": {
+          "E": 5,
+          "E_components": 3,
+          "E_episodes": 5,
+          "E_possible": 1,
+          "L": 8,
+          "N": 0,
+          "P": 3,
+          "U": 0,
+          "X": 0,
+          "n": 16
+        }
+      },
+      "n": 16
+    },
+    "aspects_probe": {
+      "K": {
+        "E": 25,
+        "L": 0,
+        "N": 10,
+        "P": 12,
+        "U": 1,
+        "X": 0
+      },
+      "K_n": 48,
+      "fields": {
+        "K1": {
+          "E": 3,
+          "E_components": 3,
+          "E_episodes": 3,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 3,
+          "U": 0,
+          "X": 0,
+          "n": 6
+        },
+        "K2": {
+          "E": 2,
+          "E_components": 1,
+          "E_episodes": 2,
+          "E_possible": 1,
+          "L": 0,
+          "N": 1,
+          "P": 3,
+          "U": 0,
+          "X": 0,
+          "n": 6
+        },
+        "K3": {
+          "E": 6,
+          "E_components": 5,
+          "E_episodes": 6,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 0,
+          "n": 6
+        },
+        "K4": {
+          "E": 4,
+          "E_components": 3,
+          "E_episodes": 4,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 2,
+          "U": 0,
+          "X": 0,
+          "n": 6
+        },
+        "K5": {
+          "E": 1,
+          "E_components": 1,
+          "E_episodes": 1,
+          "E_possible": 1,
+          "L": 0,
+          "N": 4,
+          "P": 1,
+          "U": 0,
+          "X": 0,
+          "n": 6
+        },
+        "K6": {
+          "E": 1,
+          "E_components": 1,
+          "E_episodes": 1,
+          "E_possible": 1,
+          "L": 0,
+          "N": 5,
+          "P": 0,
+          "U": 0,
+          "X": 0,
+          "n": 6
+        },
+        "K7": {
+          "E": 6,
+          "E_components": 5,
+          "E_episodes": 6,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 0,
+          "n": 6
+        },
+        "K8": {
+          "E": 2,
+          "E_components": 2,
+          "E_episodes": 2,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 3,
+          "U": 1,
+          "X": 0,
+          "n": 6
+        },
+        "finish": {
+          "E": 2,
+          "E_components": 2,
+          "E_episodes": 2,
+          "E_possible": 1,
+          "L": 3,
+          "N": 0,
+          "P": 1,
+          "U": 0,
+          "X": 0,
+          "n": 6
+        }
+      },
+      "n": 6
+    },
+    "aspects_sell": {
+      "K": {
+        "E": 36,
+        "L": 5,
+        "N": 23,
+        "P": 16,
+        "U": 0,
+        "X": 0
+      },
+      "K_n": 80,
+      "fields": {
+        "K1": {
+          "E": 5,
+          "E_components": 1,
+          "E_episodes": 5,
+          "E_possible": 1,
+          "L": 2,
+          "N": 0,
+          "P": 3,
+          "U": 0,
+          "X": 0,
+          "n": 10
+        },
+        "K2": {
+          "E": 5,
+          "E_components": 1,
+          "E_episodes": 5,
+          "E_possible": 1,
+          "L": 0,
+          "N": 3,
+          "P": 2,
+          "U": 0,
+          "X": 0,
+          "n": 10
+        },
+        "K3": {
+          "E": 10,
+          "E_components": 1,
+          "E_episodes": 9,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 0,
+          "n": 10
+        },
+        "K4": {
+          "E": 1,
+          "E_components": 1,
+          "E_episodes": 1,
+          "E_possible": 1,
+          "L": 0,
+          "N": 4,
+          "P": 5,
+          "U": 0,
+          "X": 0,
+          "n": 10
+        },
+        "K5": {
+          "E": 0,
+          "E_components": 0,
+          "E_episodes": 0,
+          "E_possible": 0,
+          "L": 0,
+          "N": 8,
+          "P": 2,
+          "U": 0,
+          "X": 0,
+          "n": 10
+        },
+        "K6": {
+          "E": 1,
+          "E_components": 1,
+          "E_episodes": 1,
+          "E_possible": 1,
+          "L": 0,
+          "N": 8,
+          "P": 1,
+          "U": 0,
+          "X": 0,
+          "n": 10
+        },
+        "K7": {
+          "E": 10,
+          "E_components": 1,
+          "E_episodes": 9,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 0,
+          "n": 10
+        },
+        "K8": {
+          "E": 4,
+          "E_components": 1,
+          "E_episodes": 4,
+          "E_possible": 1,
+          "L": 3,
+          "N": 0,
+          "P": 3,
+          "U": 0,
+          "X": 0,
+          "n": 10
+        },
+        "finish": {
+          "E": 3,
+          "E_components": 1,
+          "E_episodes": 3,
+          "E_possible": 1,
+          "L": 5,
+          "N": 0,
+          "P": 2,
+          "U": 0,
+          "X": 0,
+          "n": 10
+        }
+      },
+      "n": 10
+    },
+    "calibration": {
+      "K": {
+        "E": 14,
+        "L": 0,
+        "N": 0,
+        "P": 2,
+        "U": 0,
+        "X": 0
+      },
+      "K_n": 16,
+      "fields": {
+        "K1": {
+          "E": 2,
+          "E_components": 1,
+          "E_episodes": 2,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 0,
+          "n": 2
+        },
+        "K2": {
+          "E": 2,
+          "E_components": 1,
+          "E_episodes": 2,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 0,
+          "n": 2
+        },
+        "K3": {
+          "E": 2,
+          "E_components": 1,
+          "E_episodes": 2,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 0,
+          "n": 2
+        },
+        "K4": {
+          "E": 2,
+          "E_components": 1,
+          "E_episodes": 2,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 0,
+          "n": 2
+        },
+        "K5": {
+          "E": 1,
+          "E_components": 1,
+          "E_episodes": 1,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 1,
+          "U": 0,
+          "X": 0,
+          "n": 2
+        },
+        "K6": {
+          "E": 2,
+          "E_components": 1,
+          "E_episodes": 2,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 0,
+          "n": 2
+        },
+        "K7": {
+          "E": 2,
+          "E_components": 1,
+          "E_episodes": 2,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 0,
+          "n": 2
+        },
+        "K8": {
+          "E": 1,
+          "E_components": 1,
+          "E_episodes": 1,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 1,
+          "U": 0,
+          "X": 0,
+          "n": 2
+        },
+        "finish": {
+          "E": 1,
+          "E_components": 1,
+          "E_episodes": 1,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 1,
+          "U": 0,
+          "X": 0,
+          "n": 2
+        }
+      },
+      "n": 2
+    },
+    "combined": {
+      "K": {
+        "E": 179,
+        "L": 6,
+        "N": 48,
+        "P": 54,
+        "U": 1,
+        "X": 0
+      },
+      "K_n": 288,
+      "fields": {
+        "K1": {
+          "E": 16,
+          "E_components": 5,
+          "E_episodes": 16,
+          "E_possible": 1,
+          "L": 2,
+          "N": 0,
+          "P": 18,
+          "U": 0,
+          "X": 0,
+          "n": 36
+        },
+        "K2": {
+          "E": 26,
+          "E_components": 6,
+          "E_episodes": 25,
+          "E_possible": 1,
+          "L": 0,
+          "N": 4,
+          "P": 6,
+          "U": 0,
+          "X": 0,
+          "n": 36
+        },
+        "K3": {
+          "E": 36,
+          "E_components": 7,
+          "E_episodes": 33,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 0,
+          "n": 36
+        },
+        "K4": {
+          "E": 23,
+          "E_components": 6,
+          "E_episodes": 23,
+          "E_possible": 1,
+          "L": 0,
+          "N": 4,
+          "P": 9,
+          "U": 0,
+          "X": 0,
+          "n": 36
+        },
+        "K5": {
+          "E": 10,
+          "E_components": 3,
+          "E_episodes": 10,
+          "E_possible": 1,
+          "L": 1,
+          "N": 18,
+          "P": 7,
+          "U": 0,
+          "X": 0,
+          "n": 36
+        },
+        "K6": {
+          "E": 11,
+          "E_components": 3,
+          "E_episodes": 11,
+          "E_possible": 1,
+          "L": 0,
+          "N": 22,
+          "P": 3,
+          "U": 0,
+          "X": 0,
+          "n": 36
+        },
+        "K7": {
+          "E": 36,
+          "E_components": 7,
+          "E_episodes": 33,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 0,
+          "n": 36
+        },
+        "K8": {
+          "E": 21,
+          "E_components": 7,
+          "E_episodes": 20,
+          "E_possible": 1,
+          "L": 3,
+          "N": 0,
+          "P": 11,
+          "U": 1,
+          "X": 0,
+          "n": 36
+        },
+        "finish": {
+          "E": 19,
+          "E_components": 7,
+          "E_episodes": 18,
+          "E_possible": 1,
+          "L": 8,
+          "N": 0,
+          "P": 9,
+          "U": 0,
+          "X": 0,
+          "n": 36
+        }
+      },
+      "n": 36
+    },
+    "contact": {
+      "K": {
+        "E": 118,
+        "L": 1,
+        "N": 15,
+        "P": 26,
+        "U": 0,
+        "X": 0
+      },
+      "K_n": 160,
+      "fields": {
+        "K1": {
+          "E": 8,
+          "E_components": 4,
+          "E_episodes": 8,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 12,
+          "U": 0,
+          "X": 0,
+          "n": 20
+        },
+        "K2": {
+          "E": 19,
+          "E_components": 6,
+          "E_episodes": 19,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 1,
+          "U": 0,
+          "X": 0,
+          "n": 20
+        },
+        "K3": {
+          "E": 20,
+          "E_components": 6,
+          "E_episodes": 20,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 0,
+          "n": 20
+        },
+        "K4": {
+          "E": 18,
+          "E_components": 6,
+          "E_episodes": 18,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 2,
+          "U": 0,
+          "X": 0,
+          "n": 20
+        },
+        "K5": {
+          "E": 9,
+          "E_components": 3,
+          "E_episodes": 9,
+          "E_possible": 1,
+          "L": 1,
+          "N": 6,
+          "P": 4,
+          "U": 0,
+          "X": 0,
+          "n": 20
+        },
+        "K6": {
+          "E": 9,
+          "E_components": 2,
+          "E_episodes": 9,
+          "E_possible": 1,
+          "L": 0,
+          "N": 9,
+          "P": 2,
+          "U": 0,
+          "X": 0,
+          "n": 20
+        },
+        "K7": {
+          "E": 20,
+          "E_components": 6,
+          "E_episodes": 20,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 0,
+          "n": 20
+        },
+        "K8": {
+          "E": 15,
+          "E_components": 6,
+          "E_episodes": 15,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 5,
+          "U": 0,
+          "X": 0,
+          "n": 20
+        },
+        "finish": {
+          "E": 14,
+          "E_components": 6,
+          "E_episodes": 14,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 6,
+          "U": 0,
+          "X": 0,
+          "n": 20
+        }
+      },
+      "n": 20
+    },
+    "contact_probe": {
+      "K": {
+        "E": 55,
+        "L": 1,
+        "N": 15,
+        "P": 9,
+        "U": 0,
+        "X": 0
+      },
+      "K_n": 80,
+      "fields": {
+        "K1": {
+          "E": 4,
+          "E_components": 3,
+          "E_episodes": 4,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 6,
+          "U": 0,
+          "X": 0,
+          "n": 10
+        },
+        "K2": {
+          "E": 9,
+          "E_components": 5,
+          "E_episodes": 9,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 1,
+          "U": 0,
+          "X": 0,
+          "n": 10
+        },
+        "K3": {
+          "E": 10,
+          "E_components": 5,
+          "E_episodes": 10,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 0,
+          "n": 10
+        },
+        "K4": {
+          "E": 10,
+          "E_components": 5,
+          "E_episodes": 10,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 0,
+          "n": 10
+        },
+        "K5": {
+          "E": 2,
+          "E_components": 2,
+          "E_episodes": 2,
+          "E_possible": 1,
+          "L": 1,
+          "N": 6,
+          "P": 1,
+          "U": 0,
+          "X": 0,
+          "n": 10
+        },
+        "K6": {
+          "E": 1,
+          "E_components": 1,
+          "E_episodes": 1,
+          "E_possible": 1,
+          "L": 0,
+          "N": 9,
+          "P": 0,
+          "U": 0,
+          "X": 0,
+          "n": 10
+        },
+        "K7": {
+          "E": 10,
+          "E_components": 5,
+          "E_episodes": 10,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 0,
+          "n": 10
+        },
+        "K8": {
+          "E": 9,
+          "E_components": 5,
+          "E_episodes": 9,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 1,
+          "U": 0,
+          "X": 0,
+          "n": 10
+        },
+        "finish": {
+          "E": 8,
+          "E_components": 5,
+          "E_episodes": 8,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 2,
+          "U": 0,
+          "X": 0,
+          "n": 10
+        }
+      },
+      "n": 10
+    },
+    "contact_sell": {
+      "K": {
+        "E": 63,
+        "L": 0,
+        "N": 0,
+        "P": 17,
+        "U": 0,
+        "X": 0
+      },
+      "K_n": 80,
+      "fields": {
+        "K1": {
+          "E": 4,
+          "E_components": 1,
+          "E_episodes": 4,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 6,
+          "U": 0,
+          "X": 0,
+          "n": 10
+        },
+        "K2": {
+          "E": 10,
+          "E_components": 1,
+          "E_episodes": 10,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 0,
+          "n": 10
+        },
+        "K3": {
+          "E": 10,
+          "E_components": 1,
+          "E_episodes": 10,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 0,
+          "n": 10
+        },
+        "K4": {
+          "E": 8,
+          "E_components": 1,
+          "E_episodes": 8,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 2,
+          "U": 0,
+          "X": 0,
+          "n": 10
+        },
+        "K5": {
+          "E": 7,
+          "E_components": 1,
+          "E_episodes": 7,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 3,
+          "U": 0,
+          "X": 0,
+          "n": 10
+        },
+        "K6": {
+          "E": 8,
+          "E_components": 1,
+          "E_episodes": 8,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 2,
+          "U": 0,
+          "X": 0,
+          "n": 10
+        },
+        "K7": {
+          "E": 10,
+          "E_components": 1,
+          "E_episodes": 10,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 0,
+          "n": 10
+        },
+        "K8": {
+          "E": 6,
+          "E_components": 1,
+          "E_episodes": 6,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 4,
+          "U": 0,
+          "X": 0,
+          "n": 10
+        },
+        "finish": {
+          "E": 6,
+          "E_components": 1,
+          "E_episodes": 6,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 4,
+          "U": 0,
+          "X": 0,
+          "n": 10
+        }
+      },
+      "n": 10
+    },
+    "core": {
+      "K": {
+        "E": 179,
+        "L": 6,
+        "N": 48,
+        "P": 54,
+        "U": 1,
+        "X": 16
+      },
+      "K_n": 304,
+      "fields": {
+        "K1": {
+          "E": 16,
+          "E_components": 5,
+          "E_episodes": 16,
+          "E_possible": 1,
+          "L": 2,
+          "N": 0,
+          "P": 18,
+          "U": 0,
+          "X": 2,
+          "n": 38
+        },
+        "K2": {
+          "E": 26,
+          "E_components": 6,
+          "E_episodes": 25,
+          "E_possible": 1,
+          "L": 0,
+          "N": 4,
+          "P": 6,
+          "U": 0,
+          "X": 2,
+          "n": 38
+        },
+        "K3": {
+          "E": 36,
+          "E_components": 7,
+          "E_episodes": 33,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 2,
+          "n": 38
+        },
+        "K4": {
+          "E": 23,
+          "E_components": 6,
+          "E_episodes": 23,
+          "E_possible": 1,
+          "L": 0,
+          "N": 4,
+          "P": 9,
+          "U": 0,
+          "X": 2,
+          "n": 38
+        },
+        "K5": {
+          "E": 10,
+          "E_components": 3,
+          "E_episodes": 10,
+          "E_possible": 1,
+          "L": 1,
+          "N": 18,
+          "P": 7,
+          "U": 0,
+          "X": 2,
+          "n": 38
+        },
+        "K6": {
+          "E": 11,
+          "E_components": 3,
+          "E_episodes": 11,
+          "E_possible": 1,
+          "L": 0,
+          "N": 22,
+          "P": 3,
+          "U": 0,
+          "X": 2,
+          "n": 38
+        },
+        "K7": {
+          "E": 36,
+          "E_components": 7,
+          "E_episodes": 33,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 2,
+          "n": 38
+        },
+        "K8": {
+          "E": 21,
+          "E_components": 7,
+          "E_episodes": 20,
+          "E_possible": 1,
+          "L": 3,
+          "N": 0,
+          "P": 11,
+          "U": 1,
+          "X": 2,
+          "n": 38
+        },
+        "finish": {
+          "E": 19,
+          "E_components": 7,
+          "E_episodes": 18,
+          "E_possible": 1,
+          "L": 8,
+          "N": 0,
+          "P": 9,
+          "U": 0,
+          "X": 2,
+          "n": 38
+        }
+      },
+      "n": 38
+    },
+    "extra": {
+      "K": {
+        "E": 55,
+        "L": 5,
+        "N": 33,
+        "P": 26,
+        "U": 1,
+        "X": 0
+      },
+      "K_n": 120,
+      "fields": {
+        "K1": {
+          "E": 8,
+          "E_components": 4,
+          "E_episodes": 8,
+          "E_possible": 1,
+          "L": 2,
+          "N": 0,
+          "P": 5,
+          "U": 0,
+          "X": 0,
+          "n": 15
+        },
+        "K2": {
+          "E": 6,
+          "E_components": 2,
+          "E_episodes": 6,
+          "E_possible": 1,
+          "L": 0,
+          "N": 4,
+          "P": 5,
+          "U": 0,
+          "X": 0,
+          "n": 15
+        },
+        "K3": {
+          "E": 15,
+          "E_components": 6,
+          "E_episodes": 14,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 0,
+          "n": 15
+        },
+        "K4": {
+          "E": 4,
+          "E_components": 4,
+          "E_episodes": 4,
+          "E_possible": 1,
+          "L": 0,
+          "N": 4,
+          "P": 7,
+          "U": 0,
+          "X": 0,
+          "n": 15
+        },
+        "K5": {
+          "E": 0,
+          "E_components": 0,
+          "E_episodes": 0,
+          "E_possible": 0,
+          "L": 0,
+          "N": 12,
+          "P": 3,
+          "U": 0,
+          "X": 0,
+          "n": 15
+        },
+        "K6": {
+          "E": 1,
+          "E_components": 1,
+          "E_episodes": 1,
+          "E_possible": 1,
+          "L": 0,
+          "N": 13,
+          "P": 1,
+          "U": 0,
+          "X": 0,
+          "n": 15
+        },
+        "K7": {
+          "E": 15,
+          "E_components": 6,
+          "E_episodes": 14,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 0,
+          "n": 15
+        },
+        "K8": {
+          "E": 6,
+          "E_components": 3,
+          "E_episodes": 6,
+          "E_possible": 1,
+          "L": 3,
+          "N": 0,
+          "P": 5,
+          "U": 1,
+          "X": 0,
+          "n": 15
+        },
+        "finish": {
+          "E": 5,
+          "E_components": 3,
+          "E_episodes": 5,
+          "E_possible": 1,
+          "L": 7,
+          "N": 0,
+          "P": 3,
+          "U": 0,
+          "X": 0,
+          "n": 15
+        }
+      },
+      "n": 15
+    },
+    "other": {
+      "K": {
+        "E": 93,
+        "L": 1,
+        "N": 13,
+        "P": 21,
+        "U": 0,
+        "X": 0
+      },
+      "K_n": 128,
+      "fields": {
+        "K1": {
+          "E": 5,
+          "E_components": 3,
+          "E_episodes": 5,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 11,
+          "U": 0,
+          "X": 0,
+          "n": 16
+        },
+        "K2": {
+          "E": 15,
+          "E_components": 6,
+          "E_episodes": 15,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 1,
+          "U": 0,
+          "X": 0,
+          "n": 16
+        },
+        "K3": {
+          "E": 16,
+          "E_components": 6,
+          "E_episodes": 16,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 0,
+          "n": 16
+        },
+        "K4": {
+          "E": 15,
+          "E_components": 6,
+          "E_episodes": 15,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 1,
+          "U": 0,
+          "X": 0,
+          "n": 16
+        },
+        "K5": {
+          "E": 7,
+          "E_components": 3,
+          "E_episodes": 7,
+          "E_possible": 1,
+          "L": 1,
+          "N": 5,
+          "P": 3,
+          "U": 0,
+          "X": 0,
+          "n": 16
+        },
+        "K6": {
+          "E": 7,
+          "E_components": 2,
+          "E_episodes": 7,
+          "E_possible": 1,
+          "L": 0,
+          "N": 8,
+          "P": 1,
+          "U": 0,
+          "X": 0,
+          "n": 16
+        },
+        "K7": {
+          "E": 16,
+          "E_components": 6,
+          "E_episodes": 16,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 0,
+          "n": 16
+        },
+        "K8": {
+          "E": 12,
+          "E_components": 6,
+          "E_episodes": 12,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 4,
+          "U": 0,
+          "X": 0,
+          "n": 16
+        },
+        "finish": {
+          "E": 11,
+          "E_components": 6,
+          "E_episodes": 11,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 5,
+          "U": 0,
+          "X": 0,
+          "n": 16
+        }
+      },
+      "n": 16
+    },
+    "other_probe": {
+      "K": {
+        "E": 49,
+        "L": 1,
+        "N": 13,
+        "P": 9,
+        "U": 0,
+        "X": 0
+      },
+      "K_n": 72,
+      "fields": {
+        "K1": {
+          "E": 3,
+          "E_components": 2,
+          "E_episodes": 3,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 6,
+          "U": 0,
+          "X": 0,
+          "n": 9
+        },
+        "K2": {
+          "E": 8,
+          "E_components": 5,
+          "E_episodes": 8,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 1,
+          "U": 0,
+          "X": 0,
+          "n": 9
+        },
+        "K3": {
+          "E": 9,
+          "E_components": 5,
+          "E_episodes": 9,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 0,
+          "n": 9
+        },
+        "K4": {
+          "E": 9,
+          "E_components": 5,
+          "E_episodes": 9,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 0,
+          "n": 9
+        },
+        "K5": {
+          "E": 2,
+          "E_components": 2,
+          "E_episodes": 2,
+          "E_possible": 1,
+          "L": 1,
+          "N": 5,
+          "P": 1,
+          "U": 0,
+          "X": 0,
+          "n": 9
+        },
+        "K6": {
+          "E": 1,
+          "E_components": 1,
+          "E_episodes": 1,
+          "E_possible": 1,
+          "L": 0,
+          "N": 8,
+          "P": 0,
+          "U": 0,
+          "X": 0,
+          "n": 9
+        },
+        "K7": {
+          "E": 9,
+          "E_components": 5,
+          "E_episodes": 9,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 0,
+          "n": 9
+        },
+        "K8": {
+          "E": 8,
+          "E_components": 5,
+          "E_episodes": 8,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 1,
+          "U": 0,
+          "X": 0,
+          "n": 9
+        },
+        "finish": {
+          "E": 7,
+          "E_components": 5,
+          "E_episodes": 7,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 2,
+          "U": 0,
+          "X": 0,
+          "n": 9
+        }
+      },
+      "n": 9
+    },
+    "other_sell": {
+      "K": {
+        "E": 44,
+        "L": 0,
+        "N": 0,
+        "P": 12,
+        "U": 0,
+        "X": 0
+      },
+      "K_n": 56,
+      "fields": {
+        "K1": {
+          "E": 2,
+          "E_components": 1,
+          "E_episodes": 2,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 5,
+          "U": 0,
+          "X": 0,
+          "n": 7
+        },
+        "K2": {
+          "E": 7,
+          "E_components": 1,
+          "E_episodes": 7,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 0,
+          "n": 7
+        },
+        "K3": {
+          "E": 7,
+          "E_components": 1,
+          "E_episodes": 7,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 0,
+          "n": 7
+        },
+        "K4": {
+          "E": 6,
+          "E_components": 1,
+          "E_episodes": 6,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 1,
+          "U": 0,
+          "X": 0,
+          "n": 7
+        },
+        "K5": {
+          "E": 5,
+          "E_components": 1,
+          "E_episodes": 5,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 2,
+          "U": 0,
+          "X": 0,
+          "n": 7
+        },
+        "K6": {
+          "E": 6,
+          "E_components": 1,
+          "E_episodes": 6,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 1,
+          "U": 0,
+          "X": 0,
+          "n": 7
+        },
+        "K7": {
+          "E": 7,
+          "E_components": 1,
+          "E_episodes": 7,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 0,
+          "n": 7
+        },
+        "K8": {
+          "E": 4,
+          "E_components": 1,
+          "E_episodes": 4,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 3,
+          "U": 0,
+          "X": 0,
+          "n": 7
+        },
+        "finish": {
+          "E": 4,
+          "E_components": 1,
+          "E_episodes": 4,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 3,
+          "U": 0,
+          "X": 0,
+          "n": 7
+        }
+      },
+      "n": 7
+    },
+    "pilot": {
+      "K": {
+        "E": 107,
+        "L": 1,
+        "N": 13,
+        "P": 23,
+        "U": 0,
+        "X": 0
+      },
+      "K_n": 144,
+      "fields": {
+        "K1": {
+          "E": 7,
+          "E_components": 3,
+          "E_episodes": 7,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 11,
+          "U": 0,
+          "X": 0,
+          "n": 18
+        },
+        "K2": {
+          "E": 17,
+          "E_components": 6,
+          "E_episodes": 17,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 1,
+          "U": 0,
+          "X": 0,
+          "n": 18
+        },
+        "K3": {
+          "E": 18,
+          "E_components": 6,
+          "E_episodes": 18,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 0,
+          "n": 18
+        },
+        "K4": {
+          "E": 17,
+          "E_components": 6,
+          "E_episodes": 17,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 1,
+          "U": 0,
+          "X": 0,
+          "n": 18
+        },
+        "K5": {
+          "E": 8,
+          "E_components": 3,
+          "E_episodes": 8,
+          "E_possible": 1,
+          "L": 1,
+          "N": 5,
+          "P": 4,
+          "U": 0,
+          "X": 0,
+          "n": 18
+        },
+        "K6": {
+          "E": 9,
+          "E_components": 2,
+          "E_episodes": 9,
+          "E_possible": 1,
+          "L": 0,
+          "N": 8,
+          "P": 1,
+          "U": 0,
+          "X": 0,
+          "n": 18
+        },
+        "K7": {
+          "E": 18,
+          "E_components": 6,
+          "E_episodes": 18,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 0,
+          "n": 18
+        },
+        "K8": {
+          "E": 13,
+          "E_components": 6,
+          "E_episodes": 13,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 5,
+          "U": 0,
+          "X": 0,
+          "n": 18
+        },
+        "finish": {
+          "E": 12,
+          "E_components": 6,
+          "E_episodes": 12,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 6,
+          "U": 0,
+          "X": 0,
+          "n": 18
+        }
+      },
+      "n": 18
+    },
+    "pilot_probe": {
+      "K": {
+        "E": 49,
+        "L": 1,
+        "N": 13,
+        "P": 9,
+        "U": 0,
+        "X": 0
+      },
+      "K_n": 72,
+      "fields": {
+        "K1": {
+          "E": 3,
+          "E_components": 2,
+          "E_episodes": 3,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 6,
+          "U": 0,
+          "X": 0,
+          "n": 9
+        },
+        "K2": {
+          "E": 8,
+          "E_components": 5,
+          "E_episodes": 8,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 1,
+          "U": 0,
+          "X": 0,
+          "n": 9
+        },
+        "K3": {
+          "E": 9,
+          "E_components": 5,
+          "E_episodes": 9,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 0,
+          "n": 9
+        },
+        "K4": {
+          "E": 9,
+          "E_components": 5,
+          "E_episodes": 9,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 0,
+          "n": 9
+        },
+        "K5": {
+          "E": 2,
+          "E_components": 2,
+          "E_episodes": 2,
+          "E_possible": 1,
+          "L": 1,
+          "N": 5,
+          "P": 1,
+          "U": 0,
+          "X": 0,
+          "n": 9
+        },
+        "K6": {
+          "E": 1,
+          "E_components": 1,
+          "E_episodes": 1,
+          "E_possible": 1,
+          "L": 0,
+          "N": 8,
+          "P": 0,
+          "U": 0,
+          "X": 0,
+          "n": 9
+        },
+        "K7": {
+          "E": 9,
+          "E_components": 5,
+          "E_episodes": 9,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 0,
+          "n": 9
+        },
+        "K8": {
+          "E": 8,
+          "E_components": 5,
+          "E_episodes": 8,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 1,
+          "U": 0,
+          "X": 0,
+          "n": 9
+        },
+        "finish": {
+          "E": 7,
+          "E_components": 5,
+          "E_episodes": 7,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 2,
+          "U": 0,
+          "X": 0,
+          "n": 9
+        }
+      },
+      "n": 9
+    },
+    "pilot_sell": {
+      "K": {
+        "E": 58,
+        "L": 0,
+        "N": 0,
+        "P": 14,
+        "U": 0,
+        "X": 0
+      },
+      "K_n": 72,
+      "fields": {
+        "K1": {
+          "E": 4,
+          "E_components": 1,
+          "E_episodes": 4,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 5,
+          "U": 0,
+          "X": 0,
+          "n": 9
+        },
+        "K2": {
+          "E": 9,
+          "E_components": 1,
+          "E_episodes": 9,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 0,
+          "n": 9
+        },
+        "K3": {
+          "E": 9,
+          "E_components": 1,
+          "E_episodes": 9,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 0,
+          "n": 9
+        },
+        "K4": {
+          "E": 8,
+          "E_components": 1,
+          "E_episodes": 8,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 1,
+          "U": 0,
+          "X": 0,
+          "n": 9
+        },
+        "K5": {
+          "E": 6,
+          "E_components": 1,
+          "E_episodes": 6,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 3,
+          "U": 0,
+          "X": 0,
+          "n": 9
+        },
+        "K6": {
+          "E": 8,
+          "E_components": 1,
+          "E_episodes": 8,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 1,
+          "U": 0,
+          "X": 0,
+          "n": 9
+        },
+        "K7": {
+          "E": 9,
+          "E_components": 1,
+          "E_episodes": 9,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 0,
+          "n": 9
+        },
+        "K8": {
+          "E": 5,
+          "E_components": 1,
+          "E_episodes": 5,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 4,
+          "U": 0,
+          "X": 0,
+          "n": 9
+        },
+        "finish": {
+          "E": 5,
+          "E_components": 1,
+          "E_episodes": 5,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 4,
+          "U": 0,
+          "X": 0,
+          "n": 9
+        }
+      },
+      "n": 9
+    },
+    "probe": {
+      "K": {
+        "E": 80,
+        "L": 1,
+        "N": 25,
+        "P": 21,
+        "U": 1,
+        "X": 0
+      },
+      "K_n": 128,
+      "fields": {
+        "K1": {
+          "E": 7,
+          "E_components": 4,
+          "E_episodes": 7,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 9,
+          "U": 0,
+          "X": 0,
+          "n": 16
+        },
+        "K2": {
+          "E": 11,
+          "E_components": 5,
+          "E_episodes": 11,
+          "E_possible": 1,
+          "L": 0,
+          "N": 1,
+          "P": 4,
+          "U": 0,
+          "X": 0,
+          "n": 16
+        },
+        "K3": {
+          "E": 16,
+          "E_components": 6,
+          "E_episodes": 16,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 0,
+          "n": 16
+        },
+        "K4": {
+          "E": 14,
+          "E_components": 5,
+          "E_episodes": 14,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 2,
+          "U": 0,
+          "X": 0,
+          "n": 16
+        },
+        "K5": {
+          "E": 3,
+          "E_components": 2,
+          "E_episodes": 3,
+          "E_possible": 1,
+          "L": 1,
+          "N": 10,
+          "P": 2,
+          "U": 0,
+          "X": 0,
+          "n": 16
+        },
+        "K6": {
+          "E": 2,
+          "E_components": 2,
+          "E_episodes": 2,
+          "E_possible": 1,
+          "L": 0,
+          "N": 14,
+          "P": 0,
+          "U": 0,
+          "X": 0,
+          "n": 16
+        },
+        "K7": {
+          "E": 16,
+          "E_components": 6,
+          "E_episodes": 16,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 0,
+          "n": 16
+        },
+        "K8": {
+          "E": 11,
+          "E_components": 6,
+          "E_episodes": 11,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 4,
+          "U": 1,
+          "X": 0,
+          "n": 16
+        },
+        "finish": {
+          "E": 10,
+          "E_components": 6,
+          "E_episodes": 10,
+          "E_possible": 1,
+          "L": 3,
+          "N": 0,
+          "P": 3,
+          "U": 0,
+          "X": 0,
+          "n": 16
+        }
+      },
+      "n": 16
+    },
+    "reserve": {
+      "K": {
+        "E": 23,
+        "L": 4,
+        "N": 10,
+        "P": 28,
+        "U": 7,
+        "X": 0
+      },
+      "K_n": 72,
+      "fields": {
+        "K1": {
+          "E": 1,
+          "E_components": 1,
+          "E_episodes": 1,
+          "E_possible": 1,
+          "L": 2,
+          "N": 0,
+          "P": 1,
+          "U": 5,
+          "X": 0,
+          "n": 9
+        },
+        "K2": {
+          "E": 2,
+          "E_components": 1,
+          "E_episodes": 2,
+          "E_possible": 1,
+          "L": 0,
+          "N": 2,
+          "P": 5,
+          "U": 0,
+          "X": 0,
+          "n": 9
+        },
+        "K3": {
+          "E": 5,
+          "E_components": 4,
+          "E_episodes": 5,
+          "E_possible": 4,
+          "L": 0,
+          "N": 0,
+          "P": 4,
+          "U": 0,
+          "X": 0,
+          "n": 9
+        },
+        "K4": {
+          "E": 2,
+          "E_components": 2,
+          "E_episodes": 2,
+          "E_possible": 2,
+          "L": 1,
+          "N": 0,
+          "P": 5,
+          "U": 1,
+          "X": 0,
+          "n": 9
+        },
+        "K5": {
+          "E": 1,
+          "E_components": 1,
+          "E_episodes": 1,
+          "E_possible": 1,
+          "L": 0,
+          "N": 5,
+          "P": 3,
+          "U": 0,
+          "X": 0,
+          "n": 9
+        },
+        "K6": {
+          "E": 2,
+          "E_components": 2,
+          "E_episodes": 2,
+          "E_possible": 2,
+          "L": 0,
+          "N": 3,
+          "P": 4,
+          "U": 0,
+          "X": 0,
+          "n": 9
+        },
+        "K7": {
+          "E": 7,
+          "E_components": 4,
+          "E_episodes": 7,
+          "E_possible": 4,
+          "L": 0,
+          "N": 0,
+          "P": 2,
+          "U": 0,
+          "X": 0,
+          "n": 9
+        },
+        "K8": {
+          "E": 3,
+          "E_components": 3,
+          "E_episodes": 3,
+          "E_possible": 3,
+          "L": 1,
+          "N": 0,
+          "P": 4,
+          "U": 1,
+          "X": 0,
+          "n": 9
+        },
+        "finish": {
+          "E": 3,
+          "E_components": 3,
+          "E_episodes": 3,
+          "E_possible": 3,
+          "L": 1,
+          "N": 0,
+          "P": 1,
+          "U": 4,
+          "X": 0,
+          "n": 9
+        }
+      },
+      "n": 9
+    },
+    "sell": {
+      "K": {
+        "E": 99,
+        "L": 5,
+        "N": 23,
+        "P": 33,
+        "U": 0,
+        "X": 16
+      },
+      "K_n": 176,
+      "fields": {
+        "K1": {
+          "E": 9,
+          "E_components": 1,
+          "E_episodes": 9,
+          "E_possible": 1,
+          "L": 2,
+          "N": 0,
+          "P": 9,
+          "U": 0,
+          "X": 2,
+          "n": 22
+        },
+        "K2": {
+          "E": 15,
+          "E_components": 1,
+          "E_episodes": 14,
+          "E_possible": 1,
+          "L": 0,
+          "N": 3,
+          "P": 2,
+          "U": 0,
+          "X": 2,
+          "n": 22
+        },
+        "K3": {
+          "E": 20,
+          "E_components": 1,
+          "E_episodes": 17,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 2,
+          "n": 22
+        },
+        "K4": {
+          "E": 9,
+          "E_components": 1,
+          "E_episodes": 9,
+          "E_possible": 1,
+          "L": 0,
+          "N": 4,
+          "P": 7,
+          "U": 0,
+          "X": 2,
+          "n": 22
+        },
+        "K5": {
+          "E": 7,
+          "E_components": 1,
+          "E_episodes": 7,
+          "E_possible": 1,
+          "L": 0,
+          "N": 8,
+          "P": 5,
+          "U": 0,
+          "X": 2,
+          "n": 22
+        },
+        "K6": {
+          "E": 9,
+          "E_components": 1,
+          "E_episodes": 9,
+          "E_possible": 1,
+          "L": 0,
+          "N": 8,
+          "P": 3,
+          "U": 0,
+          "X": 2,
+          "n": 22
+        },
+        "K7": {
+          "E": 20,
+          "E_components": 1,
+          "E_episodes": 17,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 2,
+          "n": 22
+        },
+        "K8": {
+          "E": 10,
+          "E_components": 1,
+          "E_episodes": 9,
+          "E_possible": 1,
+          "L": 3,
+          "N": 0,
+          "P": 7,
+          "U": 0,
+          "X": 2,
+          "n": 22
+        },
+        "finish": {
+          "E": 9,
+          "E_components": 1,
+          "E_episodes": 8,
+          "E_possible": 1,
+          "L": 5,
+          "N": 0,
+          "P": 6,
+          "U": 0,
+          "X": 2,
+          "n": 22
+        }
+      },
+      "n": 22
+    },
+    "service": {
+      "K": {
+        "E": 0,
+        "L": 0,
+        "N": 0,
+        "P": 0,
+        "U": 0,
+        "X": 16
+      },
+      "K_n": 16,
+      "fields": {
+        "K1": {
+          "E": 0,
+          "E_components": 0,
+          "E_episodes": 0,
+          "E_possible": 0,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 2,
+          "n": 2
+        },
+        "K2": {
+          "E": 0,
+          "E_components": 0,
+          "E_episodes": 0,
+          "E_possible": 0,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 2,
+          "n": 2
+        },
+        "K3": {
+          "E": 0,
+          "E_components": 0,
+          "E_episodes": 0,
+          "E_possible": 0,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 2,
+          "n": 2
+        },
+        "K4": {
+          "E": 0,
+          "E_components": 0,
+          "E_episodes": 0,
+          "E_possible": 0,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 2,
+          "n": 2
+        },
+        "K5": {
+          "E": 0,
+          "E_components": 0,
+          "E_episodes": 0,
+          "E_possible": 0,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 2,
+          "n": 2
+        },
+        "K6": {
+          "E": 0,
+          "E_components": 0,
+          "E_episodes": 0,
+          "E_possible": 0,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 2,
+          "n": 2
+        },
+        "K7": {
+          "E": 0,
+          "E_components": 0,
+          "E_episodes": 0,
+          "E_possible": 0,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 2,
+          "n": 2
+        },
+        "K8": {
+          "E": 0,
+          "E_components": 0,
+          "E_episodes": 0,
+          "E_possible": 0,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 2,
+          "n": 2
+        },
+        "finish": {
+          "E": 0,
+          "E_components": 0,
+          "E_episodes": 0,
+          "E_possible": 0,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 2,
+          "n": 2
+        }
+      },
+      "n": 2
+    },
+    "short": {
+      "K": {
+        "E": 76,
+        "L": 0,
+        "N": 8,
+        "P": 12,
+        "U": 0,
+        "X": 0
+      },
+      "K_n": 96,
+      "fields": {
+        "K1": {
+          "E": 6,
+          "E_components": 3,
+          "E_episodes": 6,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 6,
+          "U": 0,
+          "X": 0,
+          "n": 12
+        },
+        "K2": {
+          "E": 12,
+          "E_components": 6,
+          "E_episodes": 12,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 0,
+          "n": 12
+        },
+        "K3": {
+          "E": 12,
+          "E_components": 6,
+          "E_episodes": 12,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 0,
+          "n": 12
+        },
+        "K4": {
+          "E": 12,
+          "E_components": 6,
+          "E_episodes": 12,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 0,
+          "n": 12
+        },
+        "K5": {
+          "E": 6,
+          "E_components": 3,
+          "E_episodes": 6,
+          "E_possible": 1,
+          "L": 0,
+          "N": 3,
+          "P": 3,
+          "U": 0,
+          "X": 0,
+          "n": 12
+        },
+        "K6": {
+          "E": 7,
+          "E_components": 2,
+          "E_episodes": 7,
+          "E_possible": 1,
+          "L": 0,
+          "N": 5,
+          "P": 0,
+          "U": 0,
+          "X": 0,
+          "n": 12
+        },
+        "K7": {
+          "E": 12,
+          "E_components": 6,
+          "E_episodes": 12,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 0,
+          "n": 12
+        },
+        "K8": {
+          "E": 9,
+          "E_components": 6,
+          "E_episodes": 9,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 3,
+          "U": 0,
+          "X": 0,
+          "n": 12
+        },
+        "finish": {
+          "E": 9,
+          "E_components": 6,
+          "E_episodes": 9,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 3,
+          "U": 0,
+          "X": 0,
+          "n": 12
+        }
+      },
+      "n": 12
+    },
+    "usable": {
+      "K": {
+        "E": 112,
+        "L": 1,
+        "N": 13,
+        "P": 26,
+        "U": 0,
+        "X": 0
+      },
+      "K_n": 152,
+      "fields": {
+        "K1": {
+          "E": 7,
+          "E_components": 3,
+          "E_episodes": 7,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 12,
+          "U": 0,
+          "X": 0,
+          "n": 19
+        },
+        "K2": {
+          "E": 18,
+          "E_components": 6,
+          "E_episodes": 18,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 1,
+          "U": 0,
+          "X": 0,
+          "n": 19
+        },
+        "K3": {
+          "E": 19,
+          "E_components": 6,
+          "E_episodes": 19,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 0,
+          "n": 19
+        },
+        "K4": {
+          "E": 17,
+          "E_components": 6,
+          "E_episodes": 17,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 2,
+          "U": 0,
+          "X": 0,
+          "n": 19
+        },
+        "K5": {
+          "E": 9,
+          "E_components": 3,
+          "E_episodes": 9,
+          "E_possible": 1,
+          "L": 1,
+          "N": 5,
+          "P": 4,
+          "U": 0,
+          "X": 0,
+          "n": 19
+        },
+        "K6": {
+          "E": 9,
+          "E_components": 2,
+          "E_episodes": 9,
+          "E_possible": 1,
+          "L": 0,
+          "N": 8,
+          "P": 2,
+          "U": 0,
+          "X": 0,
+          "n": 19
+        },
+        "K7": {
+          "E": 19,
+          "E_components": 6,
+          "E_episodes": 19,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 0,
+          "U": 0,
+          "X": 0,
+          "n": 19
+        },
+        "K8": {
+          "E": 14,
+          "E_components": 6,
+          "E_episodes": 14,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 5,
+          "U": 0,
+          "X": 0,
+          "n": 19
+        },
+        "finish": {
+          "E": 13,
+          "E_components": 6,
+          "E_episodes": 13,
+          "E_possible": 1,
+          "L": 0,
+          "N": 0,
+          "P": 6,
+          "U": 0,
+          "X": 0,
+          "n": 19
+        }
+      },
+      "n": 19
+    }
+  },
+  "prior_sha256": "7b5a5b12a4fc08fa994b9969734914892a47d2d5f21a2cc6cb242c03530acf1d",
+  "rubric_sha256": "b784a3fe72f363b1ab5604811c8002e5c5950a6cd8f7b99235a6278c1ef2b5fc",
+  "scenarios": {
+    "input-4x4": {
+      "all": {
+        "E": 50,
+        "audio_ms": 1168060,
+        "count": 8,
+        "diversity": {
+          "E56": 9,
+          "E_free": 34,
+          "cells": 5,
+          "layer_K": 12,
+          "profiles": 5,
+          "sector_K": 30,
+          "sectors": 7
+        },
+        "episodes": 8,
+        "fields": {
+          "K1": 3,
+          "K2": 8,
+          "K3": 8,
+          "K4": 8,
+          "K5": 4,
+          "K6": 5,
+          "K7": 8,
+          "K8": 6,
+          "finish": 6
+        },
+        "sell": 4
+      },
+      "block": 4,
+      "central_max_ms": 1367604,
+      "central_total_ms": 5203344,
+      "forms": 16,
+      "margin_ms": 432396,
+      "max_audio_ms": 639670,
+      "min_audio_ms": 528390,
+      "ms": [
+        528390,
+        572300,
+        595760,
+        639670
+      ],
+      "other": {
+        "E": 36,
+        "audio_ms": 963920,
+        "count": 6,
+        "diversity": {
+          "E56": 6,
+          "E_free": 24,
+          "cells": 4,
+          "layer_K": 11,
+          "profiles": 3,
+          "sector_K": 24,
+          "sectors": 6
+        },
+        "episodes": 6,
+        "fields": {
+          "K1": 1,
+          "K2": 6,
+          "K3": 6,
+          "K4": 6,
+          "K5": 3,
+          "K6": 3,
+          "K7": 6,
+          "K8": 5,
+          "finish": 5
+        },
+        "sell": 2
+      },
+      "other_forms": 12,
+      "people": 4,
+      "sensitivity": [
+        {
+          "form_min": 1,
+          "max_ms": 999670,
+          "replay_pct": 0,
+          "team_ms": 3776120
+        },
+        {
+          "form_min": 2,
+          "max_ms": 1239670,
+          "replay_pct": 0,
+          "team_ms": 4736120
+        },
+        {
+          "form_min": 3,
+          "max_ms": 1479670,
+          "replay_pct": 0,
+          "team_ms": 5696120
+        },
+        {
+          "form_min": 1,
+          "max_ms": 1127604,
+          "replay_pct": 20,
+          "team_ms": 4243344
+        },
+        {
+          "form_min": 2,
+          "max_ms": 1367604,
+          "replay_pct": 20,
+          "team_ms": 5203344
+        },
+        {
+          "form_min": 3,
+          "max_ms": 1607604,
+          "replay_pct": 20,
+          "team_ms": 6163344
+        },
+        {
+          "form_min": 1,
+          "max_ms": 1319505,
+          "replay_pct": 50,
+          "team_ms": 4944180
+        },
+        {
+          "form_min": 2,
+          "max_ms": 1559505,
+          "replay_pct": 50,
+          "team_ms": 5904180
+        },
+        {
+          "form_min": 3,
+          "max_ms": 1799505,
+          "replay_pct": 50,
+          "team_ms": 6864180
+        }
+      ],
+      "team_audio_ms": 2336120
+    },
+    "input-4x6": {
+      "all": {
+        "E": 69,
+        "audio_ms": 1550220,
+        "count": 12,
+        "diversity": {
+          "E56": 11,
+          "E_free": 45,
+          "cells": 6,
+          "layer_K": 12,
+          "profiles": 9,
+          "sector_K": 34,
+          "sectors": 8
+        },
+        "episodes": 12,
+        "fields": {
+          "K1": 4,
+          "K2": 11,
+          "K3": 12,
+          "K4": 11,
+          "K5": 5,
+          "K6": 6,
+          "K7": 12,
+          "K8": 8,
+          "finish": 7
+        },
+        "sell": 6
+      },
+      "block": 6,
+      "central_max_ms": 1772472,
+      "central_total_ms": 7080528,
+      "forms": 24,
+      "margin_ms": 27528,
+      "max_audio_ms": 777060,
+      "min_audio_ms": 773160,
+      "ms": [
+        773160,
+        773780,
+        776440,
+        777060
+      ],
+      "other": {
+        "E": 55,
+        "audio_ms": 1346080,
+        "count": 10,
+        "diversity": {
+          "E56": 8,
+          "E_free": 35,
+          "cells": 5,
+          "layer_K": 11,
+          "profiles": 7,
+          "sector_K": 32,
+          "sectors": 8
+        },
+        "episodes": 10,
+        "fields": {
+          "K1": 2,
+          "K2": 9,
+          "K3": 10,
+          "K4": 9,
+          "K5": 4,
+          "K6": 4,
+          "K7": 10,
+          "K8": 7,
+          "finish": 6
+        },
+        "sell": 4
+      },
+      "other_forms": 20,
+      "people": 4,
+      "sensitivity": [
+        {
+          "form_min": 1,
+          "max_ms": 1257060,
+          "replay_pct": 0,
+          "team_ms": 5020440
+        },
+        {
+          "form_min": 2,
+          "max_ms": 1617060,
+          "replay_pct": 0,
+          "team_ms": 6460440
+        },
+        {
+          "form_min": 3,
+          "max_ms": 1977060,
+          "replay_pct": 0,
+          "team_ms": 7900440
+        },
+        {
+          "form_min": 1,
+          "max_ms": 1412472,
+          "replay_pct": 20,
+          "team_ms": 5640528
+        },
+        {
+          "form_min": 2,
+          "max_ms": 1772472,
+          "replay_pct": 20,
+          "team_ms": 7080528
+        },
+        {
+          "form_min": 3,
+          "max_ms": 2132472,
+          "replay_pct": 20,
+          "team_ms": 8520528
+        },
+        {
+          "form_min": 1,
+          "max_ms": 1645590,
+          "replay_pct": 50,
+          "team_ms": 6570660
+        },
+        {
+          "form_min": 2,
+          "max_ms": 2005590,
+          "replay_pct": 50,
+          "team_ms": 8010660
+        },
+        {
+          "form_min": 3,
+          "max_ms": 2365590,
+          "replay_pct": 50,
+          "team_ms": 9450660
+        }
+      ],
+      "team_audio_ms": 3100440
+    },
+    "input-5x4": {
+      "all": {
+        "E": 62,
+        "audio_ms": 1342460,
+        "count": 10,
+        "diversity": {
+          "E56": 11,
+          "E_free": 42,
+          "cells": 6,
+          "layer_K": 12,
+          "profiles": 7,
+          "sector_K": 34,
+          "sectors": 8
+        },
+        "episodes": 10,
+        "fields": {
+          "K1": 4,
+          "K2": 10,
+          "K3": 10,
+          "K4": 10,
+          "K5": 5,
+          "K6": 6,
+          "K7": 10,
+          "K8": 7,
+          "finish": 7
+        },
+        "sell": 5
+      },
+      "block": 4,
+      "central_max_ms": 1308132,
+      "central_total_ms": 6221904,
+      "forms": 20,
+      "margin_ms": 491868,
+      "max_audio_ms": 590110,
+      "min_audio_ms": 476160,
+      "ms": [
+        476160,
+        480330,
+        566440,
+        571880,
+        590110
+      ],
+      "other": {
+        "E": 48,
+        "audio_ms": 1138320,
+        "count": 8,
+        "diversity": {
+          "E56": 8,
+          "E_free": 32,
+          "cells": 5,
+          "layer_K": 11,
+          "profiles": 5,
+          "sector_K": 32,
+          "sectors": 8
+        },
+        "episodes": 8,
+        "fields": {
+          "K1": 2,
+          "K2": 8,
+          "K3": 8,
+          "K4": 8,
+          "K5": 4,
+          "K6": 4,
+          "K7": 8,
+          "K8": 6,
+          "finish": 6
+        },
+        "sell": 3
+      },
+      "other_forms": 16,
+      "people": 5,
+      "sensitivity": [
+        {
+          "form_min": 1,
+          "max_ms": 950110,
+          "replay_pct": 0,
+          "team_ms": 4484920
+        },
+        {
+          "form_min": 2,
+          "max_ms": 1190110,
+          "replay_pct": 0,
+          "team_ms": 5684920
+        },
+        {
+          "form_min": 3,
+          "max_ms": 1430110,
+          "replay_pct": 0,
+          "team_ms": 6884920
+        },
+        {
+          "form_min": 1,
+          "max_ms": 1068132,
+          "replay_pct": 20,
+          "team_ms": 5021904
+        },
+        {
+          "form_min": 2,
+          "max_ms": 1308132,
+          "replay_pct": 20,
+          "team_ms": 6221904
+        },
+        {
+          "form_min": 3,
+          "max_ms": 1548132,
+          "replay_pct": 20,
+          "team_ms": 7421904
+        },
+        {
+          "form_min": 1,
+          "max_ms": 1245165,
+          "replay_pct": 50,
+          "team_ms": 5827380
+        },
+        {
+          "form_min": 2,
+          "max_ms": 1485165,
+          "replay_pct": 50,
+          "team_ms": 7027380
+        },
+        {
+          "form_min": 3,
+          "max_ms": 1725165,
+          "replay_pct": 50,
+          "team_ms": 8227380
+        }
+      ],
+      "team_audio_ms": 2684920
+    },
+    "input-5x6": {
+      "all": {
+        "E": 87,
+        "audio_ms": 1935640,
+        "count": 15,
+        "diversity": {
+          "E56": 15,
+          "E_free": 57,
+          "cells": 6,
+          "layer_K": 12,
+          "profiles": 11,
+          "sector_K": 35,
+          "sectors": 8
+        },
+        "episodes": 15,
+        "fields": {
+          "K1": 4,
+          "K2": 14,
+          "K3": 15,
+          "K4": 13,
+          "K5": 8,
+          "K6": 7,
+          "K7": 15,
+          "K8": 11,
+          "finish": 10
+        },
+        "sell": 8
+      },
+      "block": 6,
+      "central_max_ms": 1802532,
+      "central_total_ms": 8845536,
+      "forms": 30,
+      "margin_ms": -2532,
+      "max_audio_ms": 802110,
+      "min_audio_ms": 704380,
+      "ms": [
+        704380,
+        779000,
+        792190,
+        793600,
+        802110
+      ],
+      "other": {
+        "E": 73,
+        "audio_ms": 1731500,
+        "count": 13,
+        "diversity": {
+          "E56": 12,
+          "E_free": 47,
+          "cells": 5,
+          "layer_K": 11,
+          "profiles": 9,
+          "sector_K": 34,
+          "sectors": 8
+        },
+        "episodes": 13,
+        "fields": {
+          "K1": 2,
+          "K2": 12,
+          "K3": 13,
+          "K4": 11,
+          "K5": 7,
+          "K6": 5,
+          "K7": 13,
+          "K8": 10,
+          "finish": 9
+        },
+        "sell": 6
+      },
+      "other_forms": 26,
+      "people": 5,
+      "sensitivity": [
+        {
+          "form_min": 1,
+          "max_ms": 1282110,
+          "replay_pct": 0,
+          "team_ms": 6271280
+        },
+        {
+          "form_min": 2,
+          "max_ms": 1642110,
+          "replay_pct": 0,
+          "team_ms": 8071280
+        },
+        {
+          "form_min": 3,
+          "max_ms": 2002110,
+          "replay_pct": 0,
+          "team_ms": 9871280
+        },
+        {
+          "form_min": 1,
+          "max_ms": 1442532,
+          "replay_pct": 20,
+          "team_ms": 7045536
+        },
+        {
+          "form_min": 2,
+          "max_ms": 1802532,
+          "replay_pct": 20,
+          "team_ms": 8845536
+        },
+        {
+          "form_min": 3,
+          "max_ms": 2162532,
+          "replay_pct": 20,
+          "team_ms": 10645536
+        },
+        {
+          "form_min": 1,
+          "max_ms": 1683165,
+          "replay_pct": 50,
+          "team_ms": 8206920
+        },
+        {
+          "form_min": 2,
+          "max_ms": 2043165,
+          "replay_pct": 50,
+          "team_ms": 10006920
+        },
+        {
+          "form_min": 3,
+          "max_ms": 2403165,
+          "replay_pct": 50,
+          "team_ms": 11806920
+        }
+      ],
+      "team_audio_ms": 3871280
+    },
+    "input-6x4": {
+      "all": {
+        "E": 69,
+        "audio_ms": 1550220,
+        "count": 12,
+        "diversity": {
+          "E56": 11,
+          "E_free": 45,
+          "cells": 6,
+          "layer_K": 12,
+          "profiles": 9,
+          "sector_K": 34,
+          "sectors": 8
+        },
+        "episodes": 12,
+        "fields": {
+          "K1": 4,
+          "K2": 11,
+          "K3": 12,
+          "K4": 11,
+          "K5": 5,
+          "K6": 6,
+          "K7": 12,
+          "K8": 8,
+          "finish": 7
+        },
+        "sell": 6
+      },
+      "block": 4,
+      "central_max_ms": 1306740,
+      "central_total_ms": 7320528,
+      "forms": 24,
+      "margin_ms": 493260,
+      "max_audio_ms": 588950,
+      "min_audio_ms": 475000,
+      "ms": [
+        475000,
+        476160,
+        485110,
+        503340,
+        571880,
+        588950
+      ],
+      "other": {
+        "E": 55,
+        "audio_ms": 1346080,
+        "count": 10,
+        "diversity": {
+          "E56": 8,
+          "E_free": 35,
+          "cells": 5,
+          "layer_K": 11,
+          "profiles": 7,
+          "sector_K": 32,
+          "sectors": 8
+        },
+        "episodes": 10,
+        "fields": {
+          "K1": 2,
+          "K2": 9,
+          "K3": 10,
+          "K4": 9,
+          "K5": 4,
+          "K6": 4,
+          "K7": 10,
+          "K8": 7,
+          "finish": 6
+        },
+        "sell": 4
+      },
+      "other_forms": 20,
+      "people": 6,
+      "sensitivity": [
+        {
+          "form_min": 1,
+          "max_ms": 948950,
+          "replay_pct": 0,
+          "team_ms": 5260440
+        },
+        {
+          "form_min": 2,
+          "max_ms": 1188950,
+          "replay_pct": 0,
+          "team_ms": 6700440
+        },
+        {
+          "form_min": 3,
+          "max_ms": 1428950,
+          "replay_pct": 0,
+          "team_ms": 8140440
+        },
+        {
+          "form_min": 1,
+          "max_ms": 1066740,
+          "replay_pct": 20,
+          "team_ms": 5880528
+        },
+        {
+          "form_min": 2,
+          "max_ms": 1306740,
+          "replay_pct": 20,
+          "team_ms": 7320528
+        },
+        {
+          "form_min": 3,
+          "max_ms": 1546740,
+          "replay_pct": 20,
+          "team_ms": 8760528
+        },
+        {
+          "form_min": 1,
+          "max_ms": 1243425,
+          "replay_pct": 50,
+          "team_ms": 6810660
+        },
+        {
+          "form_min": 2,
+          "max_ms": 1483425,
+          "replay_pct": 50,
+          "team_ms": 8250660
+        },
+        {
+          "form_min": 3,
+          "max_ms": 1723425,
+          "replay_pct": 50,
+          "team_ms": 9690660
+        }
+      ],
+      "team_audio_ms": 3100440
+    },
+    "input-6x6": {
+      "all": {
+        "E": 105,
+        "audio_ms": 2312200,
+        "count": 18,
+        "diversity": {
+          "E56": 16,
+          "E_free": 69,
+          "cells": 6,
+          "layer_K": 12,
+          "profiles": 12,
+          "sector_K": 37,
+          "sectors": 8
+        },
+        "episodes": 18,
+        "fields": {
+          "K1": 6,
+          "K2": 17,
+          "K3": 18,
+          "K4": 16,
+          "K5": 8,
+          "K6": 8,
+          "K7": 18,
+          "K8": 14,
+          "finish": 13
+        },
+        "sell": 9
+      },
+      "block": 6,
+      "central_max_ms": 1789920,
+      "central_total_ms": 10589280,
+      "forms": 36,
+      "margin_ms": 10080,
+      "max_audio_ms": 791600,
+      "min_audio_ms": 736150,
+      "ms": [
+        736150,
+        760280,
+        771130,
+        780790,
+        784450,
+        791600
+      ],
+      "other": {
+        "E": 91,
+        "audio_ms": 2108060,
+        "count": 16,
+        "diversity": {
+          "E56": 13,
+          "E_free": 59,
+          "cells": 5,
+          "layer_K": 12,
+          "profiles": 10,
+          "sector_K": 36,
+          "sectors": 8
+        },
+        "episodes": 16,
+        "fields": {
+          "K1": 4,
+          "K2": 15,
+          "K3": 16,
+          "K4": 14,
+          "K5": 7,
+          "K6": 6,
+          "K7": 16,
+          "K8": 13,
+          "finish": 12
+        },
+        "sell": 7
+      },
+      "other_forms": 32,
+      "people": 6,
+      "sensitivity": [
+        {
+          "form_min": 1,
+          "max_ms": 1271600,
+          "replay_pct": 0,
+          "team_ms": 7504400
+        },
+        {
+          "form_min": 2,
+          "max_ms": 1631600,
+          "replay_pct": 0,
+          "team_ms": 9664400
+        },
+        {
+          "form_min": 3,
+          "max_ms": 1991600,
+          "replay_pct": 0,
+          "team_ms": 11824400
+        },
+        {
+          "form_min": 1,
+          "max_ms": 1429920,
+          "replay_pct": 20,
+          "team_ms": 8429280
+        },
+        {
+          "form_min": 2,
+          "max_ms": 1789920,
+          "replay_pct": 20,
+          "team_ms": 10589280
+        },
+        {
+          "form_min": 3,
+          "max_ms": 2149920,
+          "replay_pct": 20,
+          "team_ms": 12749280
+        },
+        {
+          "form_min": 1,
+          "max_ms": 1667400,
+          "replay_pct": 50,
+          "team_ms": 9816600
+        },
+        {
+          "form_min": 2,
+          "max_ms": 2027400,
+          "replay_pct": 50,
+          "team_ms": 11976600
+        },
+        {
+          "form_min": 3,
+          "max_ms": 2387400,
+          "replay_pct": 50,
+          "team_ms": 14136600
+        }
+      ],
+      "team_audio_ms": 4624400
+    },
+    "v2-4x4": {
+      "all": {
+        "E": 50,
+        "audio_ms": 945020,
+        "count": 8,
+        "diversity": {
+          "E56": 10,
+          "E_free": 34,
+          "cells": 6,
+          "layer_K": 12,
+          "profiles": 7,
+          "sector_K": 26,
+          "sectors": 6
+        },
+        "episodes": 8,
+        "fields": {
+          "K1": 3,
+          "K2": 8,
+          "K3": 8,
+          "K4": 8,
+          "K5": 5,
+          "K6": 5,
+          "K7": 8,
+          "K8": 5,
+          "finish": 5
+        },
+        "sell": 4
+      },
+      "block": 4,
+      "central_max_ms": 1198272,
+      "central_total_ms": 4668048,
+      "forms": 16,
+      "margin_ms": 601728,
+      "max_audio_ms": 498560,
+      "min_audio_ms": 446460,
+      "ms": [
+        446460,
+        464690,
+        480330,
+        498560
+      ],
+      "other": {
+        "E": 36,
+        "audio_ms": 740880,
+        "count": 6,
+        "diversity": {
+          "E56": 7,
+          "E_free": 24,
+          "cells": 5,
+          "layer_K": 11,
+          "profiles": 5,
+          "sector_K": 24,
+          "sectors": 6
+        },
+        "episodes": 6,
+        "fields": {
+          "K1": 1,
+          "K2": 6,
+          "K3": 6,
+          "K4": 6,
+          "K5": 4,
+          "K6": 3,
+          "K7": 6,
+          "K8": 4,
+          "finish": 4
+        },
+        "sell": 2
+      },
+      "other_forms": 12,
+      "people": 4,
+      "sensitivity": [
+        {
+          "form_min": 1,
+          "max_ms": 858560,
+          "replay_pct": 0,
+          "team_ms": 3330040
+        },
+        {
+          "form_min": 2,
+          "max_ms": 1098560,
+          "replay_pct": 0,
+          "team_ms": 4290040
+        },
+        {
+          "form_min": 3,
+          "max_ms": 1338560,
+          "replay_pct": 0,
+          "team_ms": 5250040
+        },
+        {
+          "form_min": 1,
+          "max_ms": 958272,
+          "replay_pct": 20,
+          "team_ms": 3708048
+        },
+        {
+          "form_min": 2,
+          "max_ms": 1198272,
+          "replay_pct": 20,
+          "team_ms": 4668048
+        },
+        {
+          "form_min": 3,
+          "max_ms": 1438272,
+          "replay_pct": 20,
+          "team_ms": 5628048
+        },
+        {
+          "form_min": 1,
+          "max_ms": 1107840,
+          "replay_pct": 50,
+          "team_ms": 4275060
+        },
+        {
+          "form_min": 2,
+          "max_ms": 1347840,
+          "replay_pct": 50,
+          "team_ms": 5235060
+        },
+        {
+          "form_min": 3,
+          "max_ms": 1587840,
+          "replay_pct": 50,
+          "team_ms": 6195060
+        }
+      ],
+      "team_audio_ms": 1890040
+    },
+    "v2-4x6": {
+      "all": {
+        "E": 76,
+        "audio_ms": 1548240,
+        "count": 12,
+        "diversity": {
+          "E56": 13,
+          "E_free": 52,
+          "cells": 6,
+          "layer_K": 12,
+          "profiles": 9,
+          "sector_K": 37,
+          "sectors": 8
+        },
+        "episodes": 12,
+        "fields": {
+          "K1": 6,
+          "K2": 12,
+          "K3": 12,
+          "K4": 12,
+          "K5": 6,
+          "K6": 7,
+          "K7": 12,
+          "K8": 9,
+          "finish": 9
+        },
+        "sell": 6
+      },
+      "block": 6,
+      "central_max_ms": 1771764,
+      "central_total_ms": 7075776,
+      "forms": 24,
+      "margin_ms": 28236,
+      "max_audio_ms": 776470,
+      "min_audio_ms": 771770,
+      "ms": [
+        771770,
+        772260,
+        775980,
+        776470
+      ],
+      "other": {
+        "E": 62,
+        "audio_ms": 1344100,
+        "count": 10,
+        "diversity": {
+          "E56": 10,
+          "E_free": 42,
+          "cells": 5,
+          "layer_K": 12,
+          "profiles": 7,
+          "sector_K": 35,
+          "sectors": 8
+        },
+        "episodes": 10,
+        "fields": {
+          "K1": 4,
+          "K2": 10,
+          "K3": 10,
+          "K4": 10,
+          "K5": 5,
+          "K6": 5,
+          "K7": 10,
+          "K8": 8,
+          "finish": 8
+        },
+        "sell": 4
+      },
+      "other_forms": 20,
+      "people": 4,
+      "sensitivity": [
+        {
+          "form_min": 1,
+          "max_ms": 1256470,
+          "replay_pct": 0,
+          "team_ms": 5016480
+        },
+        {
+          "form_min": 2,
+          "max_ms": 1616470,
+          "replay_pct": 0,
+          "team_ms": 6456480
+        },
+        {
+          "form_min": 3,
+          "max_ms": 1976470,
+          "replay_pct": 0,
+          "team_ms": 7896480
+        },
+        {
+          "form_min": 1,
+          "max_ms": 1411764,
+          "replay_pct": 20,
+          "team_ms": 5635776
+        },
+        {
+          "form_min": 2,
+          "max_ms": 1771764,
+          "replay_pct": 20,
+          "team_ms": 7075776
+        },
+        {
+          "form_min": 3,
+          "max_ms": 2131764,
+          "replay_pct": 20,
+          "team_ms": 8515776
+        },
+        {
+          "form_min": 1,
+          "max_ms": 1644705,
+          "replay_pct": 50,
+          "team_ms": 6564720
+        },
+        {
+          "form_min": 2,
+          "max_ms": 2004705,
+          "replay_pct": 50,
+          "team_ms": 8004720
+        },
+        {
+          "form_min": 3,
+          "max_ms": 2364705,
+          "replay_pct": 50,
+          "team_ms": 9444720
+        }
+      ],
+      "team_audio_ms": 3096480
+    },
+    "v2-5x4": {
+      "all": {
+        "E": 63,
+        "audio_ms": 1161580,
+        "count": 10,
+        "diversity": {
+          "E56": 11,
+          "E_free": 43,
+          "cells": 6,
+          "layer_K": 12,
+          "profiles": 9,
+          "sector_K": 35,
+          "sectors": 8
+        },
+        "episodes": 10,
+        "fields": {
+          "K1": 5,
+          "K2": 10,
+          "K3": 10,
+          "K4": 10,
+          "K5": 5,
+          "K6": 6,
+          "K7": 10,
+          "K8": 7,
+          "finish": 7
+        },
+        "sell": 5
+      },
+      "block": 4,
+      "central_max_ms": 1198272,
+      "central_total_ms": 5787792,
+      "forms": 20,
+      "margin_ms": 601728,
+      "max_audio_ms": 498560,
+      "min_audio_ms": 432210,
+      "ms": [
+        432210,
+        434950,
+        468820,
+        488620,
+        498560
+      ],
+      "other": {
+        "E": 49,
+        "audio_ms": 957440,
+        "count": 8,
+        "diversity": {
+          "E56": 8,
+          "E_free": 33,
+          "cells": 5,
+          "layer_K": 12,
+          "profiles": 7,
+          "sector_K": 33,
+          "sectors": 8
+        },
+        "episodes": 8,
+        "fields": {
+          "K1": 3,
+          "K2": 8,
+          "K3": 8,
+          "K4": 8,
+          "K5": 4,
+          "K6": 4,
+          "K7": 8,
+          "K8": 6,
+          "finish": 6
+        },
+        "sell": 3
+      },
+      "other_forms": 16,
+      "people": 5,
+      "sensitivity": [
+        {
+          "form_min": 1,
+          "max_ms": 858560,
+          "replay_pct": 0,
+          "team_ms": 4123160
+        },
+        {
+          "form_min": 2,
+          "max_ms": 1098560,
+          "replay_pct": 0,
+          "team_ms": 5323160
+        },
+        {
+          "form_min": 3,
+          "max_ms": 1338560,
+          "replay_pct": 0,
+          "team_ms": 6523160
+        },
+        {
+          "form_min": 1,
+          "max_ms": 958272,
+          "replay_pct": 20,
+          "team_ms": 4587792
+        },
+        {
+          "form_min": 2,
+          "max_ms": 1198272,
+          "replay_pct": 20,
+          "team_ms": 5787792
+        },
+        {
+          "form_min": 3,
+          "max_ms": 1438272,
+          "replay_pct": 20,
+          "team_ms": 6987792
+        },
+        {
+          "form_min": 1,
+          "max_ms": 1107840,
+          "replay_pct": 50,
+          "team_ms": 5284740
+        },
+        {
+          "form_min": 2,
+          "max_ms": 1347840,
+          "replay_pct": 50,
+          "team_ms": 6484740
+        },
+        {
+          "form_min": 3,
+          "max_ms": 1587840,
+          "replay_pct": 50,
+          "team_ms": 7684740
+        }
+      ],
+      "team_audio_ms": 2323160
+    },
+    "v2-5x6": {
+      "all": {
+        "E": 90,
+        "audio_ms": 1895230,
+        "count": 15,
+        "diversity": {
+          "E56": 15,
+          "E_free": 60,
+          "cells": 6,
+          "layer_K": 12,
+          "profiles": 11,
+          "sector_K": 37,
+          "sectors": 8
+        },
+        "episodes": 15,
+        "fields": {
+          "K1": 7,
+          "K2": 14,
+          "K3": 15,
+          "K4": 14,
+          "K5": 7,
+          "K6": 8,
+          "K7": 15,
+          "K8": 10,
+          "finish": 9
+        },
+        "sell": 8
+      },
+      "block": 6,
+      "central_max_ms": 1762032,
+      "central_total_ms": 8748552,
+      "forms": 30,
+      "margin_ms": 37968,
+      "max_audio_ms": 768360,
+      "min_audio_ms": 724470,
+      "ms": [
+        724470,
+        762930,
+        767160,
+        767540,
+        768360
+      ],
+      "other": {
+        "E": 76,
+        "audio_ms": 1691090,
+        "count": 13,
+        "diversity": {
+          "E56": 12,
+          "E_free": 50,
+          "cells": 5,
+          "layer_K": 12,
+          "profiles": 9,
+          "sector_K": 36,
+          "sectors": 8
+        },
+        "episodes": 13,
+        "fields": {
+          "K1": 5,
+          "K2": 12,
+          "K3": 13,
+          "K4": 12,
+          "K5": 6,
+          "K6": 6,
+          "K7": 13,
+          "K8": 9,
+          "finish": 8
+        },
+        "sell": 6
+      },
+      "other_forms": 26,
+      "people": 5,
+      "sensitivity": [
+        {
+          "form_min": 1,
+          "max_ms": 1248360,
+          "replay_pct": 0,
+          "team_ms": 6190460
+        },
+        {
+          "form_min": 2,
+          "max_ms": 1608360,
+          "replay_pct": 0,
+          "team_ms": 7990460
+        },
+        {
+          "form_min": 3,
+          "max_ms": 1968360,
+          "replay_pct": 0,
+          "team_ms": 9790460
+        },
+        {
+          "form_min": 1,
+          "max_ms": 1402032,
+          "replay_pct": 20,
+          "team_ms": 6948552
+        },
+        {
+          "form_min": 2,
+          "max_ms": 1762032,
+          "replay_pct": 20,
+          "team_ms": 8748552
+        },
+        {
+          "form_min": 3,
+          "max_ms": 2122032,
+          "replay_pct": 20,
+          "team_ms": 10548552
+        },
+        {
+          "form_min": 1,
+          "max_ms": 1632540,
+          "replay_pct": 50,
+          "team_ms": 8085690
+        },
+        {
+          "form_min": 2,
+          "max_ms": 1992540,
+          "replay_pct": 50,
+          "team_ms": 9885690
+        },
+        {
+          "form_min": 3,
+          "max_ms": 2352540,
+          "replay_pct": 50,
+          "team_ms": 11685690
+        }
+      ],
+      "team_audio_ms": 3790460
+    },
+    "v2-6x4": {
+      "all": {
+        "E": 76,
+        "audio_ms": 1548240,
+        "count": 12,
+        "diversity": {
+          "E56": 13,
+          "E_free": 52,
+          "cells": 6,
+          "layer_K": 12,
+          "profiles": 9,
+          "sector_K": 37,
+          "sectors": 8
+        },
+        "episodes": 12,
+        "fields": {
+          "K1": 6,
+          "K2": 12,
+          "K3": 12,
+          "K4": 12,
+          "K5": 6,
+          "K6": 7,
+          "K7": 12,
+          "K8": 9,
+          "finish": 9
+        },
+        "sell": 6
+      },
+      "block": 4,
+      "central_max_ms": 1227216,
+      "central_total_ms": 7315776,
+      "forms": 24,
+      "margin_ms": 572784,
+      "max_audio_ms": 522680,
+      "min_audio_ms": 508680,
+      "ms": [
+        508680,
+        510980,
+        516880,
+        518560,
+        518700,
+        522680
+      ],
+      "other": {
+        "E": 62,
+        "audio_ms": 1344100,
+        "count": 10,
+        "diversity": {
+          "E56": 10,
+          "E_free": 42,
+          "cells": 5,
+          "layer_K": 12,
+          "profiles": 7,
+          "sector_K": 35,
+          "sectors": 8
+        },
+        "episodes": 10,
+        "fields": {
+          "K1": 4,
+          "K2": 10,
+          "K3": 10,
+          "K4": 10,
+          "K5": 5,
+          "K6": 5,
+          "K7": 10,
+          "K8": 8,
+          "finish": 8
+        },
+        "sell": 4
+      },
+      "other_forms": 20,
+      "people": 6,
+      "sensitivity": [
+        {
+          "form_min": 1,
+          "max_ms": 882680,
+          "replay_pct": 0,
+          "team_ms": 5256480
+        },
+        {
+          "form_min": 2,
+          "max_ms": 1122680,
+          "replay_pct": 0,
+          "team_ms": 6696480
+        },
+        {
+          "form_min": 3,
+          "max_ms": 1362680,
+          "replay_pct": 0,
+          "team_ms": 8136480
+        },
+        {
+          "form_min": 1,
+          "max_ms": 987216,
+          "replay_pct": 20,
+          "team_ms": 5875776
+        },
+        {
+          "form_min": 2,
+          "max_ms": 1227216,
+          "replay_pct": 20,
+          "team_ms": 7315776
+        },
+        {
+          "form_min": 3,
+          "max_ms": 1467216,
+          "replay_pct": 20,
+          "team_ms": 8755776
+        },
+        {
+          "form_min": 1,
+          "max_ms": 1144020,
+          "replay_pct": 50,
+          "team_ms": 6804720
+        },
+        {
+          "form_min": 2,
+          "max_ms": 1384020,
+          "replay_pct": 50,
+          "team_ms": 8244720
+        },
+        {
+          "form_min": 3,
+          "max_ms": 1624020,
+          "replay_pct": 50,
+          "team_ms": 9684720
+        }
+      ],
+      "team_audio_ms": 3096480
+    },
+    "v2-6x6": {
+      "all": {
+        "E": 107,
+        "audio_ms": 2357450,
+        "count": 18,
+        "diversity": {
+          "E56": 17,
+          "E_free": 71,
+          "cells": 6,
+          "layer_K": 12,
+          "profiles": 11,
+          "sector_K": 37,
+          "sectors": 8
+        },
+        "episodes": 18,
+        "fields": {
+          "K1": 7,
+          "K2": 17,
+          "K3": 18,
+          "K4": 17,
+          "K5": 8,
+          "K6": 9,
+          "K7": 18,
+          "K8": 13,
+          "finish": 12
+        },
+        "sell": 9
+      },
+      "block": 6,
+      "central_max_ms": 1784808,
+      "central_total_ms": 10697880,
+      "forms": 36,
+      "margin_ms": 15192,
+      "max_audio_ms": 787340,
+      "min_audio_ms": 784350,
+      "ms": [
+        784350,
+        785060,
+        785760,
+        785850,
+        786540,
+        787340
+      ],
+      "other": {
+        "E": 93,
+        "audio_ms": 2153310,
+        "count": 16,
+        "diversity": {
+          "E56": 14,
+          "E_free": 61,
+          "cells": 5,
+          "layer_K": 12,
+          "profiles": 9,
+          "sector_K": 36,
+          "sectors": 8
+        },
+        "episodes": 16,
+        "fields": {
+          "K1": 5,
+          "K2": 15,
+          "K3": 16,
+          "K4": 15,
+          "K5": 7,
+          "K6": 7,
+          "K7": 16,
+          "K8": 12,
+          "finish": 11
+        },
+        "sell": 7
+      },
+      "other_forms": 32,
+      "people": 6,
+      "sensitivity": [
+        {
+          "form_min": 1,
+          "max_ms": 1267340,
+          "replay_pct": 0,
+          "team_ms": 7594900
+        },
+        {
+          "form_min": 2,
+          "max_ms": 1627340,
+          "replay_pct": 0,
+          "team_ms": 9754900
+        },
+        {
+          "form_min": 3,
+          "max_ms": 1987340,
+          "replay_pct": 0,
+          "team_ms": 11914900
+        },
+        {
+          "form_min": 1,
+          "max_ms": 1424808,
+          "replay_pct": 20,
+          "team_ms": 8537880
+        },
+        {
+          "form_min": 2,
+          "max_ms": 1784808,
+          "replay_pct": 20,
+          "team_ms": 10697880
+        },
+        {
+          "form_min": 3,
+          "max_ms": 2144808,
+          "replay_pct": 20,
+          "team_ms": 12857880
+        },
+        {
+          "form_min": 1,
+          "max_ms": 1661010,
+          "replay_pct": 50,
+          "team_ms": 9952350
+        },
+        {
+          "form_min": 2,
+          "max_ms": 2021010,
+          "replay_pct": 50,
+          "team_ms": 12112350
+        },
+        {
+          "form_min": 3,
+          "max_ms": 2381010,
+          "replay_pct": 50,
+          "team_ms": 14272350
+        }
+      ],
+      "team_audio_ms": 4714900
+    }
+  },
+  "targeted": {
+    "copy": {
+      "clips": 33,
+      "files": 14,
+      "ms": 263120,
+      "unique_ms": 247570
+    },
+    "source": {
+      "clips": 32,
+      "files": 17,
+      "ms": 195050,
+      "unique_ms": 157890
+    }
+  },
+  "v1_checks": 386,
+  "version": "s2-corpus-audit-2"
+}
