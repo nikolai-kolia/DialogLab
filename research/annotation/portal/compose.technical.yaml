@@ -1,0 +1,44 @@
+# Стенд без реальных входов. Уникальное имя проекта задаёт launcher или оператор CLI.
+services:
+  app:
+    build:
+      context: ..
+      dockerfile: portal/Dockerfile
+    environment:
+      PORTAL_HOME: /srv/dialoglab
+      PORTAL_ORIGIN: http://127.0.0.1:8789
+      PORTAL_DEPLOYMENT: local
+      PORTAL_SITE: windows-tech-v1
+      PORTAL_FIXTURE: "1"
+    labels:
+      org.dialoglab.mode: windows-tech-v1
+    ports:
+      - "127.0.0.1:8789:8780"
+    volumes:
+      - technical:/srv/dialoglab
+      - transfer:/srv/transfer
+    healthcheck:
+      test: ["CMD", "python", "-c", "import http.client,json; c=http.client.HTTPConnection('127.0.0.1',8780,timeout=3); c.request('GET','/api/health',headers={'Host':'127.0.0.1:8789'}); r=c.getresponse(); d=json.load(r); exit(0 if r.status==200 and d['ready'] and d['technical'] else 1)"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 5s
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,nodev,size=32m,mode=1777
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: [ALL]
+    pids_limit: 64
+    mem_limit: 384m
+    cpus: 1.0
+    restart: "no"
+    logging:
+      driver: json-file
+      options: {max-size: "2m", max-file: "2"}
+volumes:
+  technical:
+    labels:
+      org.dialoglab.mode: windows-tech-v1
+  transfer:
+    labels:
+      org.dialoglab.mode: windows-tech-v1

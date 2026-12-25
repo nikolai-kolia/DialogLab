@@ -1,0 +1,373 @@
+{
+  "applied_to_previous": 0,
+  "automatic_confirmations": 0,
+  "plans": {
+    "v2-6x4": {
+      "calibration": [
+        "T00",
+        "T01"
+      ],
+      "calibration_ms": 204140,
+      "central_max_ms": 1227216,
+      "contacts": 12,
+      "forms": 24,
+      "margin_ms": 572784,
+      "max_form_at_20pct_ms": 263196.0,
+      "max_replay_at_two_minutes_pct": 129.586,
+      "max_slot_ms": 522680,
+      "mode": "simulation_only",
+      "outside_calibration": 10,
+      "slots": [
+        {
+          "audio_ms": 518560,
+          "central_ms": 1222272,
+          "one_repeat_ms": 1360480,
+          "slot": "E1"
+        },
+        {
+          "audio_ms": 516880,
+          "central_ms": 1220256,
+          "one_repeat_ms": 1368630,
+          "slot": "E2"
+        },
+        {
+          "audio_ms": 510980,
+          "central_ms": 1213176,
+          "one_repeat_ms": 1362730,
+          "slot": "E3"
+        },
+        {
+          "audio_ms": 522680,
+          "central_ms": 1227216,
+          "one_repeat_ms": 1333710,
+          "slot": "E4"
+        },
+        {
+          "audio_ms": 518700,
+          "central_ms": 1222440,
+          "one_repeat_ms": 1329730,
+          "slot": "E5"
+        },
+        {
+          "audio_ms": 508680,
+          "central_ms": 1210416,
+          "one_repeat_ms": 1350600,
+          "slot": "E6"
+        }
+      ],
+      "stress_max_ms": 1368630,
+      "unique_ms": 1548240
+    },
+    "v2-6x6": {
+      "calibration": [
+        "T00",
+        "T01"
+      ],
+      "calibration_ms": 204140,
+      "central_max_ms": 1784808,
+      "contacts": 18,
+      "forms": 36,
+      "margin_ms": 15192,
+      "max_form_at_20pct_ms": 122532.0,
+      "max_replay_at_two_minutes_pct": 21.93,
+      "max_slot_ms": 787340,
+      "mode": "simulation_only",
+      "outside_calibration": 16,
+      "slots": [
+        {
+          "audio_ms": 784350,
+          "central_ms": 1781220,
+          "one_repeat_ms": 1876100,
+          "slot": "E1"
+        },
+        {
+          "audio_ms": 786540,
+          "central_ms": 1783848,
+          "one_repeat_ms": 1878290,
+          "slot": "E2"
+        },
+        {
+          "audio_ms": 785760,
+          "central_ms": 1782912,
+          "one_repeat_ms": 1786070,
+          "slot": "E3"
+        },
+        {
+          "audio_ms": 785060,
+          "central_ms": 1782072,
+          "one_repeat_ms": 1836090,
+          "slot": "E4"
+        },
+        {
+          "audio_ms": 787340,
+          "central_ms": 1784808,
+          "one_repeat_ms": 1976290,
+          "slot": "E5"
+        },
+        {
+          "audio_ms": 785850,
+          "central_ms": 1783020,
+          "one_repeat_ms": 1974800,
+          "slot": "E6"
+        }
+      ],
+      "stress_max_ms": 1976290,
+      "unique_ms": 2357450
+    },
+    "without-T01": {
+      "calibration": [
+        "T00",
+        "T12"
+      ],
+      "calibration_ms": 313180,
+      "central_max_ms": 1280256,
+      "contacts": 12,
+      "forms": 24,
+      "margin_ms": 519744,
+      "max_form_at_20pct_ms": 249936.0,
+      "max_replay_at_two_minutes_pct": 111.685,
+      "max_slot_ms": 566880,
+      "mode": "simulation_only",
+      "outside_calibration": 10,
+      "slots": [
+        {
+          "audio_ms": 530420,
+          "central_ms": 1236504,
+          "one_repeat_ms": 1288030,
+          "slot": "E1"
+        },
+        {
+          "audio_ms": 566880,
+          "central_ms": 1280256,
+          "one_repeat_ms": 1377910,
+          "slot": "E2"
+        },
+        {
+          "audio_ms": 554970,
+          "central_ms": 1265964,
+          "one_repeat_ms": 1406720,
+          "slot": "E3"
+        },
+        {
+          "audio_ms": 553910,
+          "central_ms": 1264692,
+          "one_repeat_ms": 1405660,
+          "slot": "E4"
+        },
+        {
+          "audio_ms": 555550,
+          "central_ms": 1266660,
+          "one_repeat_ms": 1397470,
+          "slot": "E5"
+        },
+        {
+          "audio_ms": 520150,
+          "central_ms": 1224180,
+          "one_repeat_ms": 1362070,
+          "slot": "E6"
+        }
+      ],
+      "stress_max_ms": 1406720,
+      "unique_ms": 1640940
+    }
+  },
+  "previous": {
+    "contacts": 47,
+    "duration_ms": 4207810,
+    "flags": {
+      "K8_lost_to_mask": 4,
+      "end": 19,
+      "finish_lost_to_mask": 9,
+      "finish_or_closing": 20,
+      "joins": 5,
+      "objection": 5,
+      "partial_or_lost_finish": 19,
+      "seller_loss": 26,
+      "seller_relevant": 32,
+      "seller_uncertain": 3,
+      "speed_excluded": 3,
+      "timing_interrupted": 42
+    },
+    "frequency": {
+      "D": 30,
+      "H": 64,
+      "R": 66,
+      "U": 4
+    },
+    "mask_history": {
+      "ignored": 90,
+      "merged": {
+        "count": 164,
+        "overlap_pairs": 0,
+        "union_count": 164,
+        "union_ms": 981060
+      },
+      "raw": 1589,
+      "unique": {
+        "adjacent_pairs": 3,
+        "count": 893,
+        "in_overlap": 868,
+        "overlap_pairs": 2549,
+        "union_count": 164,
+        "union_ms": 981060
+      },
+      "used": {
+        "adjacent_pairs": 9,
+        "count": 1499,
+        "in_overlap": 1479,
+        "overlap_pairs": 7952,
+        "union_count": 164,
+        "union_ms": 981060
+      }
+    },
+    "mask_pct": 23.315216,
+    "masked_ms": 981060,
+    "masks": 164,
+    "option_counts": {
+      "inspect_only": 13,
+      "retain": 8
+    },
+    "prior_availability": {
+      "K1": {
+        "E": 17,
+        "L": 4,
+        "P": 19,
+        "U": 5,
+        "X": 2
+      },
+      "K2": {
+        "E": 28,
+        "N": 6,
+        "P": 11,
+        "X": 2
+      },
+      "K3": {
+        "E": 41,
+        "P": 4,
+        "X": 2
+      },
+      "K4": {
+        "E": 25,
+        "L": 1,
+        "N": 4,
+        "P": 14,
+        "U": 1,
+        "X": 2
+      },
+      "K5": {
+        "E": 11,
+        "L": 1,
+        "N": 23,
+        "P": 10,
+        "X": 2
+      },
+      "K6": {
+        "E": 13,
+        "N": 25,
+        "P": 7,
+        "X": 2
+      },
+      "K7": {
+        "E": 43,
+        "P": 2,
+        "X": 2
+      },
+      "K8": {
+        "E": 24,
+        "L": 4,
+        "P": 15,
+        "U": 2,
+        "X": 2
+      },
+      "finish": {
+        "E": 22,
+        "L": 9,
+        "P": 10,
+        "U": 4,
+        "X": 2
+      }
+    },
+    "priorities": {
+      "высокий": 25,
+      "низкий": 13,
+      "средний": 9
+    },
+    "strict_ms": 2112890,
+    "timing_ms": 3094120
+  },
+  "real_assignments": 0,
+  "real_responses": 0,
+  "schema": "s2-pilot-technical/1",
+  "separate_candidate": {
+    "candidate_pct": 12.787449,
+    "code": "T01",
+    "duration_ms": 46530,
+    "effect": {
+      "after_ms": 5950,
+      "before_ms": 8900,
+      "both_methods_ms": 2340,
+      "heard_windows_ms": 2360,
+      "net_voiced_ms": null,
+      "new_strict_ms": 29280,
+      "old_strict_ms": 27890,
+      "released_signal_ms": 2950,
+      "seller_turn_ms": 2590,
+      "two_turns_ms": 1560
+    },
+    "masks": 1,
+    "old_pct": 19.127445,
+    "prior_alerts": {
+      "ignored_coarse": 0,
+      "merged": {
+        "adjacent_pairs": 0,
+        "count": 1,
+        "in_overlap": 0,
+        "overlap_pairs": 0,
+        "union_count": 1,
+        "union_ms": 8900
+      },
+      "raw_hits": 16,
+      "unique": {
+        "adjacent_pairs": 0,
+        "count": 9,
+        "in_overlap": 9,
+        "overlap_pairs": 33,
+        "union_count": 1,
+        "union_ms": 8900
+      },
+      "used": {
+        "adjacent_pairs": 0,
+        "count": 16,
+        "in_overlap": 16,
+        "overlap_pairs": 112,
+        "union_count": 1,
+        "union_ms": 8900
+      }
+    },
+    "samples": {
+      "actual_changed": 47167,
+      "changed_outside": 0,
+      "eligible_samples": 47200,
+      "first_changed_sample": 656000,
+      "fixed_sensitive_samples": 16000,
+      "last_changed_sample": 703199,
+      "new_mask_samples": 95200,
+      "new_nonzero_under_mask": 0,
+      "new_vs_master_outside": 0,
+      "old_mask_samples": 142400,
+      "old_nonzero_under_mask": 0,
+      "old_vs_master_outside": 0,
+      "removed_time_ms": 0,
+      "sensitive_nonzero": 0,
+      "unchanged_zero_in_delta": 33
+    },
+    "signal": {
+      "band_300_3400_pct": 70.576,
+      "nonzero": 47167,
+      "peak_dbfs": -5.321,
+      "rms_dbfs": -21.472,
+      "samples": 47200
+    },
+    "version": "owner-derived-2-T01-B"
+  }
+}

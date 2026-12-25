@@ -82,6 +82,7 @@ async function request(path, data) {
     setting.headers = {"Content-Type": "application/json"};
     if (session) setting.headers["X-CSRF"] = session.csrf;
     setting.body = JSON.stringify(data);
+    if (path.endsWith("/draft") && document.hidden) setting.keepalive = true;
   }
   let res;
   try { res = await fetch(path, setting); }
@@ -95,8 +96,12 @@ async function request(path, data) {
   return value;
 }
 function leaveView() {
-  if (editor) clearTimeout(editor.timer);
+  const last = editor;
   editor = null;
+  if (last) {
+    clearTimeout(last.timer); clearInterval(last.checkpoint); clearInterval(last.counter);
+    last.audio.pause(); last.audio.removeAttribute("src"); last.audio.load();
+  }
   unsavedDecision = false;
   message("");
   main.replaceChildren();
@@ -104,8 +109,11 @@ function leaveView() {
 }
 async function leaveSafely() {
   if (unsavedDecision && !window.confirm("Выйти без сохранения решения?")) return false;
-  if (editor?.status !== "final" && editor && (editor.dirty || editor.saving)) {
-    await saveDraft(editor);
+  if (editor && editor.status !== "final") {
+    const e=editor;
+    e.audio.pause();
+    if(e.clock.data && !e.clock.data.paused){e.clock.pause();changed(e);}
+    if (e.dirty || e.saving) await saveDraft(e);
   }
   return true;
 }
@@ -145,6 +153,9 @@ function loginPage() {
     finally { submit.disabled = false; }
   };
   main.append(f);
+  request("/api/health").then(result=>{
+    if(result.technical&&main.contains(f))f.prepend(el("div","Учебный стенд · 8 с тишины. Используйте только тестовые коды.","fixture"));
+  }).catch(()=>{});
 }
 async function home() {
   session = await request("/api/me");
@@ -160,6 +171,7 @@ async function tasks() {
   document.title = "DialogLab · Назначения";
   const done = data.tasks.filter(t => t.status === "final").length;
   main.append(header("Мои разговоры", progress(done, data.tasks.length, "Оценено " + done + " из " + data.tasks.length)));
+  main.append(text("Работайте самостоятельно. При раскрытии личных данных остановитесь и сообщите координатору только код и время. Закрыв черновик, вернитесь к нему в этом профиле или войдите с новым кодом."));
   const list = block("task-list");
   list.id = "tasks";
   for (const t of data.tasks) {
@@ -197,7 +209,14 @@ function missing(e) {
   return issues;
 }
 function refresh(e) {
-  const done = 10 - missing(e).length;
+  const issues = new Map(missing(e));
+  const done = 10 - issues.size;
+  for(const k of sections){
+    const value=(k==="outcome"?e.record.outcome:e.record.skills[k]).value;
+    $("value-"+k).textContent=(value || "·")+(issues.has(k)?"":" ✓");
+    $("nav-"+k).classList.toggle("complete",!issues.has(k));
+    $("nav-"+k).title=issues.get(k)||"Заполнено";
+  }
   $("filled").textContent = "Заполнено " + done + " из 10 полей";
   $("field-progress").value = done;
 }
@@ -211,11 +230,11 @@ function changed(e) {
 }
 async function saveDraft(e) {
   clearTimeout(e.timer);
-  if (e.saving) await e.saving;
+  while (e.saving) await e.saving;
   if (!e.dirty || e.status === "final" || e !== editor) return;
   const generation = e.generation;
   $("save-state").textContent = "Сохранение…";
-  e.saving = request(e.url + "/draft", {record: e.record, revision: e.revision}).then(result => {
+  e.saving = request(e.url + "/draft", {record: e.record, revision: e.revision, workspace:capture(e)}).then(result => {
     e.revision = result.revision;
     e.status = result.status;
     e.dirty = generation !== e.generation;
@@ -257,6 +276,7 @@ function evidenceCard(e, key, title, opts, audio) {
   fs.setAttribute("aria-labelledby", "heading-" + key);
   const h = el("h3", title);
   h.id = "heading-" + key;
+  h.tabIndex=-1;
   const content = block("flow", block("score-head", el("strong", isOutcome ? "Итог" : key), h));
   if (isOutcome) {
     const s = select(opts.map(([v, n]) => [v, v + " · " + n]), item.value, "outcome-select");
@@ -285,7 +305,7 @@ function evidenceCard(e, key, title, opts, audio) {
     const list = el("ol");
     list.start = 0;
     for (const v of opts) list.append(el("li", v));
-    detail.append(el("summary", "Якоря шкалы 0–3"), list);
+    detail.append(el("summary", "Якоря шкалы 0–3 и пример"), list, text(illustrations[skillKeys.indexOf(key)]));
     content.append(choices, detail);
   }
   const note = el("textarea");
@@ -293,7 +313,13 @@ function evidenceCard(e, key, title, opts, audio) {
   note.value = item.note;
   note.maxLength = 1000;
   note.oninput = () => { item.note = note.value; changed(e); };
-  content.append(timeFields(key, item, e.duration, () => changed(e), audio), field("Наблюдение или причина пропуска", note));
+  const times = timeFields(key,item,e.duration,()=>changed(e),audio);
+  content.append(times);
+  if(!e.readonly)content.append(block("inline",button("Вставить мой интервал",()=>pasteMark(e,key,item),"insert-mark",key+"-insert")));
+  note.placeholder="Кратко опишите слышимое действие или причину пропуска. Без имён.";
+  note.spellcheck=false;note.autocomplete="off";
+  content.append(field("Наблюдение или причина пропуска", note));
+  if(!e.readonly)content.append(block("actions",button("К незаполненному полю →",()=>nextSection(e),"next-item")));
   fs.append(content);
   return fs;
 }
@@ -301,21 +327,31 @@ async function finalize(e) {
   const issues = missing(e);
   if (issues.length) {
     const [key, why] = issues[0];
+    if(key!=="role")changeSection(e,key,false);
     const dest = $(key === "role" ? "role" : "item-" + key);
     dest.scrollIntoView({block: "center"});
     (dest.querySelector("select,input,textarea") || dest).focus({preventScroll: true});
     throw Error((key === "outcome" ? "Исход" : key === "role" ? "Роль" : key) + " — " + why + ".");
   }
-  if (!window.confirm("Отправить итоговый бланк? Первичные оценки будут зафиксированы.")) return;
+  e.audio.pause();
+  const question=e.technical?"Зафиксировать тестовый ввод на технической тишине?":
+    "Вы прослушали весь контакт и проверили свои ответы? Первичный бланк после отправки останется неизменным.";
+  if (!window.confirm(question)) return;
+  e.clock.transition("pause");
+  capture(e);e.committing=true;
   main.inert = true;
   try {
     await saveDraft(e);
-    const result = await request(e.url + "/final", {record: e.record, revision: e.revision});
+    const result = await request(e.url + "/final", {record: e.record, revision: e.revision, workspace:e.work});
     e.status = result.status;
     e.dirty = false;
     await tasks();
     message("Итоговый бланк принят.");
-  } finally { main.inert = false; }
+  } finally {
+    main.inert = false;
+    e.committing = false;
+    if(e===editor && e.status!=="final")e.clock.transition("retry");
+  }
 }
 async function openTask(id) {
   const url = "/api/tasks/" + encodeURIComponent(id);
@@ -331,35 +367,65 @@ async function openTask(id) {
   audio.id = "audio";
   audio.controls = true;
   audio.preload = "metadata";
+  e.technical=data.package.source==="fixture";
+  if(e.technical)main.append(el("div","Технический стенд · восемь секунд тишины. Проверяется интерфейс. Не вводите личные данные.","fixture"));
+  initTools(e,audio,data);
+  audio.controlsList="nodownload";
   audio.src = "/audio/" + encodeURIComponent(id);
   audio.onerror = () => message("Не удалось воспроизвести запись. Проверьте доступ и подключение.", true);
   const p = progress(0, 10, "");
   p.firstChild.id = "filled";
   p.lastChild.id = "field-progress";
-  const nav = block("nav");
-  for (const k of [...skillKeys, "outcome"]) {
-    const a = el("a", k === "outcome" ? "Исход" : k);
-    a.href = "#item-" + k;
-    nav.append(a);
+  const meta=text("Эпизод "+c.group+" · "+clock(c.duration)+" · рубрика "+data.package.rubric_version);
+  const controls=block("flow",audio);
+  controls.id="audio-tools";
+  if(!e.readonly)controls.append(markers(e));
+  const aside = block("panel player flow", el("h2", "Контакт " + c.contact), meta);
+  if(!e.readonly)aside.append(timerPanel(e));
+  aside.append(controls,p);
+  const form = block("flow form-body");
+  e.formBody=form;
+  if(!e.readonly){
+    form.addEventListener("focusin",()=>e.clock.input(true));
+    form.addEventListener("focusout",()=>e.clock.input(false));
+    form.addEventListener("input",()=>{e.clock.exposed=true;});
   }
-  const aside = block("panel player flow", el("h2", "Контакт " + c.contact), text("Эпизод " + c.group + " · " + clock(c.duration)), audio, p, nav, text("Рубрика " + data.package.rubric_version));
-  const form = block("flow");
-  const role = select(data.package.roles, e.record.role, "role");
+  const role = select(data.package.roles.map(([k,label])=>[k,({first:"Первый голос",other:"Другой голос",unclear:"Не различаю"})[k]||label]),e.record.role,"role");
+  const selectedRole = text("");
+  selectedRole.id = "role-description";
+  const describeRole = () => {
+    selectedRole.textContent=data.package.roles.find(([name])=>name===role.value)?.[1]||"Голоса отсчитываются от начала переговоров.";
+  };
+  describeRole();
   role.disabled = e.status === "final";
-  role.onchange = () => { e.record.role = role.value; changed(e); };
-  form.append(block("panel flow", field("Кто продаёт обсуждаемое предложение?", role), text("Определите голос по предложению в переговорах. При неразличимой роли поставьте ND для K1–K8.")));
-  form.append(el("h2", "Компетенции"), text("Для численной оценки укажите интервал и наблюдаемое действие. NA — не было возможности проявить навык. ND — недостаточно данных. Обоснуйте каждый ответ без персональных данных."));
+  role.onchange = () => { e.record.role = role.value; describeRole(); changed(e); };
+  const roleBox=block("panel role-box flow",field("Кто продаёт обсуждаемое предложение?", role), selectedRole,
+    text("Слушайте контакт целиком при 1×. Определите роль по предложению. При неразличимой роли требуется ND для всех K. Смену голоса поясните с интервалом."));
+  const guide=el("details",null,"rubric-help");
+  guide.append(el("summary","Как обосновать оценку"),text("Для каждого решения нужна своя причина. Для 0–3 и O1–O6 укажите слышимый интервал. Для 0 по упущенной возможности покажите, когда она возникла и что последовало. Не восстанавливайте пропуски по догадке. Оценивайте последнюю различимую позицию по основному предложению. Продажа отдельно не подтверждена."));
+  const grid=matrix(e);
+  grid.append(text("NA · не было возможности. ND · недостаточно данных. Обоснуйте каждый ответ без персональных данных."),guide);
+  form.append(roleBox,grid);
   for (const [k, title, ...anchors] of data.package.skills) form.append(evidenceCard(e, k, title, anchors, audio));
   form.append(evidenceCard(e, "outcome", "Позиция сторон по предложению", data.package.outcomes, audio));
   const status = text(e.status === "final" ? "Бланк зафиксирован." : e.status === "draft" ? "Черновик сохранён · версия " + e.revision : "Новый бланк");
   status.id = "save-state";
+  status.setAttribute("role","status");
   if (e.status !== "final") form.append(block("actions", button("Сохранить черновик", async () => {
     if (e.status === "assigned" && !e.dirty) changed(e);
     await saveDraft(e);
     message("Черновик сохранён.");
   }, "", "save-draft"), button("Отправить оценку", () => finalize(e), "primary", "submit-final")));
-  form.append(status);
+  aside.append(status);
   main.append(block("work", aside, form));
+  if(!e.readonly){reloadMarks(e);e.clock.update();}
+  const mini=block("quick-links",
+    button("Плеер",()=>aside.scrollIntoView({block:"start"}),"","jump-audio"),
+    button("Шкалы",()=>grid.scrollIntoView({block:"start"}),"","jump-grid"),
+    button("К полю",()=>changeSection(e,e.work.section),"","jump-item"));
+  mini.setAttribute("aria-label","Быстрые переходы");
+  main.append(mini);
+  changeSection(e,e.work.section,false);
   refresh(e);
 }
 
@@ -368,9 +434,11 @@ async function admin(invite = null) {
   const data = await request("/api/admin");
   leaveView();
   document.title = "DialogLab · Координация";
+  const timing=el("a","Только время","action");
+  timing.id="timing-export"; timing.href="/api/admin/timing";
   const download = el("a", "Экспорт ответов", "action");
   download.href = "/api/admin/export";
-  main.append(header("Координация", download));
+  main.append(header("Координация", block("actions",timing,download)));
   if (invite) {
     const code = el("code", invite, "invite");
     code.id = "new-invite";

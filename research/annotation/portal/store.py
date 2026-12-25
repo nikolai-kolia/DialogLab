@@ -107,6 +107,8 @@ CREATE INDEX IF NOT EXISTS call_groups ON calls(source,original_group);
 CREATE TABLE IF NOT EXISTS grants(call TEXT NOT NULL REFERENCES calls(id),expert TEXT NOT NULL,expires INTEGER NOT NULL,PRIMARY KEY(call,expert));
 CREATE TABLE IF NOT EXISTS tasks(call TEXT NOT NULL REFERENCES calls(id),expert TEXT NOT NULL REFERENCES people(code),active INTEGER NOT NULL DEFAULT 1,
     revision INTEGER NOT NULL DEFAULT 0,draft TEXT,package BLOB NOT NULL,PRIMARY KEY(call,expert),FOREIGN KEY(call,expert) REFERENCES grants(call,expert));
+CREATE TABLE IF NOT EXISTS workspaces(call TEXT NOT NULL,expert TEXT NOT NULL,payload TEXT NOT NULL,PRIMARY KEY(call,expert),
+    FOREIGN KEY(call,expert) REFERENCES tasks(call,expert));
 CREATE TABLE IF NOT EXISTS primary_forms(call TEXT NOT NULL,expert TEXT NOT NULL,form BLOB NOT NULL,package BLOB NOT NULL,PRIMARY KEY(call,expert),
     FOREIGN KEY(call,expert) REFERENCES tasks(call,expert));
 CREATE TABLE IF NOT EXISTS decisions(call TEXT PRIMARY KEY REFERENCES calls(id), document TEXT NOT NULL);

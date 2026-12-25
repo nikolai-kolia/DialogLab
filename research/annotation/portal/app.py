@@ -12,8 +12,8 @@ from urllib.parse import urlsplit
 from flask import Flask, jsonify, request, send_file
 from werkzeug.exceptions import HTTPException
 
-from . import science, store
-from .store import Problem, audit, check, encoded, get_call, now
+from . import science, store, workspace
+from .store import audit, check, encoded, get_call, now
 
 
 def stamp():
@@ -67,6 +67,9 @@ def create_app():
     static = Path(app.static_folder)
     secure = s.origin.startswith("https://")
     cookie = "__Host-dialoglab" if secure else "dialoglab_session"
+    # Cookies на localhost общие для разных портов. Стенд не меняет сессию исследования.
+    if s.fixture:
+        cookie += "_tech"
     peer_key = secrets.token_bytes(32)
 
     @app.before_request
@@ -119,6 +122,14 @@ def create_app():
     @app.get("/")
     def page():
         return send_file(static / "index.html")
+
+    @app.get("/api/health")
+    def health():
+        with store.transaction(s, write=False) as db:
+            ready = not bool(db.execute("SELECT closed FROM instance").fetchone()[0])
+        return jsonify(service="dialoglab-portal", ready=ready, technical=s.fixture), (
+            200 if ready else 503
+        )
 
     def access(role=None, *, write=False):
         def decorate(fn):
@@ -262,6 +273,7 @@ def create_app():
             record=record,
             revision=row["revision"],
             status=status(row),
+            workspace=workspace.get(db, alias, user["code"]),
         )
 
     @app.get("/audio/<alias>")
@@ -283,7 +295,13 @@ def create_app():
     def save(db, user, alias, action):
         check(action in ("draft", "final"), "Неизвестное действие", 404)
         row = task_for(db, user["code"], alias)
-        data = body("revision", "record")
+        submitted = request.get_json()
+        has_tools = isinstance(submitted, dict) and "workspace" in submitted
+        data = (
+            body("revision", "record", "workspace")
+            if has_tools
+            else body("revision", "record")
+        )
         check(row["form"] is None, "Первичная оценка уже зафиксирована", 409)
         check(
             type(data["revision"]) is int and data["revision"] == row["revision"],
@@ -291,6 +309,14 @@ def create_app():
             409,
         )
         pkg = json.loads(row["package"])
+        workspace.put(
+            db,
+            alias,
+            user["code"],
+            data,
+            round(pkg["calls"][0]["duration"] * 1000),
+            action == "final",
+        )
         if action == "final":
             raw = science.final_form(pkg, data["record"], stamp())
             db.execute(
@@ -494,6 +520,17 @@ def create_app():
         db.execute("INSERT INTO decisions VALUES(?,?)", (alias, encoded(dec)))
         audit(db, user["code"], "decision", alias)
         return jsonify(decision=dec)
+
+    @app.get("/api/admin/timing")
+    @access("coordinator", write=True)
+    def export_timing(db, user):
+        return send_file(
+            workspace.timing_export(db, user["code"]),
+            mimetype="application/zip",
+            as_attachment=True,
+            download_name="DialogLab-timing.zip",
+            etag=False,
+        )
 
     @app.get("/api/admin/export")
     @access("coordinator", write=True)

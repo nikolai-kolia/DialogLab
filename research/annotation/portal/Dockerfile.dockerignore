@@ -9,10 +9,13 @@
 !portal/app.py
 !portal/archive.py
 !portal/store.py
+!portal/workspace.py
+!portal/stand.py
 !portal/manage.py
 !portal/transfer.py
 !portal/science.py
 !portal/static/
 !portal/static/index.html
 !portal/static/app.js
+!portal/static/tools.js
 !portal/static/style.css

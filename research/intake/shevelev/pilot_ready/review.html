@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; media-src blob:; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>DialogLab · Личная проверка копий</title>
+<style>@@CSS@@
+</style>
+</head>
+<body>
+<header><div class="top">
+<div class="brand"><svg aria-hidden="true" viewBox="0 0 42 42" width="36" height="36" fill="none"><rect width="42" height="42" rx="13" fill="#08786f"/><path d="M8 19v4m5-9v14m5-20v26m6-21v16m5-13v10m5-7v4" stroke="white" stroke-width="2.7" stroke-linecap="round"/></svg>DialogLab <span>Личная проверка</span></div>
+<div class="actions"><button id="load">Импорт JSON</button><button class="main" id="save">Скачать ответы ↓</button></div>
+</div></header>
+<noscript>Нужен JavaScript. Откройте извлечённый файл в Chrome или Edge.</noscript>
+<main>
+<div class="notice" role="status" id="message">Проверяю манифест…</div>
+<aside>
+  <div class="panel">
+  <label class="tag" for="scope">Очередь владельца</label>
+  <select id="scope"><option value="now">Сейчас · первая пара</option><option value="short">Позже · ещё 10</option><option value="more">Расширение · ещё 6</option><option value="past">История · A и T00</option></select>
+  <div id="count"></div><progress id="done" value="0" max="1"></progress>
+  <div id="list"></div>
+  <p class="muted" id="estimate"></p>
+  </div>
+  <details class="panel" id="history"><summary>Уже прослушано</summary>
+   <div id="historyInfo"></div><p>Локальная проба по FLAC и полное прослушивание новой WAV-копии учитываются отдельно. История только для чтения.</p>
+   <button id="past">Сравнить с прежними</button>
+  </details>
+  <details class="panel" id="help"><summary>Как закончить проверку</summary>
+    <ol><li>В наушниках прослушайте всю выбранную копию. Сравнение краёв необязательно.</li>
+    <li>Запишите ответы. При неясном голосе или потере смысла выберите неопределённость. Не цитируйте личные данные.</li>
+    <li>Скачайте JSON до закрытия страницы и сохраните вторую копию отдельно. Восстановление доступно через импорт.</li>
+    <li>Сверьте в отдельной установке OwnerQC семь шагов на одной ревизии. Для выдачи нужны основания, получатели, установка и сроки.</li></ol>
+    <p>Плеер, ответы и прогресс не выдают допуск. Не отправляйте эту папку, звук или заметки экспертам.</p>
+  </details>
+  <button id="add">Подключить ещё 6 или WAV</button>
+  <p class="muted">Файл открыт локально. Отправки в сеть нет. Сохраняйте папку вне облачной синхронизации.</p>
+</aside>
+<section id="review">
+  <article class="panel" id="player">
+    <div class="row"><span id="status" class="tag">Личная копия</span><span class="badge" id="integrity">Сверка…</span></div>
+    <h1 id="title">Загрузка записи</h1>
+    <p id="prompt"></p>
+    <div class="versions" id="compare"><button id="vB">Б · новая</button><button id="vA">А · прежняя</button></div>
+    <div id="track">
+      <canvas id="wave" role="img" aria-label="Сигнал. Серые участки заглушены, тёплым цветом выделена зона проверки"></canvas>
+      <input type="range" min="0" value="0" step="1" id="seek" aria-label="Перемотка в миллисекундах">
+    </div>
+    <div class="legend"><span id="mask"></span><span id="check"></span></div>
+    <div class="row controls">
+     <button id="play" class="main" aria-label="Воспроизведение или пауза">▶ Слушать</button>
+     <button id="back" aria-label="Назад на три секунды">−3 с</button>
+     <output id="time">00:00,00 / 00:00,00</output>
+     <select id="rate" aria-label="Скорость"><option value=".65">0,65×</option><option value=".8">0,8×</option><option value="1" selected>1×</option><option value="1.25">1,25×</option></select>
+    </div>
+    <div class="actions listen"><button id="whole">С начала целиком</button><button id="spot">Только фрагмент</button><button id="context">С контекстом</button><button id="audioFile">WAV ↓</button></div>
+    <p id="mode" class="muted"></p><audio id="audio" preload="auto"></audio>
+    <details><summary>Версия и контрольная сумма</summary><p id="hash"></p></details>
+  </article>
+  <article class="panel" id="answers">
+    <div class="row"><h2>Ваши заметки</h2><span class="muted" id="saved"></span></div>
+    <div class="caution" id="warn"></div>
+    <div id="questions"></div>
+    <label class="full"><input type="checkbox" id="listenAll"><span id="explicit"></span></label>
+    <label for="comment" class="label">Комментарий <span class="muted">· необязательно</span></label>
+    <textarea id="comment" maxlength="1000" rows="2" placeholder="Например, укажите время сомнения. Без имён и цитат."></textarea>
+    <div class="row tail"><span id="decision" role="status"></span><button class="main" id="next">Далее</button></div>
+  </article>
+  <article class="panel" id="readOnly" hidden>Историческая запись. Новых вопросов по этой версии нет. <button id="goNow">К новой Б</button></article>
+</section>
+</main>
+<dialog id="conflict">
+<h2>Две версии заметок</h2><p id="diff"></p>
+<p>Импорт заменит только перечисленные карточки. Скачайте свою версию, если хотите сохранить обе.</p>
+<div class="actions"><button id="cancel">Отмена</button><button id="oldSave">Скачать текущие</button><button id="apply">Заменить указанные</button></div>
+</dialog>
+<input type="file" id="json" accept=".json,application/json" hidden>
+<input type="file" id="files" accept=".dlm,.wav" multiple hidden>
+<script type="application/json" id="meta">@@QUEUE@@</script>
+<script type="application/json" id="sounds">@@SOUND@@</script>
+<script>const MANIFEST="@@ID@@";
+@@APP@@
+</script>
+</body></html>

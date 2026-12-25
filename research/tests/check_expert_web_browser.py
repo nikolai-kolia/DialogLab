@@ -25,6 +25,8 @@ def fits(page):
 
 
 def fill(page, expert):
+    if page.locator("#display-all").inner_text() == "Все поля":
+        page.locator("#display-all").click()
     for i in range(1, 9):
         key = f"K{i}"
         value = {1: "1" if expert == "E01" else "3", 7: "NA", 8: "ND"}.get(i, "2")
@@ -97,6 +99,7 @@ def check():
                     expect(page.locator("#K1-note")).to_have_value(
                         "Техническое наблюдение " + expert
                     )
+                    page.locator("#display-all").click()
                     expect(page.locator("#outcome-select")).to_have_value(
                         "O1" if expert == "E01" else "O2"
                     )

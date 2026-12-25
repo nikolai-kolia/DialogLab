@@ -67,7 +67,8 @@ audio { width:100%; max-width:100%; }
 fieldset { margin:0; min-width:0; border:0; padding:0; }
 .choices { display:flex; flex-wrap:wrap; gap:.45rem; }
 .choice { display:flex; position:relative; cursor:pointer; }
-.choice input { position:absolute; opacity:0; width:1px; height:1px; }
+.choice input { position:absolute; inset:0; margin:0; width:100%; height:100%; opacity:0; cursor:pointer; }
+.choice input:disabled { cursor:default; }
 .choice span { display:grid; place-items:center; min-width:44px; min-height:42px; border:1px solid #9faea8; border-radius:.5rem; background:#fff; }
 .choice input:checked + span { background:var(--deep); color:white; border-color:var(--deep); }
 .choice input:focus-visible + span { outline:3px solid #cb681b; outline-offset:2px; }
@@ -108,4 +109,93 @@ details li { margin:.45rem 0; }
 @media(max-width:400px) {
   .task { align-items:start; flex-direction:column; gap:.35rem; }
   #account span { max-width:10rem; overflow-wrap:anywhere; }
+}
+
+[hidden]{display:none!important}
+.fixture{background:#fff1d2;color:#684513;font-size:.92rem;padding:.7rem 1rem;border-radius:.65rem}
+main>.fixture{margin-bottom:1rem}
+.page-head h1{font-size:clamp(1.7rem,3vw,2.4rem)}
+.task-list{margin-top:1.2rem}
+.work{grid-template-columns:minmax(320px,34%) minmax(0,1fr)}
+.work .panel{padding:1.1rem}
+.work .flow{gap:.7rem;min-width:0}
+.work button{font-size:.91rem}
+.work .muted,.work details{font-size:.9rem}
+.work .status{font-size:.89rem}
+.work .player{max-height:calc(100vh - 2rem);overflow:auto}
+.work .player h2{font-size:1.4rem}
+.work #save-state{background:#edf5ee;padding:.45rem .7rem;border-radius:.4rem;font-weight:600}
+.mark-tools,.matrix-box{display:grid;gap:.56rem}
+.mark-tools .inline{gap:.32rem}
+.mark-tools button{font-size:.85rem;padding:.35rem .5rem;flex:auto}
+.mark-tools output{font-size:.85rem;color:var(--dim);font-variant-numeric:tabular-nums}
+.mark-tools select{font-size:.9rem;width:100%;padding:.4rem}
+.mark-tools details p,.rubric-help p,.meter p{margin-top:.4rem}
+.meter{padding:.68rem;background:#edf6f1;border-radius:.55rem;color:var(--deep)}
+.meter.break{background:#fff2dc}
+.meter .inline{gap:.25rem;margin-top:.4rem}
+.meter button{padding:.45rem .55rem;font-size:.84rem}
+.matrix-box h2{font-size:1.3rem}
+.matrix{display:grid;gap:.38rem;grid-template-columns:repeat(3,minmax(0,1fr))}
+.matrix button{justify-content:flex-start;align-items:center;text-align:left;gap:.5rem;padding:.5rem .65rem;font-size:.88rem;min-width:0;border-color:var(--line)}
+.matrix small{color:inherit;font-weight:400;font-size:.84rem}
+.matrix button span{margin-left:auto;font-size:.84rem;color:inherit;white-space:nowrap}
+.matrix button.complete{background:#e2f2eb;border-color:#bddbcc}
+.matrix button[aria-pressed=true]{background:var(--deep);color:white;border-color:var(--deep)}
+#display-all{padding:.3rem .7rem;min-height:36px;font-size:.88rem}
+.form-body .choices{display:grid;grid-template-columns:repeat(6,1fr)}
+.choices .choice span{min-width:0;width:100%}
+.work .time-field label{min-width:82px}
+.form-body .actions>button{flex:auto}
+.form-body .next-item{padding:.4rem .8rem}
+.insert-mark{padding:.42rem .76rem;min-height:38px}
+.form-body .observation h3{line-height:1.35}
+.observation .flow{gap:.76rem}
+.role-box p{font-size:.88rem}
+.work .time-field{flex-wrap:wrap}
+textarea{min-height:4.7rem}
+.work .notice-wrap{max-width:95vw}
+@media(min-width:761px) and (max-width:1020px) {
+  .matrix{grid-template-columns:1fr 1fr}
+  .work{grid-template-columns:300px minmax(0,1fr)}
+}
+@media(max-width:760px) {
+  .work{grid-template-columns:minmax(0,1fr);gap:.8rem}
+  .work .player{max-height:none;overflow:visible}
+  .work .panel,.panel{padding:.88rem}
+  .mark-tools button{min-height:44px}
+  .form-body .choices{gap:.27rem}
+  .form-body .choices span{min-height:46px}
+  .matrix button{min-height:44px}
+  .work .inline button{min-height:42px}
+  #account span{overflow-wrap:anywhere;max-width:42vw}
+  .flow>.actions button{flex:auto}
+  .wrap{min-width:0}
+  .task-text{min-width:0;overflow-wrap:anywhere}
+  .player .progress{min-width:0}
+  .brand {font-size:1.2rem}
+  .work .mark-tools select{font-size:16px}
+}
+@media(max-width:610px){
+  .matrix{grid-template-columns:1fr 1fr}
+  .matrix button{gap:.35rem;font-size:.83rem;padding:.4rem}
+  .matrix small{font-size:.79rem;overflow-wrap:anywhere}
+  .bar{flex-wrap:wrap;padding:.55rem 0}
+  .page-head{gap:.55rem;margin-bottom:.8rem}
+  .page-head h1{font-size:1.65rem}
+  main{padding-top:1rem}
+}
+@media(max-width:390px){.matrix button{flex-wrap:wrap}.matrix small{font-size:.76rem}.work .panel{padding:.7rem}.work .inline{gap:.25rem}}
+
+#role-description{font-weight:600;color:var(--deep)}
+.quick-links{display:none}
+@media(max-width:760px) {
+  .quick-links{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:2;justify-content:center;gap:.45rem;
+    padding:.48rem .8rem calc(.5rem + env(safe-area-inset-bottom));border-top:1px solid var(--line);background:#f4f6f3}
+  .quick-links button{font-size:.92rem;padding:.45rem;min-height:44px;flex:1}
+  .notice-wrap{bottom:calc(4.4rem + env(safe-area-inset-bottom))}
+  .work,main{scroll-padding-bottom:5rem}
+  main{padding-bottom:calc(5.5rem + env(safe-area-inset-bottom))}
+  .form-body :is(button,input,select,textarea),.observation{scroll-margin-bottom:5rem}
+  #clock-box:has(button#timer-work:not([hidden])){background:#e8f5fb}
 }
