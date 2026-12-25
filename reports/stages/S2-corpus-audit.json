@@ -1,0 +1,1822 @@
+{
+  "analysis_lock": "425910d32454e8c31eca203fac7b2e768a14010edbce3ec07d644099e44edc44",
+  "audio": {
+    "affected_copies": 19,
+    "copy_reviewed_ms": 4207810,
+    "copy_samples": 67324960,
+    "first_source_reviewed_ms": 2003410,
+    "high_losses_by_topic": {
+      "argument": 5,
+      "end": 17,
+      "need": 6,
+      "objection": 4,
+      "offer": 14,
+      "route": 8,
+      "start": 10
+    },
+    "masked_effects": {
+      "D": 30,
+      "H": 64,
+      "R": 66,
+      "U": 4
+    },
+    "masked_spans_replayed": 164,
+    "muted_samples": 15696960,
+    "nonzero_inside": 0,
+    "outside_diff": 0,
+    "parts": 57,
+    "proposed_checks": 32,
+    "sides": 328,
+    "source_reviewed_ms": 2097880,
+    "specific_holds": 2,
+    "unmuted_samples": 51628000,
+    "weak_sides": 117
+  },
+  "base": "3d042b5005570b9e59f4a51cb8996afedba90988",
+  "by_unit": {
+    "main": {
+      "K1": {
+        "episodes": 16,
+        "open": 16,
+        "open_without_two_alerts": 15,
+        "possible_shared_buyer": 1,
+        "publications": 5
+      },
+      "K2": {
+        "episodes": 25,
+        "open": 26,
+        "open_without_two_alerts": 24,
+        "possible_shared_buyer": 1,
+        "publications": 6
+      },
+      "K3": {
+        "episodes": 33,
+        "open": 36,
+        "open_without_two_alerts": 34,
+        "possible_shared_buyer": 1,
+        "publications": 7
+      },
+      "K4": {
+        "episodes": 23,
+        "open": 23,
+        "open_without_two_alerts": 21,
+        "possible_shared_buyer": 1,
+        "publications": 6
+      },
+      "K5": {
+        "episodes": 10,
+        "open": 10,
+        "open_without_two_alerts": 9,
+        "possible_shared_buyer": 1,
+        "publications": 3
+      },
+      "K6": {
+        "episodes": 11,
+        "open": 11,
+        "open_without_two_alerts": 10,
+        "possible_shared_buyer": 1,
+        "publications": 3
+      },
+      "K7": {
+        "episodes": 33,
+        "open": 36,
+        "open_without_two_alerts": 34,
+        "possible_shared_buyer": 1,
+        "publications": 7
+      },
+      "K8": {
+        "episodes": 20,
+        "open": 21,
+        "open_without_two_alerts": 20,
+        "possible_shared_buyer": 1,
+        "publications": 7
+      },
+      "finish": {
+        "episodes": 18,
+        "open": 19,
+        "open_without_two_alerts": 18,
+        "possible_shared_buyer": 1,
+        "publications": 7
+      }
+    },
+    "probe": {
+      "K1": {
+        "episodes": 7,
+        "open": 7,
+        "open_without_two_alerts": 6,
+        "possible_shared_buyer": 1,
+        "publications": 4
+      },
+      "K2": {
+        "episodes": 11,
+        "open": 11,
+        "open_without_two_alerts": 9,
+        "possible_shared_buyer": 1,
+        "publications": 5
+      },
+      "K3": {
+        "episodes": 16,
+        "open": 16,
+        "open_without_two_alerts": 14,
+        "possible_shared_buyer": 1,
+        "publications": 6
+      },
+      "K4": {
+        "episodes": 14,
+        "open": 14,
+        "open_without_two_alerts": 12,
+        "possible_shared_buyer": 1,
+        "publications": 5
+      },
+      "K5": {
+        "episodes": 3,
+        "open": 3,
+        "open_without_two_alerts": 2,
+        "possible_shared_buyer": 1,
+        "publications": 2
+      },
+      "K6": {
+        "episodes": 2,
+        "open": 2,
+        "open_without_two_alerts": 1,
+        "possible_shared_buyer": 1,
+        "publications": 2
+      },
+      "K7": {
+        "episodes": 16,
+        "open": 16,
+        "open_without_two_alerts": 14,
+        "possible_shared_buyer": 1,
+        "publications": 6
+      },
+      "K8": {
+        "episodes": 11,
+        "open": 11,
+        "open_without_two_alerts": 10,
+        "possible_shared_buyer": 1,
+        "publications": 6
+      },
+      "finish": {
+        "episodes": 10,
+        "open": 10,
+        "open_without_two_alerts": 9,
+        "possible_shared_buyer": 1,
+        "publications": 6
+      }
+    },
+    "reserve": {
+      "K1": {
+        "episodes": 1,
+        "open": 1,
+        "open_without_two_alerts": 1,
+        "possible_shared_buyer": 1,
+        "publications": 1
+      },
+      "K2": {
+        "episodes": 2,
+        "open": 2,
+        "open_without_two_alerts": 2,
+        "possible_shared_buyer": 1,
+        "publications": 1
+      },
+      "K3": {
+        "episodes": 5,
+        "open": 5,
+        "open_without_two_alerts": 5,
+        "possible_shared_buyer": 4,
+        "publications": 4
+      },
+      "K4": {
+        "episodes": 2,
+        "open": 2,
+        "open_without_two_alerts": 2,
+        "possible_shared_buyer": 2,
+        "publications": 2
+      },
+      "K5": {
+        "episodes": 1,
+        "open": 1,
+        "open_without_two_alerts": 1,
+        "possible_shared_buyer": 1,
+        "publications": 1
+      },
+      "K6": {
+        "episodes": 2,
+        "open": 2,
+        "open_without_two_alerts": 2,
+        "possible_shared_buyer": 2,
+        "publications": 2
+      },
+      "K7": {
+        "episodes": 7,
+        "open": 7,
+        "open_without_two_alerts": 7,
+        "possible_shared_buyer": 4,
+        "publications": 4
+      },
+      "K8": {
+        "episodes": 3,
+        "open": 3,
+        "open_without_two_alerts": 3,
+        "possible_shared_buyer": 3,
+        "publications": 3
+      },
+      "finish": {
+        "episodes": 3,
+        "open": 3,
+        "open_without_two_alerts": 3,
+        "possible_shared_buyer": 3,
+        "publications": 3
+      }
+    },
+    "sell": {
+      "K1": {
+        "episodes": 9,
+        "open": 9,
+        "open_without_two_alerts": 9,
+        "possible_shared_buyer": 1,
+        "publications": 1
+      },
+      "K2": {
+        "episodes": 14,
+        "open": 15,
+        "open_without_two_alerts": 15,
+        "possible_shared_buyer": 1,
+        "publications": 1
+      },
+      "K3": {
+        "episodes": 17,
+        "open": 20,
+        "open_without_two_alerts": 20,
+        "possible_shared_buyer": 1,
+        "publications": 1
+      },
+      "K4": {
+        "episodes": 9,
+        "open": 9,
+        "open_without_two_alerts": 9,
+        "possible_shared_buyer": 1,
+        "publications": 1
+      },
+      "K5": {
+        "episodes": 7,
+        "open": 7,
+        "open_without_two_alerts": 7,
+        "possible_shared_buyer": 1,
+        "publications": 1
+      },
+      "K6": {
+        "episodes": 9,
+        "open": 9,
+        "open_without_two_alerts": 9,
+        "possible_shared_buyer": 1,
+        "publications": 1
+      },
+      "K7": {
+        "episodes": 17,
+        "open": 20,
+        "open_without_two_alerts": 20,
+        "possible_shared_buyer": 1,
+        "publications": 1
+      },
+      "K8": {
+        "episodes": 9,
+        "open": 10,
+        "open_without_two_alerts": 10,
+        "possible_shared_buyer": 1,
+        "publications": 1
+      },
+      "finish": {
+        "episodes": 8,
+        "open": 9,
+        "open_without_two_alerts": 9,
+        "possible_shared_buyer": 1,
+        "publications": 1
+      }
+    }
+  },
+  "common_cells": {
+    "contact": {
+      "direction": {
+        "cells": 2,
+        "rows_in_shared": 0,
+        "shared": 0
+      },
+      "duration_bin+mask_bin": {
+        "cells": 6,
+        "rows_in_shared": 14,
+        "shared": 3
+      },
+      "duration_bin+mask_bin+direction+industry": {
+        "cells": 15,
+        "rows_in_shared": 0,
+        "shared": 0
+      },
+      "form": {
+        "cells": 2,
+        "rows_in_shared": 0,
+        "shared": 0
+      },
+      "industry": {
+        "cells": 9,
+        "rows_in_shared": 0,
+        "shared": 0
+      },
+      "video": {
+        "cells": 7,
+        "rows_in_shared": 0,
+        "shared": 0
+      }
+    },
+    "inventoried": {
+      "direction": {
+        "cells": 3,
+        "rows_in_shared": 0,
+        "shared": 0
+      },
+      "duration_bin+mask_bin": {
+        "cells": 9,
+        "rows_in_shared": 31,
+        "shared": 6
+      },
+      "duration_bin+mask_bin+direction+industry": {
+        "cells": 27,
+        "rows_in_shared": 0,
+        "shared": 0
+      },
+      "form": {
+        "cells": 5,
+        "rows_in_shared": 0,
+        "shared": 0
+      },
+      "industry": {
+        "cells": 10,
+        "rows_in_shared": 0,
+        "shared": 0
+      },
+      "video": {
+        "cells": 8,
+        "rows_in_shared": 0,
+        "shared": 0
+      }
+    }
+  },
+  "complete_pair_check": {
+    "open_cells": 224,
+    "two_intact_turns": 222
+  },
+  "context_ms": 38750,
+  "context_records": 1,
+  "cz": {
+    "checked": [
+      {
+        "proxy_connect": 403,
+        "publisher_status": null,
+        "url": "https://zvonki-i-prodazhi.ru/holodnye-zvonki-v-dejstvii-23",
+        "utc": "2026-12-25T13:10:17Z"
+      },
+      {
+        "proxy_connect": 403,
+        "publisher_status": null,
+        "url": "https://zvonki-i-prodazhi.ru/primery-holodnyh-zvonkov",
+        "utc": "2026-12-25T13:10:17Z"
+      }
+    ],
+    "permission": "unverified",
+    "received": 0,
+    "status": "hold",
+    "unique_available": null
+  },
+  "derived": "owner-derived-1",
+  "development_only": true,
+  "duplicates": {
+    "comparisons": 75669117,
+    "inter_record_pairs": 1128,
+    "matched_pairs": 0,
+    "parts_indexed": 59,
+    "queries": 2022,
+    "repeated_word_pairs": 3,
+    "shifted_control": 0.99643,
+    "spectral_candidates": 61,
+    "word_matches": 5
+  },
+  "evidence_sha256": "1b9356fb740f4b8f350276e20d01418141e381b1e83aa94962419adf17057a93",
+  "expert_forms": 0,
+  "first_complete_voice": {
+    "A": 21,
+    "B": 22
+  },
+  "human_qc_issued": 0,
+  "ib": {
+    "frames_per_side": 45380374,
+    "pairs": 5,
+    "reviewed_ms_per_side": 168900
+  },
+  "n_rows": 53,
+  "protected_test": false,
+  "released": 0,
+  "risks": {
+    "components": {
+      "episode": [
+        3,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "explicit_buyer_links": [
+        28,
+        5,
+        4,
+        4,
+        2,
+        2,
+        1,
+        1
+      ],
+      "known_seller": [
+        22,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "possible_shared_buyer": [
+        39,
+        5,
+        2,
+        1
+      ],
+      "shared_publication_host": [
+        47
+      ],
+      "with_campaign": [
+        11,
+        3,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "with_video": [
+        22,
+        5,
+        4,
+        4,
+        4,
+        2,
+        2,
+        2,
+        1,
+        1
+      ]
+    },
+    "first_open_available": 43,
+    "first_open_wrong": 26,
+    "overlap": {
+      "direction": 0,
+      "duration_bin": 3,
+      "industry": 0,
+      "mask_bin": 3,
+      "video": 0
+    },
+    "strata": {
+      "direction": {
+        "входящий": {
+          "probe": 15
+        },
+        "исходящий": {
+          "sell": 22
+        },
+        "обратный звонок": {
+          "probe": 1
+        }
+      },
+      "duration_bin": {
+        "120+": {
+          "probe": 4,
+          "sell": 8
+        },
+        "60–119": {
+          "probe": 3,
+          "sell": 5
+        },
+        "<60": {
+          "probe": 9,
+          "sell": 9
+        }
+      },
+      "industry": {
+        "аудит и продвижение сайтов": {
+          "sell": 1
+        },
+        "банковские вклады": {
+          "probe": 1
+        },
+        "мебель на заказ": {
+          "probe": 3
+        },
+        "оптовая продажа выпечки": {
+          "sell": 11
+        },
+        "падел-корты": {
+          "probe": 2
+        },
+        "полиграфия": {
+          "probe": 2
+        },
+        "продажа коттеджей": {
+          "probe": 1
+        },
+        "регистрация товарных знаков": {
+          "probe": 3
+        },
+        "создание сайтов": {
+          "sell": 10
+        },
+        "фитнес-клубы": {
+          "probe": 4
+        }
+      },
+      "mask_bin": {
+        "(0,25)": {
+          "probe": 12,
+          "sell": 8
+        },
+        "0": {
+          "probe": 1,
+          "sell": 1
+        },
+        "50+": {
+          "sell": 4
+        },
+        "[25,50)": {
+          "probe": 3,
+          "sell": 9
+        }
+      }
+    }
+  },
+  "selection": {
+    "all_singleton_episodes": {
+      "groups": 18,
+      "main": 18,
+      "probe": 10,
+      "publication_components": 6,
+      "reserve": 1,
+      "sell": 8
+    },
+    "all_skills": {
+      "groups": 1,
+      "main": 1,
+      "probe": 0,
+      "publication_components": 1,
+      "reserve": 0,
+      "sell": 1
+    },
+    "all_skills_and_finish": {
+      "groups": 1,
+      "main": 1,
+      "probe": 0,
+      "publication_components": 1,
+      "reserve": 0,
+      "sell": 1
+    },
+    "both_edges": {
+      "groups": 5,
+      "main": 5,
+      "probe": 3,
+      "publication_components": 4,
+      "reserve": 1,
+      "sell": 2
+    },
+    "both_edges_no_calibration_holds": {
+      "groups": 3,
+      "main": 3,
+      "probe": 2,
+      "publication_components": 3,
+      "reserve": 1,
+      "sell": 1
+    },
+    "clear": {
+      "groups": 33,
+      "main": 36,
+      "probe": 16,
+      "publication_components": 7,
+      "reserve": 7,
+      "sell": 20
+    },
+    "clear_product": {
+      "groups": 18,
+      "main": 18,
+      "probe": 10,
+      "publication_components": 6,
+      "reserve": 1,
+      "sell": 8
+    },
+    "clear_product_finish": {
+      "groups": 13,
+      "main": 13,
+      "probe": 8,
+      "publication_components": 6,
+      "reserve": 1,
+      "sell": 5
+    },
+    "contact": {
+      "groups": 20,
+      "main": 20,
+      "probe": 10,
+      "publication_components": 6,
+      "reserve": 1,
+      "sell": 10
+    },
+    "first_published": {
+      "groups": 18,
+      "main": 18,
+      "probe": 10,
+      "publication_components": 6,
+      "reserve": 1,
+      "sell": 8
+    },
+    "inventoried": {
+      "groups": 33,
+      "main": 38,
+      "probe": 16,
+      "publication_components": 7,
+      "reserve": 9,
+      "sell": 22
+    },
+    "meaningful": {
+      "groups": 33,
+      "main": 36,
+      "probe": 16,
+      "publication_components": 7,
+      "reserve": 7,
+      "sell": 20
+    },
+    "no_calibration": {
+      "groups": 18,
+      "main": 18,
+      "probe": 10,
+      "publication_components": 6,
+      "reserve": 1,
+      "sell": 8
+    },
+    "no_calibration_or_holds": {
+      "groups": 17,
+      "main": 17,
+      "probe": 9,
+      "publication_components": 6,
+      "reserve": 1,
+      "sell": 8
+    },
+    "no_music_flag": {
+      "groups": 9,
+      "main": 9,
+      "probe": 4,
+      "publication_components": 4,
+      "reserve": 1,
+      "sell": 5
+    },
+    "no_specific_holds": {
+      "groups": 19,
+      "main": 19,
+      "probe": 9,
+      "publication_components": 6,
+      "reserve": 1,
+      "sell": 10
+    },
+    "visible_finish": {
+      "groups": 14,
+      "main": 14,
+      "probe": 8,
+      "publication_components": 6,
+      "reserve": 1,
+      "sell": 6
+    },
+    "without_development_component": {
+      "groups": 10,
+      "main": 10,
+      "probe": 10,
+      "publication_components": 5,
+      "reserve": 1,
+      "sell": 0
+    },
+    "without_high_silence": {
+      "groups": 14,
+      "main": 14,
+      "probe": 8,
+      "publication_components": 6,
+      "reserve": 1,
+      "sell": 6
+    }
+  },
+  "sh": {
+    "main": {
+      "annotated_seller_turns": 845,
+      "blocked_ms": 883560,
+      "contacts": 38,
+      "copies_masked": 36,
+      "copies_with_losses": 25,
+      "duration_ms": 3721040,
+      "episodes": 33,
+      "forms": {
+        "brief": 2,
+        "consult": 14,
+        "routing": 8,
+        "sale": 12,
+        "service": 2
+      },
+      "intact_seller_turns": 546,
+      "mask_losses": 54,
+      "masks": 148,
+      "open_ms": 2832080,
+      "prior_timing_ms": 2832930,
+      "recordings_with_music_flags": 19,
+      "roles": {
+        "clear": 36,
+        "service": 2
+      },
+      "selection": {
+        "contact": 20,
+        "part": 16,
+        "service": 2
+      },
+      "seller_ms": 2035270,
+      "seller_open_ms": 1527470,
+      "shape": [
+        {
+          "F": 15,
+          "L": 2,
+          "P": 19,
+          "X": 2
+        },
+        {
+          "F": 19,
+          "P": 17,
+          "X": 2
+        },
+        {
+          "F": 20,
+          "L": 6,
+          "P": 10,
+          "X": 2
+        }
+      ],
+      "strict_ms": 1884450,
+      "timing_ms": 2832080,
+      "videos": 8
+    },
+    "probe": {
+      "annotated_seller_turns": 310,
+      "blocked_ms": 267930,
+      "contacts": 16,
+      "copies_masked": 15,
+      "copies_with_losses": 10,
+      "duration_ms": 1421070,
+      "episodes": 16,
+      "forms": {
+        "brief": 2,
+        "consult": 14
+      },
+      "intact_seller_turns": 212,
+      "mask_losses": 20,
+      "masks": 58,
+      "open_ms": 1147740,
+      "prior_timing_ms": 1148590,
+      "recordings_with_music_flags": 8,
+      "roles": {
+        "clear": 16
+      },
+      "selection": {
+        "contact": 10,
+        "part": 6
+      },
+      "seller_ms": 703710,
+      "seller_open_ms": 538150,
+      "shape": [
+        {
+          "F": 7,
+          "P": 9
+        },
+        {
+          "F": 11,
+          "P": 5
+        },
+        {
+          "F": 10,
+          "L": 1,
+          "P": 5
+        }
+      ],
+      "strict_ms": 1006670,
+      "timing_ms": 1147740,
+      "videos": 6
+    },
+    "reserve": {
+      "annotated_seller_turns": 101,
+      "blocked_ms": 97500,
+      "contacts": 9,
+      "copies_masked": 6,
+      "copies_with_losses": 4,
+      "duration_ms": 486770,
+      "episodes": 9,
+      "forms": {
+        "consult": 2,
+        "followup": 1,
+        "fragment": 5,
+        "routing": 1
+      },
+      "intact_seller_turns": 69,
+      "mask_losses": 10,
+      "masks": 16,
+      "open_ms": 389270,
+      "prior_timing_ms": 307980,
+      "recordings_with_music_flags": 2,
+      "roles": {
+        "clear": 7,
+        "source_only": 1,
+        "unknown": 1
+      },
+      "selection": {
+        "contact": 1,
+        "hold": 2,
+        "part": 6
+      },
+      "seller_ms": 253130,
+      "seller_open_ms": 196720,
+      "shape": [
+        {
+          "F": 1,
+          "L": 2,
+          "P": 1,
+          "U": 5
+        },
+        {
+          "F": 2,
+          "L": 1,
+          "P": 6
+        },
+        {
+          "F": 3,
+          "P": 4,
+          "U": 2
+        }
+      ],
+      "strict_ms": 228440,
+      "timing_ms": 262040,
+      "videos": 4
+    },
+    "sell": {
+      "annotated_seller_turns": 535,
+      "blocked_ms": 615630,
+      "contacts": 22,
+      "copies_masked": 21,
+      "copies_with_losses": 15,
+      "duration_ms": 2299970,
+      "episodes": 17,
+      "forms": {
+        "routing": 8,
+        "sale": 12,
+        "service": 2
+      },
+      "intact_seller_turns": 334,
+      "mask_losses": 34,
+      "masks": 90,
+      "open_ms": 1684340,
+      "prior_timing_ms": 1684340,
+      "recordings_with_music_flags": 11,
+      "roles": {
+        "clear": 20,
+        "service": 2
+      },
+      "selection": {
+        "contact": 10,
+        "part": 10,
+        "service": 2
+      },
+      "seller_ms": 1331560,
+      "seller_open_ms": 989320,
+      "shape": [
+        {
+          "F": 8,
+          "L": 2,
+          "P": 10,
+          "X": 2
+        },
+        {
+          "F": 8,
+          "P": 12,
+          "X": 2
+        },
+        {
+          "F": 10,
+          "L": 5,
+          "P": 5,
+          "X": 2
+        }
+      ],
+      "strict_ms": 877780,
+      "timing_ms": 1684340,
+      "videos": 2
+    },
+    "total": {
+      "annotated_seller_turns": 946,
+      "blocked_ms": 981060,
+      "contacts": 47,
+      "copies_masked": 42,
+      "copies_with_losses": 29,
+      "duration_ms": 4207810,
+      "episodes": 42,
+      "forms": {
+        "brief": 2,
+        "consult": 16,
+        "followup": 1,
+        "fragment": 5,
+        "routing": 9,
+        "sale": 12,
+        "service": 2
+      },
+      "intact_seller_turns": 615,
+      "mask_losses": 64,
+      "masks": 164,
+      "open_ms": 3221350,
+      "prior_timing_ms": 3140910,
+      "recordings_with_music_flags": 21,
+      "roles": {
+        "clear": 43,
+        "service": 2,
+        "source_only": 1,
+        "unknown": 1
+      },
+      "selection": {
+        "contact": 21,
+        "hold": 2,
+        "part": 22,
+        "service": 2
+      },
+      "seller_ms": 2288400,
+      "seller_open_ms": 1724190,
+      "shape": [
+        {
+          "F": 16,
+          "L": 4,
+          "P": 20,
+          "U": 5,
+          "X": 2
+        },
+        {
+          "F": 21,
+          "L": 1,
+          "P": 23,
+          "X": 2
+        },
+        {
+          "F": 23,
+          "L": 6,
+          "P": 14,
+          "U": 2,
+          "X": 2
+        }
+      ],
+      "strict_ms": 2112890,
+      "timing_ms": 3094120,
+      "videos": 11
+    }
+  },
+  "version": "s2-corpus-audit-1",
+  "visibility": {
+    "main": {
+      "K1": {
+        "E": 16,
+        "L": 2,
+        "N": 0,
+        "P": 18,
+        "U": 0,
+        "X": 2
+      },
+      "K2": {
+        "E": 26,
+        "L": 0,
+        "N": 4,
+        "P": 6,
+        "U": 0,
+        "X": 2
+      },
+      "K3": {
+        "E": 36,
+        "L": 0,
+        "N": 0,
+        "P": 0,
+        "U": 0,
+        "X": 2
+      },
+      "K4": {
+        "E": 23,
+        "L": 0,
+        "N": 4,
+        "P": 9,
+        "U": 0,
+        "X": 2
+      },
+      "K5": {
+        "E": 10,
+        "L": 1,
+        "N": 18,
+        "P": 7,
+        "U": 0,
+        "X": 2
+      },
+      "K6": {
+        "E": 11,
+        "L": 0,
+        "N": 22,
+        "P": 3,
+        "U": 0,
+        "X": 2
+      },
+      "K7": {
+        "E": 36,
+        "L": 0,
+        "N": 0,
+        "P": 0,
+        "U": 0,
+        "X": 2
+      },
+      "K8": {
+        "E": 21,
+        "L": 3,
+        "N": 0,
+        "P": 11,
+        "U": 1,
+        "X": 2
+      },
+      "finish": {
+        "E": 19,
+        "L": 8,
+        "N": 0,
+        "P": 9,
+        "U": 0,
+        "X": 2
+      }
+    },
+    "probe": {
+      "K1": {
+        "E": 7,
+        "L": 0,
+        "N": 0,
+        "P": 9,
+        "U": 0,
+        "X": 0
+      },
+      "K2": {
+        "E": 11,
+        "L": 0,
+        "N": 1,
+        "P": 4,
+        "U": 0,
+        "X": 0
+      },
+      "K3": {
+        "E": 16,
+        "L": 0,
+        "N": 0,
+        "P": 0,
+        "U": 0,
+        "X": 0
+      },
+      "K4": {
+        "E": 14,
+        "L": 0,
+        "N": 0,
+        "P": 2,
+        "U": 0,
+        "X": 0
+      },
+      "K5": {
+        "E": 3,
+        "L": 1,
+        "N": 10,
+        "P": 2,
+        "U": 0,
+        "X": 0
+      },
+      "K6": {
+        "E": 2,
+        "L": 0,
+        "N": 14,
+        "P": 0,
+        "U": 0,
+        "X": 0
+      },
+      "K7": {
+        "E": 16,
+        "L": 0,
+        "N": 0,
+        "P": 0,
+        "U": 0,
+        "X": 0
+      },
+      "K8": {
+        "E": 11,
+        "L": 0,
+        "N": 0,
+        "P": 4,
+        "U": 1,
+        "X": 0
+      },
+      "finish": {
+        "E": 10,
+        "L": 3,
+        "N": 0,
+        "P": 3,
+        "U": 0,
+        "X": 0
+      }
+    },
+    "reserve": {
+      "K1": {
+        "E": 1,
+        "L": 2,
+        "N": 0,
+        "P": 1,
+        "U": 5,
+        "X": 0
+      },
+      "K2": {
+        "E": 2,
+        "L": 0,
+        "N": 2,
+        "P": 5,
+        "U": 0,
+        "X": 0
+      },
+      "K3": {
+        "E": 5,
+        "L": 0,
+        "N": 0,
+        "P": 4,
+        "U": 0,
+        "X": 0
+      },
+      "K4": {
+        "E": 2,
+        "L": 1,
+        "N": 0,
+        "P": 5,
+        "U": 1,
+        "X": 0
+      },
+      "K5": {
+        "E": 1,
+        "L": 0,
+        "N": 5,
+        "P": 3,
+        "U": 0,
+        "X": 0
+      },
+      "K6": {
+        "E": 2,
+        "L": 0,
+        "N": 3,
+        "P": 4,
+        "U": 0,
+        "X": 0
+      },
+      "K7": {
+        "E": 7,
+        "L": 0,
+        "N": 0,
+        "P": 2,
+        "U": 0,
+        "X": 0
+      },
+      "K8": {
+        "E": 3,
+        "L": 1,
+        "N": 0,
+        "P": 4,
+        "U": 1,
+        "X": 0
+      },
+      "finish": {
+        "E": 3,
+        "L": 1,
+        "N": 0,
+        "P": 1,
+        "U": 4,
+        "X": 0
+      }
+    },
+    "sell": {
+      "K1": {
+        "E": 9,
+        "L": 2,
+        "N": 0,
+        "P": 9,
+        "U": 0,
+        "X": 2
+      },
+      "K2": {
+        "E": 15,
+        "L": 0,
+        "N": 3,
+        "P": 2,
+        "U": 0,
+        "X": 2
+      },
+      "K3": {
+        "E": 20,
+        "L": 0,
+        "N": 0,
+        "P": 0,
+        "U": 0,
+        "X": 2
+      },
+      "K4": {
+        "E": 9,
+        "L": 0,
+        "N": 4,
+        "P": 7,
+        "U": 0,
+        "X": 2
+      },
+      "K5": {
+        "E": 7,
+        "L": 0,
+        "N": 8,
+        "P": 5,
+        "U": 0,
+        "X": 2
+      },
+      "K6": {
+        "E": 9,
+        "L": 0,
+        "N": 8,
+        "P": 3,
+        "U": 0,
+        "X": 2
+      },
+      "K7": {
+        "E": 20,
+        "L": 0,
+        "N": 0,
+        "P": 0,
+        "U": 0,
+        "X": 2
+      },
+      "K8": {
+        "E": 10,
+        "L": 3,
+        "N": 0,
+        "P": 7,
+        "U": 0,
+        "X": 2
+      },
+      "finish": {
+        "E": 9,
+        "L": 5,
+        "N": 0,
+        "P": 6,
+        "U": 0,
+        "X": 2
+      }
+    },
+    "total": {
+      "K1": {
+        "E": 17,
+        "L": 4,
+        "N": 0,
+        "P": 19,
+        "U": 5,
+        "X": 2
+      },
+      "K2": {
+        "E": 28,
+        "L": 0,
+        "N": 6,
+        "P": 11,
+        "U": 0,
+        "X": 2
+      },
+      "K3": {
+        "E": 41,
+        "L": 0,
+        "N": 0,
+        "P": 4,
+        "U": 0,
+        "X": 2
+      },
+      "K4": {
+        "E": 25,
+        "L": 1,
+        "N": 4,
+        "P": 14,
+        "U": 1,
+        "X": 2
+      },
+      "K5": {
+        "E": 11,
+        "L": 1,
+        "N": 23,
+        "P": 10,
+        "U": 0,
+        "X": 2
+      },
+      "K6": {
+        "E": 13,
+        "L": 0,
+        "N": 25,
+        "P": 7,
+        "U": 0,
+        "X": 2
+      },
+      "K7": {
+        "E": 43,
+        "L": 0,
+        "N": 0,
+        "P": 2,
+        "U": 0,
+        "X": 2
+      },
+      "K8": {
+        "E": 24,
+        "L": 4,
+        "N": 0,
+        "P": 15,
+        "U": 2,
+        "X": 2
+      },
+      "finish": {
+        "E": 22,
+        "L": 9,
+        "N": 0,
+        "P": 10,
+        "U": 4,
+        "X": 2
+      }
+    }
+  },
+  "visibility_contact": {
+    "main": {
+      "K1": {
+        "E": 8,
+        "L": 0,
+        "N": 0,
+        "P": 12,
+        "U": 0,
+        "X": 0
+      },
+      "K2": {
+        "E": 19,
+        "L": 0,
+        "N": 0,
+        "P": 1,
+        "U": 0,
+        "X": 0
+      },
+      "K3": {
+        "E": 20,
+        "L": 0,
+        "N": 0,
+        "P": 0,
+        "U": 0,
+        "X": 0
+      },
+      "K4": {
+        "E": 18,
+        "L": 0,
+        "N": 0,
+        "P": 2,
+        "U": 0,
+        "X": 0
+      },
+      "K5": {
+        "E": 9,
+        "L": 1,
+        "N": 6,
+        "P": 4,
+        "U": 0,
+        "X": 0
+      },
+      "K6": {
+        "E": 9,
+        "L": 0,
+        "N": 9,
+        "P": 2,
+        "U": 0,
+        "X": 0
+      },
+      "K7": {
+        "E": 20,
+        "L": 0,
+        "N": 0,
+        "P": 0,
+        "U": 0,
+        "X": 0
+      },
+      "K8": {
+        "E": 15,
+        "L": 0,
+        "N": 0,
+        "P": 5,
+        "U": 0,
+        "X": 0
+      },
+      "finish": {
+        "E": 14,
+        "L": 0,
+        "N": 0,
+        "P": 6,
+        "U": 0,
+        "X": 0
+      }
+    },
+    "probe": {
+      "K1": {
+        "E": 4,
+        "L": 0,
+        "N": 0,
+        "P": 6,
+        "U": 0,
+        "X": 0
+      },
+      "K2": {
+        "E": 9,
+        "L": 0,
+        "N": 0,
+        "P": 1,
+        "U": 0,
+        "X": 0
+      },
+      "K3": {
+        "E": 10,
+        "L": 0,
+        "N": 0,
+        "P": 0,
+        "U": 0,
+        "X": 0
+      },
+      "K4": {
+        "E": 10,
+        "L": 0,
+        "N": 0,
+        "P": 0,
+        "U": 0,
+        "X": 0
+      },
+      "K5": {
+        "E": 2,
+        "L": 1,
+        "N": 6,
+        "P": 1,
+        "U": 0,
+        "X": 0
+      },
+      "K6": {
+        "E": 1,
+        "L": 0,
+        "N": 9,
+        "P": 0,
+        "U": 0,
+        "X": 0
+      },
+      "K7": {
+        "E": 10,
+        "L": 0,
+        "N": 0,
+        "P": 0,
+        "U": 0,
+        "X": 0
+      },
+      "K8": {
+        "E": 9,
+        "L": 0,
+        "N": 0,
+        "P": 1,
+        "U": 0,
+        "X": 0
+      },
+      "finish": {
+        "E": 8,
+        "L": 0,
+        "N": 0,
+        "P": 2,
+        "U": 0,
+        "X": 0
+      }
+    },
+    "reserve": {
+      "K1": {
+        "E": 1,
+        "L": 0,
+        "N": 0,
+        "P": 0,
+        "U": 0,
+        "X": 0
+      },
+      "K2": {
+        "E": 1,
+        "L": 0,
+        "N": 0,
+        "P": 0,
+        "U": 0,
+        "X": 0
+      },
+      "K3": {
+        "E": 1,
+        "L": 0,
+        "N": 0,
+        "P": 0,
+        "U": 0,
+        "X": 0
+      },
+      "K4": {
+        "E": 1,
+        "L": 0,
+        "N": 0,
+        "P": 0,
+        "U": 0,
+        "X": 0
+      },
+      "K5": {
+        "E": 1,
+        "L": 0,
+        "N": 0,
+        "P": 0,
+        "U": 0,
+        "X": 0
+      },
+      "K6": {
+        "E": 0,
+        "L": 0,
+        "N": 1,
+        "P": 0,
+        "U": 0,
+        "X": 0
+      },
+      "K7": {
+        "E": 1,
+        "L": 0,
+        "N": 0,
+        "P": 0,
+        "U": 0,
+        "X": 0
+      },
+      "K8": {
+        "E": 1,
+        "L": 0,
+        "N": 0,
+        "P": 0,
+        "U": 0,
+        "X": 0
+      },
+      "finish": {
+        "E": 1,
+        "L": 0,
+        "N": 0,
+        "P": 0,
+        "U": 0,
+        "X": 0
+      }
+    },
+    "sell": {
+      "K1": {
+        "E": 4,
+        "L": 0,
+        "N": 0,
+        "P": 6,
+        "U": 0,
+        "X": 0
+      },
+      "K2": {
+        "E": 10,
+        "L": 0,
+        "N": 0,
+        "P": 0,
+        "U": 0,
+        "X": 0
+      },
+      "K3": {
+        "E": 10,
+        "L": 0,
+        "N": 0,
+        "P": 0,
+        "U": 0,
+        "X": 0
+      },
+      "K4": {
+        "E": 8,
+        "L": 0,
+        "N": 0,
+        "P": 2,
+        "U": 0,
+        "X": 0
+      },
+      "K5": {
+        "E": 7,
+        "L": 0,
+        "N": 0,
+        "P": 3,
+        "U": 0,
+        "X": 0
+      },
+      "K6": {
+        "E": 8,
+        "L": 0,
+        "N": 0,
+        "P": 2,
+        "U": 0,
+        "X": 0
+      },
+      "K7": {
+        "E": 10,
+        "L": 0,
+        "N": 0,
+        "P": 0,
+        "U": 0,
+        "X": 0
+      },
+      "K8": {
+        "E": 6,
+        "L": 0,
+        "N": 0,
+        "P": 4,
+        "U": 0,
+        "X": 0
+      },
+      "finish": {
+        "E": 6,
+        "L": 0,
+        "N": 0,
+        "P": 4,
+        "U": 0,
+        "X": 0
+      }
+    },
+    "total": {
+      "K1": {
+        "E": 9,
+        "L": 0,
+        "N": 0,
+        "P": 12,
+        "U": 0,
+        "X": 0
+      },
+      "K2": {
+        "E": 20,
+        "L": 0,
+        "N": 0,
+        "P": 1,
+        "U": 0,
+        "X": 0
+      },
+      "K3": {
+        "E": 21,
+        "L": 0,
+        "N": 0,
+        "P": 0,
+        "U": 0,
+        "X": 0
+      },
+      "K4": {
+        "E": 19,
+        "L": 0,
+        "N": 0,
+        "P": 2,
+        "U": 0,
+        "X": 0
+      },
+      "K5": {
+        "E": 10,
+        "L": 1,
+        "N": 6,
+        "P": 4,
+        "U": 0,
+        "X": 0
+      },
+      "K6": {
+        "E": 9,
+        "L": 0,
+        "N": 10,
+        "P": 2,
+        "U": 0,
+        "X": 0
+      },
+      "K7": {
+        "E": 21,
+        "L": 0,
+        "N": 0,
+        "P": 0,
+        "U": 0,
+        "X": 0
+      },
+      "K8": {
+        "E": 16,
+        "L": 0,
+        "N": 0,
+        "P": 5,
+        "U": 0,
+        "X": 0
+      },
+      "finish": {
+        "E": 15,
+        "L": 0,
+        "N": 0,
+        "P": 6,
+        "U": 0,
+        "X": 0
+      }
+    }
+  },
+  "visible_roles": {
+    "A": 33,
+    "B": 7,
+    "C": 3
+  }
+}
